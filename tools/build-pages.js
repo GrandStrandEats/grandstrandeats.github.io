@@ -178,6 +178,17 @@ const PAGES = [
         "<strong>Sit-down seafood restaurants</strong> are where you'll find the fresh catch, shrimp and grits and she-crab soup done well. The Murrells Inlet waterfront is the best-known stretch for this, and Wicked Tuna, Drunken Jack's and The Claw House are all there. In Myrtle Beach, Sea Captain's House and Hook and Barrel are popular for a nicer dinner.",
         "<strong>Raw bars and crab houses</strong> are the most casual of the three: oysters on the half shell, steamed shrimp by the pound, crab legs and cold beer. Rockefellers Raw Bar in North Myrtle Beach and Inlet Crab House & Raw Bar in Murrells Inlet are on our map.",
       ]},
+      {h: "What hours are Myrtle Beach seafood buffets open?", p: [
+        "<strong>Most open in the afternoon, and some cut back to fewer days outside summer.</strong> These hours are from each restaurant's own website in November 2026.",
+        "<strong>Captain George's</strong> in Myrtle Beach lists 3:30 to 8:30 PM Monday through Thursday, 3:30 to 9 PM Friday, 2 to 9 PM Saturday and noon to 8:30 PM Sunday. <strong>The Giant Crab</strong> opens at 3:30 PM from September 2 through May 31, and at 2 PM from June 1 through September 1.",
+        "<strong>Captain Benjamin's</strong> lists Thursday 3 to 9 PM, Friday 3 to 9:30 PM, Saturday 11 AM to 9:30 PM and Sunday 11 AM to 9 PM, and is closed Monday through Wednesday. <strong>Crabby Mike's</strong> lists only Friday and Saturday, from 4 PM.",
+      ]},
+      {h: "Which seafood restaurants take reservations or have water views?", p: [
+        "<strong>Hook and Barrel takes reservations through Resy, and Sea Captain's House takes them online and has oceanfront dining.</strong> Captain George's in Myrtle Beach accepts reservations for groups of 20 or more. The Giant Crab advertises waterway views.",
+      ]},
+      {h: "How much is a seafood buffet for kids?", p: [
+        "<strong>At Captain George's in Myrtle Beach, the website lists $26.99 for ages 5 to 12 and $5.99 for ages 4 and under, with adults at $51.99.</strong> Prices change, so check before you go. Captain Benjamin's advertises an early bird price of $44.99 if you're seated before 5 PM, which it says saves $10.",
+      ]},
       {h: "What seafood is in season in South Carolina?", p: [
         "<strong>Local white shrimp are best in late summer and fall, oysters run from fall through spring, and offshore fish like mahi-mahi and tuna show up most in late spring and summer.</strong> South Carolina's wild shrimp are caught from late spring through early winter, and local white shrimp are at their best in late summer and fall. Wild oyster season on the South Carolina coast usually runs from fall through spring, and oyster roasts are a cool-weather tradition. Offshore fish like mahi-mahi, tuna and wahoo are most common on menus in late spring and summer.",
         "Not everything on a beach menu is local, especially in the busy summer months. If that matters to you, ask what's local today. Good seafood spots are happy to tell you.",
