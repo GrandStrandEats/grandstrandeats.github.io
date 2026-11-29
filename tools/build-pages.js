@@ -1217,7 +1217,7 @@ function spot(p, note) {
 const SEASONAL = "christmas-lights-myrtle-beach";
 const RELATED = {
   "diners-drive-ins-and-dives-myrtle-beach": ["seafood-restaurants-myrtle-beach","cheap-eats-myrtle-beach","buffets-myrtle-beach"],
-  "restaurants-open-thanksgiving-myrtle-beach": ["buffets-myrtle-beach","family-restaurants-myrtle-beach","steakhouses-myrtle-beach"],
+  "restaurants-open-thanksgiving-myrtle-beach": ["restaurants-open-christmas-day-myrtle-beach","buffets-myrtle-beach","family-restaurants-myrtle-beach","steakhouses-myrtle-beach"],
   "waterfront-restaurants-myrtle-beach": ["seafood-restaurants-myrtle-beach","murrells-inlet-restaurants","romantic-restaurants-myrtle-beach"],
   "seafood-restaurants-myrtle-beach": ["waterfront-restaurants-myrtle-beach","buffets-myrtle-beach","murrells-inlet-restaurants"],
   "breakfast-myrtle-beach": ["lunch-myrtle-beach","cheap-eats-myrtle-beach","family-restaurants-myrtle-beach"],
@@ -1243,7 +1243,7 @@ const RELATED = {
   "buffets-myrtle-beach": ["seafood-restaurants-myrtle-beach","family-restaurants-myrtle-beach","cheap-eats-myrtle-beach"],
   "steakhouses-myrtle-beach": ["romantic-restaurants-myrtle-beach","italian-restaurants-myrtle-beach","grande-dunes-restaurants"],
   "cheap-eats-myrtle-beach": ["lunch-myrtle-beach","pizza-myrtle-beach","free-things-to-do-myrtle-beach"],
-  "christmas-lights-myrtle-beach": ["murrells-inlet-restaurants","free-things-to-do-myrtle-beach","family-restaurants-myrtle-beach","romantic-restaurants-myrtle-beach"],
+  "christmas-lights-myrtle-beach": ["restaurants-open-christmas-day-myrtle-beach","murrells-inlet-restaurants","free-things-to-do-myrtle-beach","family-restaurants-myrtle-beach","romantic-restaurants-myrtle-beach"],
   "things-to-do-myrtle-beach": ["free-things-to-do-myrtle-beach","things-to-do-myrtle-beach-with-kids","myrtle-beach-restaurants"],
   "free-things-to-do-myrtle-beach": ["things-to-do-myrtle-beach","cheap-eats-myrtle-beach","myrtle-beach-fishing-piers"],
   "things-to-do-myrtle-beach-with-kids": ["family-restaurants-myrtle-beach","things-to-do-myrtle-beach","rainy-day-things-to-do-myrtle-beach"],
@@ -1258,9 +1258,14 @@ function jump(cfg) {
   j.push(["stay", "Where to stay"]);
   return `<nav class="jump" aria-label="Jump to"><b>Jump to:</b>${j.map(([id, l]) => `<a href="#${id}">${esc(l)}</a>`).join("")}</nav>`;
 }
+// Hand-written pages (not generated here): keep them in the sitemap and the guide links.
+const HAND_PAGES = [
+  {slug: "restaurants-open-christmas-day-myrtle-beach", h1: "Restaurants open on Christmas Eve & Christmas Day 2026 in Myrtle Beach"},
+  {slug: "new-years-eve-dinner-myrtle-beach", h1: "New Year's Eve dinner & parties 2026"},
+];
 function likes(cfg, title) {
   const slugs = [SEASONAL, ...(RELATED[cfg.slug] || [])].filter((x, i, a) => x !== cfg.slug && a.indexOf(x) === i);
-  const list = slugs.map(x => PAGES.find(o => o.slug === x)).filter(Boolean).slice(0, 4);
+  const list = slugs.map(x => PAGES.concat(HAND_PAGES).find(o => o.slug === x)).filter(Boolean).slice(0, 4);
   return list.length ? `<section class="like"><h2>${title || "You might also like"}</h2><div>${list.map(o => `<a href="../${o.slug}/">${esc(o.h1)}<span>→</span></a>`).join("")}</div></section>` : "";
 }
 
@@ -1288,7 +1293,7 @@ function keep(cfg) {
 
 function page(cfg, spots) {
   const url = SITE + cfg.slug + "/";
-  const others = PAGES.filter(o => o !== cfg).map(o => `<a href="../${o.slug}/">${esc(o.h1)}</a>`).join("");
+  const others = HAND_PAGES.concat(PAGES.filter(o => o !== cfg)).map(o => `<a href="../${o.slug}/">${esc(o.h1)}</a>`).join("");
   const ld = {
     "@context": "https://schema.org", "@type": "ItemList", name: cfg.h1, numberOfItems: spots.length,
     itemListElement: spots.map((p, i) => ({"@type": "ListItem", position: i + 1, item: {"@type": cfg.kind === "do" ? "TouristAttraction" : "Restaurant", name: p.n, ...(p.d ? {description: p.d} : {}), address: {"@type": "PostalAddress", addressLocality: p.area === "MarshWalk" ? "Murrells Inlet" : p.area, addressRegion: "SC"}, ...(p.web ? {url: p.web} : {})}})),
@@ -1503,7 +1508,7 @@ ${style.replace("</style>", INFO_CSS + "\n</style>")}
 <div class="prose">
 ${cfg.body}
 </div>
-<div class="box"><h2>Grand Strand guides</h2><div>${PAGES.map(o => `<a href="../${o.slug}/">${esc(o.h1)}</a>`).join("")}</div></div>
+<div class="box"><h2>Grand Strand guides</h2><div>${HAND_PAGES.concat(PAGES).map(o => `<a href="../${o.slug}/">${esc(o.h1)}</a>`).join("")}</div></div>
 <footer>Grand Strand Eats is a free map of local Myrtle Beach and Grand Strand restaurants.${INFO_LINKS}</footer>
 </div>
 ${bar("../")}
@@ -1512,7 +1517,7 @@ ${bar("../")}
 `;
 }
 
-const urls = [SITE];
+const urls = [SITE, ...HAND_PAGES.map(o => SITE + o.slug + "/")];
 for (const cfg of PAGES) {
   let spots = cfg.kind === "do" ? THINGS.filter(cfg.match) : sortSpots(PLACES.filter(cfg.match));
   if (cfg.slug === "murrells-inlet-restaurants") spots = spots.filter(p => p.area === "MarshWalk").concat(spots.filter(p => p.area !== "MarshWalk"));

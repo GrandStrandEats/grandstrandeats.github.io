@@ -232,6 +232,7 @@ function todoBox() {
 // "Popular guides" box in the list (after the 14th card): the most-searched guides, seasonal first.
 const GUIDES_EAT = [
   ["🎄", "Christmas lights & events", "christmas-lights-myrtle-beach"],
+  ...(new Date() < new Date("2026-12-26") ? [["🍽", "Open on Christmas", "restaurants-open-christmas-day-myrtle-beach"]] : []),
   ...(new Date() < new Date("2026-11-27") ? [["🦃", "Open on Thanksgiving", "restaurants-open-thanksgiving-myrtle-beach"]] : []),
   ["🌊", "On the water", "waterfront-restaurants-myrtle-beach"],
   ["🦐", "Seafood", "seafood-restaurants-myrtle-beach"],
