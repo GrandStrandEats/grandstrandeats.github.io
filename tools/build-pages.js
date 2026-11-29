@@ -560,7 +560,7 @@ const PAGES = [
       {h: "Where can I find Mexican food near me on the Grand Strand?", p: [
         "<strong>There's a Mexican restaurant in nearly every town here, so start with the one closest to you.</strong>",
         "<strong>Myrtle Beach.</strong> Tu Taco, Taqueria Guanajuato, Mexico Lindo, Margaritas Mexican Restaurant and El Cerro Mexican Bar & Grill. Señor Frogs is a Mexican party bar with live music.",
-        "<strong>North Myrtle Beach and Little River.</strong> Craft Taco, Roca Roja Cantina, La Promesa Taqueria Y Pupuseria and El Cerro Mexican Bar & Grill are in North Myrtle Beach. Casa Villa Mexican Restaurant is in Little River.",
+        "<strong>North Myrtle Beach and Little River.</strong> Craft Taco, La Promesa Taqueria Y Pupuseria and El Cerro Mexican Bar & Grill are in North Myrtle Beach. Casa Villa Mexican Restaurant is in Little River.",
         "<strong>Conway.</strong> Bonfire Taqueria, El Patio, Margaritas Mexican Restaurant and El Cerro Mexican Bar and Grill.",
         "<strong>South end.</strong> Los Cabos is in Surfside Beach, El Cerro Grande is in Garden City, LUNA Mexican Bar & Grill is in Murrells Inlet, and Taqueria Las Comadres Express and El Cerro are in Socastee. There's also an El Cerro Grande in Carolina Forest and one in Georgetown.",
       ]},
@@ -585,7 +585,7 @@ const PAGES = [
     ],
     faq: [
       ["Where can I get good Mexican food in Myrtle Beach?", "In Myrtle Beach, try Tu Taco or Taqueria Guanajuato for tacos, or Mexico Lindo, Margaritas Mexican Restaurant or El Cerro Mexican Bar & Grill for a sit-down meal."],
-      ["Are there Mexican restaurants in North Myrtle Beach?", "Yes. Craft Taco, Roca Roja Cantina, La Promesa Taqueria Y Pupuseria and El Cerro Mexican Bar & Grill are all in North Myrtle Beach, and Casa Villa is nearby in Little River."],
+      ["Are there Mexican restaurants in North Myrtle Beach?", "Yes. Craft Taco, La Promesa Taqueria Y Pupuseria and El Cerro Mexican Bar & Grill are all in North Myrtle Beach, and Casa Villa is nearby in Little River."],
       ["Is there a Mexican restaurant for date night near Myrtle Beach?", "LUNA Mexican Bar & Grill in Murrells Inlet is on our date-night list."],
     ],
     match: p => /mexican/i.test(p.c),
