@@ -1556,7 +1556,7 @@ const LOCALS_ONCE = [
   ["Sea Captain's House", 4],
   ["Frank's", 133],
   ["Cafe Old Vienna", 667, "", "Excellent Bavarian food."],
-  ["AARIV Indian Cuisine", 674, "", "Samosa chaat, bhel puri, masalas and curries."],
+  ["AARIV Indian Cuisine", 674, "", "Samosa chaat, bhel puri, masalas and curries. They can make it very spicy."],
 ];
 function localCard([name, ids, where, said]) {
   const found = [].concat(ids || []).map(id => { const p = PLACES.find(x => x.id === id); if (!p) throw new Error("locals page: no place " + id); return p; });
