@@ -1718,6 +1718,18 @@ for (const p of PLACES) {
   if (spotNotes(p).length || p.lp) { urls.push(SITE + "spot/" + SPOT_SLUG[p.id] + "/"); spotIndexed++; }
   spotCount++;
 }
+// Old /spot/ pages the build no longer writes (removed or closed for now) stay on disk: hide them from Google.
+const LIVE_SLUGS = new Set(Object.values(SPOT_SLUG));
+let staleHidden = 0;
+for (const d of fs.readdirSync(path.join(ROOT, "spot"))) {
+  const f = path.join(ROOT, "spot", d, "index.html");
+  if (LIVE_SLUGS.has(d) || !fs.existsSync(f)) continue;
+  const html = fs.readFileSync(f, "utf8");
+  if (/name="robots"/.test(html)) continue;
+  fs.writeFileSync(f, html.replace('<meta name="viewport"', '<meta name="robots" content="noindex, follow">\n<meta name="viewport"'));
+  staleHidden++;
+}
+console.log("old spot pages newly hidden", staleHidden);
 console.log("spot pages", spotCount, "indexed", spotIndexed, "noindex", spotCount - spotIndexed);
 
 const today = new Date().toISOString().slice(0, 10);
