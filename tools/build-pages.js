@@ -1260,6 +1260,7 @@ function jump(cfg) {
 }
 // Hand-written pages (not generated here): keep them in the sitemap and the guide links.
 const HAND_PAGES = [
+  {slug: "what-myrtle-beach-locals-recommend", h1: "What Myrtle Beach locals recommend"}, // built below (LOCALS_PAGE)
   {slug: "restaurants-open-christmas-day-myrtle-beach", h1: "Restaurants open on Christmas Eve & Christmas Day 2026 in Myrtle Beach"},
   {slug: "new-years-eve-dinner-myrtle-beach", h1: "New Year's Eve dinner & parties 2026"},
 ];
@@ -1517,6 +1518,71 @@ ${bar("../")}
 `;
 }
 
+// "What Myrtle Beach locals recommend": her r/MyrtleBeach thread, 2026-11-25. Only what commenters said; never name or link Reddit users.
+// [name, place id (site listing) or null, area shown when there is no id, what they mentioned]
+const LOCALS_TOP = [
+  ["Inlet Crab House", 32, "", "Shrimp and flounder dinners, and the grouper basket."],
+  ["Dagwood's", [167, 666], "", "A family favorite since the late 1990s."],
+  ["Little Pigs BBQ", 89, "62nd Ave N", "Pulled pork sandwich and banana pudding."],
+  ["Hot Fish Club", 492],
+  ["Hook and Barrel", 1],
+  ["Chuck Wagon", null, "", "Hot dogs and fries."],
+  ["Simply Southern Smokehouse", 60, "", "All-you-can-eat BBQ and Cheerwine floats."],
+  ["Manny's NY Deli", null],
+];
+const LOCALS_ONCE = [
+  ["Big Mike's Soul Food", 61, "16th Ave N", "Pork chops."],
+  ["Villa Romana", 52, "", "Zucchini boats and the steak Caesar."],
+  ["Socastee Station", 344, "", "Italian spring rolls and the buffalo fried chicken sandwich."],
+  ["Neal's Creekhouse", 639, "", "Fried chicken livers over grits."],
+  ["Rockefellers", 113],
+  ["Benito's", null, "North Myrtle Beach"],
+  ["La Poblanita", null, "", "Handmade tortillas."],
+  ["True BBQ", 668],
+  ["Barnacle Bill's", null, "Murrells Inlet", "Shrimp night."],
+  ["The Finish Line", null, "Little River", "Fried bologna sandwich."],
+  ["Margaritas Mexican", null, "Hwy 17, north end"],
+  ["Gino's Pizza", null, "Surfside", "The lunch special. A commenter said it may have moved."],
+  ["Villa Tuscanna", 107],
+  ["Toscana Italian Kitchen", 51],
+  ["Sun City Cafe", null, "", "Fish tacos."],
+  ["The Chicken Joint", null, "Socastee"],
+  ["Thoroughbreds", 234],
+  ["Cantina Imperfecto", null],
+  ["Flamingo Grill", 46],
+  ["Carolina Hot Chicken", null],
+  ["Cape Fear Seafood", null],
+  ["Dead Dog Saloon", 15],
+  ["Sea Captain's House", 4],
+  ["Frank's", 133],
+];
+function localCard([name, ids, where, said]) {
+  const found = [].concat(ids || []).map(id => { const p = PLACES.find(x => x.id === id); if (!p) throw new Error("locals page: no place " + id); return p; });
+  const area = p => p.area === "MarshWalk" ? "MarshWalk, Murrells Inlet" : p.area;
+  const meta = found.length ? [...found.map(area), where].filter(Boolean).join(found.length > 1 ? " & " : " · ") : where;
+  const slugs = found.filter(p => SPOT_SLUG[p.id]);
+  const title = slugs.length ? `<a href="../spot/${SPOT_SLUG[slugs[0].id]}/">${esc(name)}</a>` : esc(name);
+  const acts = found.map(p => {
+    const label = found.length > 1 ? " (" + p.area + ")" : "";
+    const dir = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(p.n.replace(/ \(.*\)$/, "") + ", " + p.area + ", SC")}`;
+    return `${SPOT_SLUG[p.id] ? `<a href="../spot/${SPOT_SLUG[p.id]}/">Details${esc(label)}</a>` : ""}<a href="${dir}" target="_blank" rel="noopener">Directions${esc(label)}</a>`;
+  }).join("");
+  const em = found.length ? found[0].e : "🍽";
+  return `<li class="spot"><div class="em">${em}</div><div><h3 style="margin:0">${title}</h3>${meta ? `<div class="meta">${esc(meta)}</div>` : ""}${said ? `<div class="hol">${esc(said)}</div>` : ""}${acts ? `<div class="acts">${acts}</div>` : ""}</div></li>`;
+}
+const LOCALS_PAGE = {
+  slug: "what-myrtle-beach-locals-recommend", title: "What Myrtle Beach Locals Recommend: Where They Eat", h1: "What Myrtle Beach locals recommend",
+  desc: "We asked locals on Reddit where they actually eat on the Grand Strand. Here are the restaurants they named, with the dishes they mentioned.",
+  body: `<p>We asked locals on Reddit where they actually eat. These places came up again and again.</p>
+<h2>Recommended more than once</h2>
+<ol>${LOCALS_TOP.map(localCard).join("\n")}</ol>
+<h2>Also mentioned</h2>
+<p>Each of these got one mention.</p>
+<ol>${LOCALS_ONCE.map(localCard).join("\n")}</ol>
+<p class="fine">Dishes and notes are what commenters told us in November 2026, and we haven't checked them all. Menus, hours and locations change, so call ahead before you go.</p>
+<p><a class="cta" href="../share-your-pick/">🙋 Share your Local Pick</a> <a class="cta" href="../">🗺 See the map</a></p>`,
+};
+
 const urls = [SITE, ...HAND_PAGES.map(o => SITE + o.slug + "/")];
 for (const cfg of PAGES) {
   let spots = cfg.kind === "do" ? THINGS.filter(cfg.match) : sortSpots(PLACES.filter(cfg.match));
@@ -1529,11 +1595,11 @@ for (const cfg of PAGES) {
 }
 
 const STYLE = page(PAGES[0], []).match(/<style>[\s\S]*?<\/style>/)[0];
-for (const cfg of INFO) {
+for (const cfg of INFO.concat(LOCALS_PAGE)) {
   const dir = path.join(ROOT, cfg.slug);
   fs.mkdirSync(dir, {recursive: true});
   fs.writeFileSync(path.join(dir, "index.html"), infoPage(cfg, STYLE));
-  urls.push(SITE + cfg.slug + "/");
+  if (cfg !== LOCALS_PAGE) urls.push(SITE + cfg.slug + "/");
   console.log(cfg.slug);
 }
 

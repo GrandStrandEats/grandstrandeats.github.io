@@ -234,6 +234,7 @@ const GUIDES_EAT = [
   ["🎄", "Christmas lights & events", "christmas-lights-myrtle-beach"],
   ...(new Date() < new Date("2026-12-26") ? [["🍽", "Open on Christmas", "restaurants-open-christmas-day-myrtle-beach"]] : []),
   ...(new Date() < new Date("2026-11-27") ? [["🦃", "Open on Thanksgiving", "restaurants-open-thanksgiving-myrtle-beach"]] : []),
+  ["🙋", "Locals recommend", "what-myrtle-beach-locals-recommend"],
   ["🌊", "On the water", "waterfront-restaurants-myrtle-beach"],
   ["🦐", "Seafood", "seafood-restaurants-myrtle-beach"],
   ["🦀", "Seafood buffets", "buffets-myrtle-beach"],
