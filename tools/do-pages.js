@@ -3,7 +3,7 @@ module.exports = [
   {
     slug: "christmas-lights-myrtle-beach",
     kind: "do",
-    title: "Christmas Lights & Holiday Events in Myrtle Beach (2026)",
+    title: "Christmas in Myrtle Beach 2026: Lights, Parades & Events",
     h1: "Christmas lights & holiday events in Myrtle Beach",
     desc: "Christmas lights, tree lightings, parades and holiday shows in Myrtle Beach and the Grand Strand for 2026, with dates, times and prices, on a free local map.",
     intro: "The Grand Strand lights up from mid-November through New Year's. Here are the 2026 light displays, tree lightings, parades and Christmas shows from North Myrtle Beach down to Murrells Inlet, with dates and times taken from each event's official listing. Every one is on our free map, so you can pair it with a local place to eat. Last checked November 10, 2026.",

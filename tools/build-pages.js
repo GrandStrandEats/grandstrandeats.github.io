@@ -742,7 +742,7 @@ const PAGES = [
   },
   {
     slug: "conway-sc-restaurants",
-    title: "Conway SC Restaurants Near Me: 40 Local Places to Eat",
+    title: "Conway SC Restaurants Near Me: See What's Open Now",
     h1: "Restaurants near me in Conway, SC",
     desc: "Looking for a restaurant near you in Conway, SC? 40 local spots for breakfast, lunch and dinner, downtown, on the Riverwalk and near CCU, with hours, directions and a map of what is open now. No chains.",
     intro: "Looking for food in Conway? Here is every local restaurant in Conway on our map, with a website link and directions for each one. Tap 'See them on the map' to see what's open right now. Conway is the Horry County seat, about 20 minutes inland from Myrtle Beach on the Waccamaw River, and it's home to Coastal Carolina University.",
@@ -1048,7 +1048,7 @@ const PAGES = [
   },
   {
     slug: "buffets-myrtle-beach",
-    title: "Seafood Buffets Near Myrtle Beach: All-You-Can-Eat Crab Legs",
+    title: "Cheapest Seafood Buffet in Myrtle Beach? Prices + Crab Legs",
     h1: "Buffets in Myrtle Beach, including seafood buffets with crab legs",
     desc: "Local Myrtle Beach seafood buffets with all-you-can-eat crab legs, plus Asian, hibachi and Southern buffets. Prices from each restaurant's own website, map and hours.",
     intro: "Calabash-style seafood buffets are a Myrtle Beach tradition, and all-you-can-eat crab legs are the main draw. These are the local buffets on our map, with crab leg and price details taken from each restaurant's own website. Prices change by season, so check before you go. Last checked November 17, 2026.",
