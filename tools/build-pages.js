@@ -1215,6 +1215,9 @@ function spot(p, note) {
 // "You might also like" box under each guide list: the seasonal page first, then hand-picked related guides.
 // Swap SEASONAL when the season changes (Christmas lights until early Jan 2027).
 const SEASONAL = "christmas-lights-myrtle-beach";
+// Second holiday page, linked everywhere through Christmas Day (added 2026-11-30); drops off by itself on the first build after 12/25.
+const HOLIDAY_EATS = "restaurants-open-christmas-day-myrtle-beach";
+const holidayEats = () => new Date().toISOString().slice(0, 10) <= "2026-12-25";
 const RELATED = {
   "diners-drive-ins-and-dives-myrtle-beach": ["seafood-restaurants-myrtle-beach","cheap-eats-myrtle-beach","buffets-myrtle-beach"],
   "restaurants-open-thanksgiving-myrtle-beach": ["restaurants-open-christmas-day-myrtle-beach","buffets-myrtle-beach","family-restaurants-myrtle-beach","steakhouses-myrtle-beach"],
@@ -1265,8 +1268,9 @@ const HAND_PAGES = [
   {slug: "new-years-eve-dinner-myrtle-beach", h1: "New Year's Eve dinner & parties 2026"},
 ];
 function likes(cfg, title) {
-  const slugs = [SEASONAL, ...(RELATED[cfg.slug] || [])].filter((x, i, a) => x !== cfg.slug && a.indexOf(x) === i);
-  const list = slugs.map(x => PAGES.concat(HAND_PAGES).find(o => o.slug === x)).filter(Boolean).slice(0, 4);
+  const season = holidayEats() ? [SEASONAL, HOLIDAY_EATS] : [SEASONAL];
+  const slugs = [...season, ...(RELATED[cfg.slug] || [])].filter((x, i, a) => x !== cfg.slug && a.indexOf(x) === i);
+  const list = slugs.map(x => PAGES.concat(HAND_PAGES).find(o => o.slug === x)).filter(Boolean).slice(0, 3 + season.length);
   return list.length ? `<section class="like"><h2>${title || "You might also like"}</h2><div>${list.map(o => `<a href="../${o.slug}/">${esc(o.h1)}<span>→</span></a>`).join("")}</div></section>` : "";
 }
 
@@ -1275,9 +1279,10 @@ function likes(cfg, title) {
 const SEASON_TEXT = "🎄 Christmas lights & holiday events on the Grand Strand";
 const TODAY = new Date().toISOString().slice(0, 10);
 function banner(slug, up) {
-  if (slug === SEASONAL) return "";
   const over = slug === "restaurants-open-thanksgiving-myrtle-beach" && TODAY > "2026-11-26";
-  return `<a class="season-b" href="${up}${SEASONAL}/">${over ? "Thanksgiving is over for this year. Next up: " : ""}${SEASON_TEXT}<span>→</span></a>`;
+  const list = slug === SEASONAL ? [] : [[SEASONAL, SEASON_TEXT]];
+  if (holidayEats()) list[over ? "unshift" : "push"]([HOLIDAY_EATS, "🍽️ Restaurants open Christmas Eve & Christmas Day"]);
+  return list.map(([to, text], i) => `<a class="season-b" href="${up}${to}/">${over && !i ? "Thanksgiving is over for this year. Next up: " : ""}${text}<span>→</span></a>`).join("");
 }
 const BAR_CSS = `.season-b{display:flex;justify-content:space-between;gap:10px;align-items:center;margin:14px 0 0;background:#fff4e8;color:#7a3b00;border:1.5px solid #ffcf9e;border-radius:14px;padding:10px 14px;font-weight:800;font-size:14px;text-decoration:none}.season-b span{font-size:16px}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .season-b{background:#2b2016;color:#ffcf9e;border-color:#5a3a1c}}
