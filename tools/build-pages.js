@@ -744,7 +744,7 @@ const PAGES = [
     slug: "conway-sc-restaurants",
     title: "Conway SC Restaurants Near Me: See What's Open Now",
     h1: "Restaurants near me in Conway, SC",
-    desc: "Looking for a restaurant near you in Conway, SC? 40 local spots for breakfast, lunch and dinner, downtown, on the Riverwalk and near CCU, with hours, directions and a map of what is open now. No chains.",
+    desc: "Looking for a restaurant near you in Conway, SC? 39 local spots for breakfast, lunch and dinner, downtown, on the Riverwalk and near CCU, with hours, directions and a map of what is open now. No chains.",
     intro: "Looking for food in Conway? Here is every local restaurant in Conway on our map, with a website link and directions for each one. Tap 'See them on the map' to see what's open right now. Conway is the Horry County seat, about 20 minutes inland from Myrtle Beach on the Waccamaw River, and it's home to Coastal Carolina University.",
     guide: [
       {h: "Where can I get lunch in Conway, SC?", p: [
@@ -753,17 +753,22 @@ const PAGES = [
         "<strong>Something different.</strong> Caribbean Jerk Cuisine serves Jamaican food, Kosta Bowls does bowls, and CW's Wings and Ribs and Toyama Hibachi and Wings both do wings.",
         "<strong>Mexican.</strong> Bonfire Taqueria, El Patio, El Cerro Mexican Bar and Grill, Margaritas Mexican Restaurant and Loca Luna Cantina.",
         "<strong>Chinese and Asian.</strong> Lin's Garden, Szechuan Chinese, Spice C and Jo Hibachi.",
+        "<strong>All-you-can-eat barbecue.</strong> Big D's BBQ Trough on Church Street listed its lunch buffet at $13.50, dinner buffet at $17.50 (dinner adds ribs, pork chops and catfish), $10 for children 5 to 10 and free for 4 and under. Prices can change, so call to confirm.",
       ]},
       {h: "Where can I get breakfast or coffee in Conway?", p: [
         "<strong>Oliver's and Trestle Restaurant are the breakfast spots on our Conway list, and C3 Coffee Bar and Liberty Brew Coffee are the coffee shops.</strong>",
-        "Our listing shows Oliver's open on weekdays from 6:30 AM, and Trestle Restaurant open seven days a week, with shorter hours on Sunday. C3 Coffee Bar opens at 6 AM on weekdays.",
-        "Kosta Bowls opens at 9 AM Monday through Saturday if you want something lighter.",
+        "<strong>Trestle.</strong> The cafe at 308 Main Street serves breakfast from 7 to 10:30 AM on weekdays and until 11 on Saturday, with Sunday brunch from 10 AM to 2 PM. Its menu listed a $6.50 breakfast plate (grits, two eggs, meat and sourdough toast) when we checked, and there's a separate breakfast menu for kids under 12. The bakery at 322 Main Street sells sourdough, donuts and pastries Monday through Saturday.",
+        "<strong>Oliver's.</strong> This family-run spot, now in its fourth generation, lists breakfast sandwiches and hash rounds on weekdays from 6:30 to 11 AM, then lunch until 3 PM. The dining room closes at 2:30 and the drive-thru stays open until 3.",
+        "C3 Coffee Bar opens at 6 AM on weekdays, and Kosta Bowls opens at 9 AM Monday through Saturday if you want something lighter.",
       ]},
       {h: "What are the best restaurants in Conway for dinner?", p: [
         "<strong>For a nice dinner in Conway, Rivertown Bistro and Whitaker's are the two spots on our date-night list.</strong> Both show three dollar signs, the top price level on our map.",
         "<strong>Italian and sushi.</strong> Leone's Restaurant is Italian, Ichiban does sushi and Japanese, and Whitaker's is fusion and sushi.",
-        "<strong>Casual dinner and a drink.</strong> Crooked Oak Tavern, Palmetto Taps, Crafty Rooster, The American Tavern, The Coop Bar & Grill and Coastal Ale House.",
+        "<strong>Casual dinner and a drink.</strong> Crooked Oak Tavern, Palmetto Taps, Crafty Rooster, The Coop Bar & Grill and Coastal Ale House.",
         "<strong>With kids.</strong> Anto's Pizza Romana, Chantis and River City Cafe are marked family-friendly, and Stella's Homemade Ice Cream is the place for dessert.",
+        "<strong>Rivertown Bistro or Whitaker's?</strong> Rivertown has been in historic downtown since 1994, with a seasonal menu rooted in Southern cooking, an upstairs deck over downtown and a private dining room. Whitaker's leans toward sushi and poke bowls, offers vegan and gluten-free menus (the kitchen itself isn't gluten-free), and listed weekday happy hour specials such as $5 house liquor and $6 drafts.",
+        "<strong>Pizza night.</strong> Anto's Pizza Romana, open Tuesday through Saturday from 11 AM to 8 PM, makes a thin, foldable round pie and a 16-inch square Roman pie cut into 12 pieces. Chantis makes 10-inch pizzas, with Music Bingo on Wednesdays at 7 PM and live music on Thursday evenings. Both offer a gluten-free cauliflower crust.",
+        "<strong>Taproom.</strong> Palmetto Taps is a pour-your-own taproom in the historic Jerry Cox building, with more than 40 taps, a patio, board games and cornhole. Dogs are welcome outside.",
         "Several Conway spots close on Sunday or Monday. Open the map to see today's hours before you go.",
       ]},
       {h: "Which Conway restaurants are open on Sunday and Monday?", p: [
@@ -833,7 +838,7 @@ const PAGES = [
         "<strong>Breakfast that runs into lunch.</strong> Blueberry's Grill serves breakfast and lunch, so it's a good pick if your group can't agree on which meal it is.",
       ]},
       {h: "Where can I get lunch in North Myrtle Beach?", p: [
-        "<strong>In North Myrtle Beach, Kitchen Table serves breakfast and lunch, Taco Mundo does tacos, and Big D's BBQ Trough does barbecue.</strong> Souffle's is a brunch café if you want something a little nicer.",
+        "<strong>In North Myrtle Beach, Kitchen Table serves breakfast and lunch and Taco Mundo does tacos.</strong> Souffle's is a brunch café if you want something a little nicer.",
         "Barefoot Landing and Main Street both have more casual lunch spots within walking distance of each other. See our <a href=\"../barefoot-landing-restaurants/\">Barefoot Landing guide</a> and <a href=\"../north-myrtle-beach-restaurants/\">North Myrtle Beach guide</a>.",
       ]},
       {h: "Where can I get lunch in Surfside Beach, Garden City or Murrells Inlet?", p: [
@@ -843,7 +848,7 @@ const PAGES = [
       ]},
       {h: "Where can I get lunch in the Market Common or Conway?", p: [
         "<strong>At the Market Common, Bowled does poke and bowls, and Tidal Creek Brewhouse has a café menu with its beer.</strong>",
-        "<strong>In Conway</strong>, Cheesesteak U does sandwiches, Kosta Bowls does bowls, Crafty Rooster does burgers, Chantis does pizza and sandwiches, and CW's Wings and Ribs and Toyama Hibachi and Wings both do wings. See our <a href=\"../conway-sc-restaurants/\">Conway guide</a> for more.",
+        "<strong>In Conway</strong>, Big D's BBQ Trough has a barbecue lunch buffet, Cheesesteak U does sandwiches, Kosta Bowls does bowls, Crafty Rooster does burgers, Chantis does pizza and sandwiches, and CW's Wings and Ribs and Toyama Hibachi and Wings both do wings. See our <a href=\"../conway-sc-restaurants/\">Conway guide</a> for more.",
       ]},
       {h: "When is the best time to get lunch at the beach?", p: [
         "<strong>Eat before noon or after 1:30 PM in summer to skip the lunch rush.</strong> On rainy days every lunch spot near the beach fills up at once, so go early or call ahead for takeout.",
@@ -861,7 +866,7 @@ const PAGES = [
       ["Where can I get lunch near me in Myrtle Beach?", "Tap \"See them on the map\" on this page and use Near me. The free Grand Strand Eats map sorts local lunch spots by distance and shows which ones are open right now."],
       ["What's a good cheap lunch in Myrtle Beach?", "Barbecue at Little Pigs BBQ, Fullbelly BBQ or Simply Southern Smokehouse, tacos at Tu Taco, or soul food at Big Mike's Soul Food. All show one dollar sign on our map."],
       ["Where can I get lunch on the water in Myrtle Beach?", "RipTydz Oceanfront Grille & Rooftop Bar serves burgers on a rooftop over the ocean, and the Pier Snack Bar in Garden City sits right on the pier. See our waterfront guide for more."],
-      ["Where can I get lunch in North Myrtle Beach?", "Kitchen Table for breakfast and lunch, Taco Mundo for tacos, Big D's BBQ Trough for barbecue, or Souffle's for brunch."],
+      ["Where can I get lunch in North Myrtle Beach?", "Kitchen Table for breakfast and lunch, Taco Mundo for tacos, or Souffle's for brunch."],
     ],
     match: p => LUNCH.test(p.c),
     stay: ["Myrtle Beach", "North Myrtle Beach", "Surfside Beach"],
@@ -1018,8 +1023,8 @@ const PAGES = [
       {h: "What are the best kid-friendly restaurants in Myrtle Beach?", p: [
         "<strong>For breakfast with kids, go to a pancake house. For dinner, a seafood buffet, pizza place or barbecue joint keeps everyone happy, and a dinner show makes it a night out.</strong>",
         "<strong>Pancake houses.</strong> Donald's Pancake House and Pan American Pancake & Omelette House in Myrtle Beach, Golden Egg Pancake House, Omega Pancake House and Johnny D's Waffles in Surfside Beach, and Hot Stacks Pancake House in North Myrtle Beach.",
-        "<strong>Seafood buffets.</strong> Captain George's Seafood Restaurant and The Original Benjamin's Calabash Buffet in Myrtle Beach, The Giant Crab in North Myrtle Beach, and Crabby Mike's Calabash Seafood in Surfside Beach. Buffets let picky eaters fill up on whatever they like.",
-        "<strong>Barbecue.</strong> Little Pigs BBQ, Fullbelly BBQ and Simply Southern Smokehouse in Myrtle Beach, and Big D's BBQ Trough in North Myrtle Beach.",
+        "<strong>Seafood buffets.</strong> Captain George's Seafood Restaurant and The Original Benjamin's Calabash Buffet and The Giant Crab in Myrtle Beach, and Crabby Mike's Calabash Seafood in Surfside Beach. Buffets let picky eaters fill up on whatever they like.",
+        "<strong>Barbecue.</strong> Little Pigs BBQ, Fullbelly BBQ and Simply Southern Smokehouse in Myrtle Beach, and Big D's BBQ Trough in Conway.",
       ]},
       {h: "Are there dinner shows for kids in Myrtle Beach?", p: [
         "<strong>Yes. Pirate's Voyage Dinner & Show and Medieval Times are both dinner shows in Myrtle Beach where you eat while you watch.</strong> They're among the most popular family nights out on the Grand Strand. Book tickets ahead, especially in summer.",
@@ -1041,7 +1046,7 @@ const PAGES = [
     faq: [
       ["What are good family restaurants in Myrtle Beach?", "Popular local picks include pancake houses like Donald's Pancake House, seafood buffets like Captain George's, barbecue at Little Pigs BBQ or Simply Southern Smokehouse, and dinner shows like Pirate's Voyage and Medieval Times."],
       ["Where can I take kids to breakfast in Myrtle Beach?", "Donald's Pancake House and Pan American Pancake & Omelette House in Myrtle Beach, Golden Egg Pancake House and Johnny D's Waffles in Surfside Beach, or Hot Stacks Pancake House in North Myrtle Beach."],
-      ["Are there seafood buffets in Myrtle Beach?", "Yes. Captain George's Seafood Restaurant, The Original Benjamin's Calabash Buffet, The Giant Crab in North Myrtle Beach and Crabby Mike's in Surfside Beach are all on our map."],
+      ["Are there seafood buffets in Myrtle Beach?", "Yes. Captain George's Seafood Restaurant, The Original Benjamin's Calabash Buffet, The Giant Crab in Myrtle Beach and Crabby Mike's in Surfside Beach are all on our map."],
     ],
     match: p => p.tags.includes("family") && checked(p),
     stay: ["Myrtle Beach", "North Myrtle Beach", "Surfside Beach"],
@@ -1051,21 +1056,33 @@ const PAGES = [
     title: "Cheapest Seafood Buffet in Myrtle Beach? Prices + Crab Legs",
     h1: "Buffets in Myrtle Beach, including seafood buffets with crab legs",
     desc: "Local Myrtle Beach seafood buffets with all-you-can-eat crab legs, plus Asian, hibachi and Southern buffets. Prices from each restaurant's own website, map and hours.",
-    intro: "Calabash-style seafood buffets are a Myrtle Beach tradition, and all-you-can-eat crab legs are the main draw. These are the local buffets on our map, with crab leg and price details taken from each restaurant's own website. Prices change by season, so check before you go. Last checked November 17, 2026.",
+    intro: "Calabash-style seafood buffets are a Myrtle Beach tradition, and all-you-can-eat crab legs are the main draw. These are the local buffets on our map, with crab leg and price details taken from each restaurant's own website. Prices change by season, so check before you go. Last checked November 30, 2026.",
     guide: [
       {h: "Where can I get all-you-can-eat crab legs in Myrtle Beach?", p: [
         "<strong>Captain George's, Captain Benjamin's, The Original Benjamin's and Crabby Mike's all list crab legs on their seafood buffets.</strong> Captain George's and Captain Benjamin's are in Myrtle Beach, The Original Benjamin's is on Restaurant Row, and Crabby Mike's is in Surfside Beach.",
-        "The Giant Crab in North Myrtle Beach is another long-running Calabash-style seafood buffet near Barefoot Landing.",
+        "The Giant Crab is on Restaurant Row at 9597 North Kings Highway in Myrtle Beach, next door to The Original Benjamin's. Its buffet lists all-you-can-eat snow crab, a raw bar, a carving station with prime rib, and made-to-order hibachi and pasta stations, with views of the Intracoastal Waterway.",
       ]},
       {h: "How much is a seafood buffet in Myrtle Beach?", p: [
         "<strong>Expect about $45 to $55 per adult for a seafood buffet with crab legs.</strong> Captain George's lists its all-you-can-eat seafood buffet at $51.99, with a Sunday adult buffet for $46.99 from noon to 4 PM. Captain Benjamin's early bird price is $44.99 if you're seated before 5 PM, $10 off the regular price.",
-        "Kids' prices are lower at most buffets, and some run weekday specials. Check each restaurant's website or Facebook page before you go.",
+        "<strong>Kids and January.</strong> Captain George's lists $26.99 for ages 5 to 12 and $5.99 for 4 and under, plus a Winter Feast buffet at $46.99 for all of January 2027.",
+        "Prices change, so check each restaurant's website or Facebook page before you go.",
       ]},
       {h: "What is a Calabash seafood buffet?", p: [
         "<strong>Calabash style means seafood that's lightly breaded and fried, named after the fishing town of Calabash, North Carolina, just north of the Grand Strand.</strong> A Calabash buffet adds crab legs, steamed shrimp, oysters, fried fish, hush puppies and Southern sides, usually with a dessert bar.",
       ]},
+      {h: "How are the seafood buffets different?", p: [
+        "<strong>Pick by what your group cares about: hours, spread or setting.</strong>",
+        "<strong>The Original Benjamin's</strong> lists more than 170 items, a cook-to-order pasta bar, an in-house bakery and a to-go buffet. It seats up to 1,000 in 11 dining rooms with nautical collections, is wheelchair accessible, says it uses no peanut oil, and has on-site parking, including for buses.",
+        "<strong>Captain George's</strong> lists more than 70 items, with snow crab legs and steamed shrimp every day, she-crab soup, carved sirloin, brisket and a homemade dessert bar. It also has an à la carte menu, a kids' menu and on-site parking.",
+        "<strong>Captain Benjamin's</strong> on South Kings Highway lists snow crab, blue crab and crawfish, plus pizza and chicken strips, a chocolate fountain and a build-your-own ice cream bar.",
+        "<strong>Crabby Mike's</strong> in Surfside Beach listed Friday and Saturday from 4 PM only when we checked, with more than 100 items, prime rib and snow crab. It has a no-sharing, no-doggie-bag policy.",
+      ]},
+      {h: "Do Myrtle Beach seafood buffets take reservations?", p: [
+        "<strong>It depends on the buffet.</strong> The Original Benjamin's takes reservations only for groups of 20 or more and says summer is usually first-come, first-served. Captain Benjamin's has an online reservation request form. For Captain George's, contact the location you plan to visit.",
+      ]},
       {h: "Are there buffets in Myrtle Beach besides seafood?", p: [
-        "<strong>Yes. Sakura Hibachi Buffet in North Myrtle Beach and Taste of Asia Buffet in Myrtle Beach serve Asian buffets, and Judy Boone's in Murrells Inlet and Coppers in Conway serve Southern-style food.</strong> These cost less than the seafood buffets and work well for a quick family meal.",
+        "<strong>Yes. Sakura Hibachi Buffet in North Myrtle Beach and Taste of Asia Buffet in Myrtle Beach serve Asian buffets, and Judy Boone's in Murrells Inlet and Coppers in Conway serve Southern-style food.</strong> The prices we found here are well below the seafood buffets.",
+        "<strong>Sakura</strong> listed a $14.69 weekday lunch, $15.99 Saturday lunch and $18.99 Monday through Thursday dinner, with sushi, hibachi and more than 200 items. <strong>Judy Boone's</strong> listed lunch at $11.99, dinner at $17.99 and a $12.99 Sunday lunch buffet; it's closed Monday.",
       ]},
     ],
     tips: [
@@ -1136,12 +1153,12 @@ const PAGES = [
         "<strong>Breakfast is the cheapest meal out.</strong> Donald's Pancake House, Pan American Pancake & Omelette House and Blueberry's Grill all show one dollar sign.",
       ]},
       {h: "Where can I eat cheap in North Myrtle Beach and Surfside Beach?", p: [
-        "<strong>In North Myrtle Beach, try Big D's BBQ Trough, Taco Mundo, Sunday Best Jamaican Cuisine, Hoskin's Restaurant or Kitchen Table.</strong> Hot Stacks Pancake House is the budget breakfast pick.",
+        "<strong>In North Myrtle Beach, try Taco Mundo, Sunday Best Jamaican Cuisine, Hoskin's Restaurant or Kitchen Table.</strong> Hot Stacks Pancake House is the budget breakfast pick.",
         "<strong>In Surfside Beach, try Hamburger Joe's, River City Cafe, Fat Jack's Wings & Things or Pizza Hyena.</strong> For breakfast, Surf Diner, Wooden Spoon, Golden Egg Pancake House and Johnny D's Waffles are all one dollar sign.",
         "<strong>Murrells Inlet and Garden City.</strong> Sam's Corner does hot dogs, River City Cafe does burgers, and the Pier Snack Bar in Garden City sits right on the pier.",
       ]},
       {h: "Is Conway cheaper than Myrtle Beach for eating out?", p: [
-        "<strong>Often, yes. Conway's restaurants cater mostly to locals and college students, and many show one dollar sign on our map.</strong> Try Cheesesteak U, Kosta Bowls, Bonfire Taqueria, El Patio, CW's Wings and Ribs, Chantis or Trestle Restaurant. See our <a href=\"../conway-sc-restaurants/\">Conway guide</a>.",
+        "<strong>Often, yes. Conway's restaurants cater mostly to locals and college students, and many show one dollar sign on our map.</strong> Try Big D's BBQ Trough, Cheesesteak U, Kosta Bowls, Bonfire Taqueria, El Patio, CW's Wings and Ribs, Chantis or Trestle Restaurant. See our <a href=\"../conway-sc-restaurants/\">Conway guide</a>.",
       ]},
       {h: "How can I save money eating out at the beach?", p: [
         "<strong>Eat your big meal at lunch, share plates, and skip the oceanfront tourist strip for dinner.</strong> Lunch menus are usually cheaper than dinner, and spots a few blocks off the ocean often cost less than the ones on it.",
@@ -1158,7 +1175,7 @@ const PAGES = [
     faq: [
       ["What are cheap places to eat in Myrtle Beach?", "Little Pigs BBQ, Fullbelly BBQ, Simply Southern Smokehouse, Tu Taco, Big Mike's Soul Food and Reggae Island Grill are all one dollar sign on our map. For breakfast, try Donald's Pancake House or Pan American Pancake & Omelette House."],
       ["What's the cheapest meal to eat out at the beach?", "Breakfast. Pancake houses on the Grand Strand are cheap and filling, and lunch is usually cheaper than dinner at sit-down restaurants."],
-      ["Where can I find cheap food in North Myrtle Beach?", "Big D's BBQ Trough, Taco Mundo, Sunday Best Jamaican Cuisine, Hoskin's Restaurant, Kitchen Table and Hot Stacks Pancake House all show one dollar sign on our map."],
+      ["Where can I find cheap food in North Myrtle Beach?", "Taco Mundo, Sunday Best Jamaican Cuisine, Hoskin's Restaurant, Kitchen Table and Hot Stacks Pancake House all show one dollar sign on our map."],
     ],
     match: p => p.p === 1 && checked(p) && !/bar$|lounge|daiquiri/i.test(p.c),
     stay: ["Myrtle Beach", "North Myrtle Beach", "Surfside Beach"],
