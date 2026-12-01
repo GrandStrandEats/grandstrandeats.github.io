@@ -1626,7 +1626,7 @@ const SKIP_NOTES = /thanksgiving/;
 // Spot pages with no "What to know" notes are thin (name/address/hours only): noindex + left out of the sitemap (AdSense "low value content", 2026-11-17).
 function spotNotes(p) {
   const guides = EAT_PAGES.filter(c => c.match(p));
-  return [...new Set([p.d, ...guides.filter(c => c.notes && !SKIP_NOTES.test(c.slug)).map(c => c.notes[p.id])].filter(Boolean))];
+  return [...new Set([p.d, ...guides.filter(c => c.notes && !SKIP_NOTES.test(c.slug)).map(c => c.notes[p.id]), ...(p.more || [])].filter(Boolean))];
 }
 
 // No ad code on hidden (noindex) pages: AdSense should only see the pages with real content (2026-11-30).
