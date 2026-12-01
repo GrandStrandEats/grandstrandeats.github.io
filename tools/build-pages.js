@@ -1629,6 +1629,8 @@ function spotNotes(p) {
   return [...new Set([p.d, ...guides.filter(c => c.notes && !SKIP_NOTES.test(c.slug)).map(c => c.notes[p.id])].filter(Boolean))];
 }
 
+// No ad code on hidden (noindex) pages: AdSense should only see the pages with real content (2026-11-30).
+const AD_TAG = '<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1963548887313701" crossorigin="anonymous"></script>';
 function spotPage(p) {
   const slug = SPOT_SLUG[p.id], url = SITE + "spot/" + slug + "/";
   const cuisine = p.c.replace(/ · /g, ", ");
@@ -1680,7 +1682,7 @@ ${GTAG}
 <script type="application/ld+json">${JSON.stringify(crumbs)}</script>
 <script type="application/ld+json">${JSON.stringify({"@context": "https://schema.org", "@type": "FAQPage", mainEntity: faq.map(([q, a]) => ({"@type": "Question", name: q, acceptedAnswer: {"@type": "Answer", text: a}}))})}</script>
 ${robots}${STYLE.replace("</style>", ".facts{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:14px;margin:14px 0}.facts dt{font-size:12px;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:.04em;margin-top:8px}.facts dt:first-child{margin-top:0}.facts dd{margin:2px 0 0;font-size:15px}.crumb{font-size:13px;color:var(--muted);margin-top:14px}.crumb a{color:var(--brand);font-weight:700;text-decoration:none}</style>")}
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1963548887313701" crossorigin="anonymous"></script>
+${robots ? "" : AD_TAG}
 </head>
 <body>
 <div class="wrap">
@@ -1733,8 +1735,11 @@ for (const d of fs.readdirSync(path.join(ROOT, "spot"))) {
   const f = path.join(ROOT, "spot", d, "index.html");
   if (LIVE_SLUGS.has(d) || !fs.existsSync(f)) continue;
   const html = fs.readFileSync(f, "utf8");
-  if (/name="robots"/.test(html)) continue;
-  fs.writeFileSync(f, html.replace('<meta name="viewport"', '<meta name="robots" content="noindex, follow">\n<meta name="viewport"'));
+  if (/name="robots"/.test(html)) {
+    if (html.includes(AD_TAG)) fs.writeFileSync(f, html.replace(AD_TAG, ""));
+    continue;
+  }
+  fs.writeFileSync(f, html.replace(AD_TAG, "").replace('<meta name="viewport"', '<meta name="robots" content="noindex, follow">\n<meta name="viewport"'));
   staleHidden++;
 }
 console.log("old spot pages newly hidden", staleHidden);
