@@ -6,8 +6,15 @@ module.exports = [
     title: "Christmas in Myrtle Beach 2026: Lights, Parades & Events",
     h1: "Christmas lights & holiday events in Myrtle Beach",
     desc: "Christmas lights, tree lightings, parades and holiday shows in Myrtle Beach and the Grand Strand for 2026, with dates, times and prices, on a free local map.",
-    intro: "The Grand Strand lights up from mid-November through New Year's. Here are the 2026 light displays, tree lightings, parades and Christmas shows from North Myrtle Beach down to Murrells Inlet, with dates and times taken from each event's official listing. Every one is on our free map, so you can pair it with a local place to eat. Last checked November 10, 2026.",
+    intro: "The Grand Strand lights up from mid-November through New Year's. Here are the 2026 light displays, tree lightings, parades and Christmas shows from North Myrtle Beach down to Murrells Inlet, with dates and times taken from each event's official listing. Every one is on our free map, so you can pair it with a local place to eat. Updated December 1, 2026 with what's still coming up.",
     guide: [
+      {h: "What Christmas events are happening in Myrtle Beach in December 2026?", p: [
+        "<strong>December has a tree lighting or parade almost every weekend, plus the big light displays every night.</strong> Here is what's still ahead, in date order. Every event below is listed on this page with its details.",
+        "<strong>Tue, Dec 1:</strong> North Myrtle Beach tree lighting at McLean Park, 6 PM. <strong>Thu, Dec 3:</strong> Surfside Beach tree lighting at Memorial Park, 4–8 PM, with the lighting at 6:30.",
+        "<strong>Sat, Dec 5:</strong> A Very Broadway Christmas Parade at Broadway at the Beach (11 AM), the North Myrtle Beach Christmas Parade on Main Street (5:30 PM), and the Murrells Inlet tree lighting at Morse Park Landing (4–6 PM). <strong>Sun, Dec 6:</strong> Murrells Inlet Christmas Parade, 3–6 PM.",
+        "<strong>Thu, Dec 10 and Dec 17:</strong> Rivertown Christmas Celebration in downtown Conway, 6–8 PM. <strong>Sat, Dec 12:</strong> Conway Christmas Parade (10 AM) and Surfside Beach Christmas Parade (2 PM). <strong>Sun, Dec 13:</strong> Barefoot Landing Holiday Golf Cart Parade, 1–3 PM.",
+        "<strong>Through the month:</strong> The Great Christmas Light Show (to Dec 30), Winter Wonderland at The Beach (to Jan 2), the MarshWalk Wonderland of Lights (to Dec 31) and Nights of a Thousand Candles (select nights to Jan 3). <strong>Thu, Dec 31:</strong> A Southern Times Square midnight ball drop at Market Common.",
+      ]},
       {h: "Where can you see Christmas lights in Myrtle Beach?", p: [
         "<strong>The three big light displays are Nights of a Thousand Candles at Brookgreen Gardens, The Great Christmas Light Show in North Myrtle Beach, and Winter Wonderland at The Beach on the Boardwalk.</strong> Each one is a different kind of night out.",
         "<strong>Nights of a Thousand Candles</strong> is a walk through the gardens in Murrells Inlet on select nights from Nov 27, 2026 to Jan 3, 2027, 4–9 PM. Tickets are required. <strong>The Great Christmas Light Show</strong> is a drive-through at the North Myrtle Beach Park & Sports Complex, Nov 23–Dec 30, 2026, closed on Thanksgiving and Christmas Day.",
@@ -32,6 +39,7 @@ module.exports = [
       "Parades close roads along the route. Get there early to park.",
     ],
     faq: [
+      ["What Christmas parades are in Myrtle Beach in December 2026?", "Dec 5: Broadway at the Beach (11 AM) and North Myrtle Beach (5:30 PM). Dec 6: Murrells Inlet (3–6 PM). Dec 12: Conway (10 AM) and Surfside Beach (2 PM). Dec 13: the Barefoot Landing Holiday Golf Cart Parade (1–3 PM). All are free."],
       ["When do the Christmas lights go up in Myrtle Beach?", "The first tree lighting is at Broadway at the Beach on Saturday, November 14, 2026. The big light displays open the week of Thanksgiving: The Great Christmas Light Show on Nov 23, Winter Wonderland at The Beach on Nov 25 and Nights of a Thousand Candles on Nov 27."],
       ["How much is Nights of a Thousand Candles?", "Tickets for 2026 are $40 for adults and $20 for kids ages 4–12, or $35 and $15 for Brookgreen Gardens members. It runs select nights from Nov 27, 2026 to Jan 3, 2027, 4–9 PM."],
       ["When is the MarshWalk Wonderland of Lights in Murrells Inlet?", "The MarshWalk Wonderland of Lights runs nightly from 5 to 11 PM, November 27 to December 31, 2026, and it is free. Santa's Village is on the MarshWalk on Fridays, Saturdays and Sundays from Nov 27 to Dec 20, 5 to 9 PM, and some activities cost extra."],
