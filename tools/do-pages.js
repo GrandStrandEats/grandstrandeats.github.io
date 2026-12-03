@@ -30,6 +30,24 @@ module.exports = [
         "<strong>Christmas shows start the first week of November and run through New Year's.</strong> The Carolina Opry Christmas Special runs Nov 2–Dec 31, 2026, and The South's Grandest Christmas Show at the Alabama Theatre runs Nov 2, 2026–Jan 2, 2027.",
         "Legends in Concert's A Rockin' Memphis Christmas runs Nov 3, 2026–Jan 1, 2027, and the Christmas show at Pirates Voyage runs Nov 4, 2026–Jan 2, 2027. All four are indoors, so they work on a cold or rainy night.",
       ]},
+      {h: "What is the best free Christmas lights display in Myrtle Beach?", p: [
+        "<strong>Winter Wonderland at The Beach on the Boardwalk and the MarshWalk Wonderland of Lights in Murrells Inlet are the two big free light displays on the Grand Strand.</strong> Winter Wonderland runs nightly 5–9 PM from Nov 25, 2026 to Jan 2, 2027. The MarshWalk lights run nightly 5–11 PM from Nov 27 to Dec 31, 2026, with waterfront restaurants right beside them for dinner.",
+        "If you want to pay for something bigger, Nights of a Thousand Candles at Brookgreen Gardens (tickets required) and The Great Christmas Light Show drive-through in North Myrtle Beach (charged by the vehicle) are the ticketed options.",
+      ]},
+      {h: "Where can you see Christmas lights in North Myrtle Beach, Murrells Inlet, Conway and Surfside Beach?", p: [
+        "<strong>North Myrtle Beach:</strong> The Great Christmas Light Show at the North Myrtle Beach Park &amp; Sports Complex, the tree lighting at McLean Park (Dec 1) and the Christmas Parade on Main Street (Dec 5, 5:30 PM). <strong>Murrells Inlet:</strong> Nights of a Thousand Candles at Brookgreen Gardens, the MarshWalk Wonderland of Lights and Santa's Village.",
+        "<strong>Conway:</strong> Rivertown Christmas Celebration in historic downtown (Dec 10 and 17, 6–8 PM) and the Conway Christmas Parade (Dec 12, 10 AM). <strong>Surfside Beach:</strong> the tree lighting at Memorial Park (Dec 3) and the Christmas parade (Dec 12, 2 PM). <strong>Myrtle Beach:</strong> Winter Wonderland on the Boardwalk and Broadway at the Beach.",
+      ]},
+      {h: "What Christmas things can you do with kids in Myrtle Beach?", p: [
+        "<strong>Santa's Village on the MarshWalk, the Great Christmas Light Show, the Murrells Inlet tree lighting and the parades are the easiest kid-friendly picks.</strong> The Murrells Inlet tree lighting (Dec 5, 4–6 PM) has cookies, hot cocoa, kids crafts and Santa and Mrs. Claus. Santa's Village is open Fridays, Saturdays and Sundays, 5–9 PM, through Dec 20, and some activities cost extra.",
+        "Need a quick family dinner first? See our <a href=\"../family-restaurants-myrtle-beach/\">kid-friendly family restaurants on the Grand Strand</a>.",
+      ]},
+      {h: "What can you do in Myrtle Beach on a cold or rainy December night?", p: [
+        "<strong>Go to a Christmas show. The Carolina Opry, the Alabama Theatre, Legends in Concert and Pirates Voyage all run indoor Christmas shows.</strong> The Dickens Christmas Show &amp; Festival is also indoors, though its 2026 dates (Nov 12–15) have passed.",
+      ]},
+      {h: "Where should you eat before or after the Christmas lights?", p: [
+        "<strong>Pick a place near the display.</strong> Each ticketed or drive-through event above lists nearby restaurants, from Hot Fish Club and Russell's near Brookgreen Gardens to the MarshWalk restaurants in Murrells Inlet. For December 24–25, see which <a href=\"../restaurants-open-christmas-day-myrtle-beach/\">restaurants are open on Christmas Eve and Christmas Day</a>. Note that The Great Christmas Light Show is closed Dec 25.",
+      ]},
     ],
     tips: [
       "Dates and times can change with the weather. Check the event's own website the day you go.",
@@ -44,6 +62,11 @@ module.exports = [
       ["How much is Nights of a Thousand Candles?", "Tickets for 2026 are $40 for adults and $20 for kids ages 4–12, or $35 and $15 for Brookgreen Gardens members. It runs select nights from Nov 27, 2026 to Jan 3, 2027, 4–9 PM."],
       ["When is the MarshWalk Wonderland of Lights in Murrells Inlet?", "The MarshWalk Wonderland of Lights runs nightly from 5 to 11 PM, November 27 to December 31, 2026, and it is free. Santa's Village is on the MarshWalk on Fridays, Saturdays and Sundays from Nov 27 to Dec 20, 5 to 9 PM, and some activities cost extra."],
       ["Is there a drive-through Christmas light show in Myrtle Beach?", "Yes. The Great Christmas Light Show at the North Myrtle Beach Park & Sports Complex runs Nov 23–Dec 30, 2026, with gates open 5:30–9:30 PM. It costs $25 per standard vehicle on Village Nights and $20 on select other nights through Dec 9. It is closed Nov 26 and Dec 25."],
+      ["What is free to do at Christmas in Myrtle Beach?", "Winter Wonderland at The Beach on the Boardwalk (nightly 5–9 PM to Jan 2, 2027), the MarshWalk Wonderland of Lights in Murrells Inlet (nightly 5–11 PM to Dec 31), plus the tree lightings and Christmas parades."],
+      ["Where can I see Christmas lights near Murrells Inlet?", "Nights of a Thousand Candles at Brookgreen Gardens (tickets required) and the free MarshWalk Wonderland of Lights, with Santa's Village on the MarshWalk Fridays through Sundays until Dec 20."],
+      ["Is the Great Christmas Light Show open on Christmas Day?", "No. It is closed Dec 25 and also closed Nov 26. It otherwise runs Nov 23–Dec 30, 2026, with gates open 5:30–9:30 PM."],
+      ["What Christmas shows are in Myrtle Beach in 2026?", "The Carolina Opry Christmas Special (Nov 2–Dec 31), The South's Grandest Christmas Show at the Alabama Theatre (Nov 2–Jan 2), A Rockin' Memphis Christmas at Legends in Concert (Nov 3–Jan 1) and the Christmas show at Pirates Voyage (Nov 4–Jan 2)."],
+      ["Where can I eat on Christmas Day in Myrtle Beach?", "Gulfstream Cafe, Carolina Roadhouse, California Dreaming, Black Drum Brewing at Kingston Resorts and New York Prime are among the spots open. See our full list of restaurants open on Christmas Eve and Christmas Day for hours and phone numbers."],
     ],
     match: p => p.tags.includes("holiday"),
     stay: ["Myrtle Beach", "North Myrtle Beach"],
