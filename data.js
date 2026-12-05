@@ -219,7 +219,7 @@ window.PLACES = [
   {id:259, n:"Island Bar & Grill", lat:33.62119, lon:-79.00173, area:"Surfside Beach", c:"Bar", e:"🍸", p:2, tags:[], h:null, v:"2026-11-21"},
   {id:262, n:"Cafe Piccolo", lat:33.43077, lon:-79.14278, area:"Pawleys Island", c:"Italian", e:"🍝", p:2, tags:["date"], h:"Mo-Sa 17:00-22:00", tel:"+18433143424", v:"2026-11-09"},
   {id:263, n:"Grecian Corner", lat:33.77741, lon:-78.79301, area:"Myrtle Beach", c:"Greek", e:"🥙", p:2, tags:[], h:"Mo-Sa 11:00-19:00; Su 12:00-19:00", tel:"+18434499234", tel:"+18434499234", v:"2026-12-05"},
-  {id:264, n:"99 Bar & Grill", lat:33.67877, lon:-78.89447, area:"Myrtle Beach", c:"American · Pizza", e:"🍽", p:2, tags:[], h:"Mo-Su 10:00-22:00", hn:"Temporarily closed"},
+  {id:264, n:"99 Bar & Grill", lat:33.67877, lon:-78.89447, area:"Myrtle Beach", c:"American · Pizza", e:"🍽", p:2, tags:[], h:null, hn:"Temporarily closed"},
   {id:265, n:"NAAR Hookah Cafe", lat:33.70306, lon:-78.90375, area:"Myrtle Beach", c:"Cafe", e:"☕", p:1, tags:["family"], h:null},
   {id:267, n:"Ramando's Italian Grill", lat:33.70198, lon:-78.87315, area:"Myrtle Beach", c:"Italian", e:"🍝", p:2, tags:[], h:"Mo-Sa 16:00-21:00", tel:"+18436267060", v:"2026-12-05"},
   {id:268, n:"El Cerro Mexican Bar & Grill", lat:33.71807, lon:-78.87599, area:"Myrtle Beach", c:"Mexican", e:"🌮", p:1, tags:[], h:null},
