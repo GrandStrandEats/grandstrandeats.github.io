@@ -917,7 +917,7 @@ const PAGES = [
   },
   {
     slug: "broadway-at-the-beach-restaurants",
-    title: "Broadway at the Beach Restaurants: Best Local Places to Eat",
+    title: "Restaurants at Broadway at the Beach: Local Food List",
     h1: "Restaurants at Broadway at the Beach",
     desc: "Local restaurants, bars and treats in and around Broadway at the Beach in Myrtle Beach, including Celebrity Square, with prices and a free map of what's open now.",
     intro: "Spending the day at Broadway at the Beach? These are the restaurants, bars, coffee and treat shops on our map in and right around Broadway, the big shopping and entertainment area on the lake in Myrtle Beach. We leave out the big national chains. Check each spot's website for its exact location inside the complex.",
