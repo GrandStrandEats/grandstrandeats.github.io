@@ -49,7 +49,7 @@ const THANKSGIVING = {
 const TRIPLE_D = {
   657: "📺 Aired Fri, Nov 13, 2026 (episode \"Northwest, Southeast\")",
   354: "📺 Aired Fri, Nov 13, 2026 (episode \"Northwest, Southeast\")",
-  658: "📺 Airs Fri, Dec 4, 2026 at 9 PM on Food Network (episode \"Fries, Pies & Taco-Fied\")",
+  658: "📺 Scheduled for Fri, Dec 4, 2026 on Food Network (episode \"Fries, Pies & Taco-Fied\")",
   239: "📺 Filmed fall 2026 · Air date not announced yet",
   659: "📺 Filmed fall 2026 · Air date not announced yet",
   660: "📺 Filmed fall 2026 · Air date not announced yet",
@@ -82,13 +82,13 @@ const PAGES = [
     title: "Diners, Drive-Ins and Dives Restaurants in Myrtle Beach (2026)",
     h1: "Diners, Drive-Ins and Dives restaurants in Myrtle Beach",
     desc: "The six Myrtle Beach and North Myrtle Beach restaurants Guy Fieri filmed for Diners, Drive-Ins and Dives in 2026, with addresses, a map and episode air dates.",
-    intro: "Guy Fieri brought Diners, Drive-Ins and Dives to the Grand Strand in 2026 and filmed at six local restaurants. Two have already aired, J-Mike's Flavor Station is up next on December 4, and we'll add air dates for the other three as they're announced. Last checked December 1, 2026.",
+    intro: "Guy Fieri brought Diners, Drive-Ins and Dives to the Grand Strand in 2026 and filmed at six local restaurants. Two aired November 13, J-Mike's Flavor Station's episode was set for December 4, and we'll add air dates for the other three as they're announced. Last checked December 7, 2026.",
     guide: [
       {h: "Which Myrtle Beach restaurants were on Diners, Drive-Ins and Dives?", p: [
         "<strong>Guy Fieri filmed at six Grand Strand restaurants in 2026: Krave Bagel, Brisket, J-Mike's Flavor Station, Toffino's Italian Bakery Deli Pizzeria, Old Town Crepes and Seasons By 10/Fold.</strong> Krave Bagel and Brisket are in North Myrtle Beach. The other four are in Myrtle Beach.",
       ]},
       {h: "When do the Myrtle Beach Triple D episodes air?", p: [
-        "<strong>Krave Bagel and Brisket were on the episode \"Northwest, Southeast,\" which aired Friday, November 13, 2026, on Food Network.</strong> <strong>J-Mike's Flavor Station is next, in the episode \"Fries, Pies & Taco-Fied,\" scheduled for Friday, December 4, 2026, at 9 PM on Food Network.</strong> A few local reports say December 3, so check your TV listings. The episodes with Toffino's, Old Town Crepes and Seasons By 10/Fold have no announced dates yet. We'll post each date here once it's announced.",
+        "<strong>Krave Bagel and Brisket were on the episode \"Northwest, Southeast,\" which aired Friday, November 13, 2026, on Food Network.</strong> <strong>J-Mike's Flavor Station's episode, \"Fries, Pies & Taco-Fied,\" was scheduled for Friday, December 4, 2026, on Food Network.</strong> Check your TV listings for repeat showings. The episodes with Toffino's, Old Town Crepes and Seasons By 10/Fold have no announced dates yet. We'll post each date here once it's announced.",
       ]},
       {h: "Where are the Triple D restaurants in Myrtle Beach?", p: [
         "<strong>In North Myrtle Beach, Krave Bagel (1434 Hwy 17 S) and Brisket (1501 Hwy 17 S) are just down the road from each other</strong>, so you can do breakfast at one and lunch at the other.",
@@ -99,13 +99,13 @@ const PAGES = [
       "Restaurants usually get much busier right after their episode airs. Go early or on a weekday.",
       "Check hours before you go. Several of these spots close in the afternoon.",
       "Seasons By 10/Fold is the old 10/Fold Biscuits, renamed after its renovation.",
-      "J-Mike's Flavor Station is seasonal. It's inside Holiday Sands South OceanFront Resort and reopens December 3 for a limited run through New Year's Eve, then closes for January. Check its Facebook page for hours.",
+      "J-Mike's Flavor Station is seasonal. It's inside Holiday Sands South OceanFront Resort and reopened December 3 for a limited run through New Year's Eve, then closes for January. Check its Facebook page for hours.",
     ],
     faq: [
       ["Was Guy Fieri in Myrtle Beach?", "Yes. Guy Fieri filmed Diners, Drive-Ins and Dives at six Myrtle Beach and North Myrtle Beach restaurants in 2026."],
       ["What North Myrtle Beach restaurants were on Diners, Drive-Ins and Dives?", "Krave Bagel and Brisket, both on Highway 17 South. Their episode aired November 13, 2026."],
-      ["When is J-Mike's Flavor Station on Diners, Drive-Ins and Dives?", "Its episode, \"Fries, Pies & Taco-Fied,\" is scheduled for Friday, December 4, 2026, at 9 PM on Food Network. Check your listings, since a few reports list December 3."],
-      ["Where is J-Mike's Flavor Station in Myrtle Beach?", "At 2411 S Ocean Blvd, inside the Holiday Sands South OceanFront Resort. It's seasonal and reopens December 3."],
+      ["When is J-Mike's Flavor Station on Diners, Drive-Ins and Dives?", "Its episode, \"Fries, Pies & Taco-Fied,\" was scheduled for Friday, December 4, 2026, on Food Network. Check your TV listings for repeat showings."],
+      ["Where is J-Mike's Flavor Station in Myrtle Beach?", "At 2411 S Ocean Blvd, inside the Holiday Sands South OceanFront Resort. It's seasonal and reopened December 3 for a run through New Year's Eve."],
       ["Is Seasons By 10/Fold the same as 10/Fold Biscuits?", "Yes. 10/Fold Biscuits renovated and reopened under the name Seasons By 10/Fold."],
     ],
     notes: TRIPLE_D,
@@ -369,7 +369,7 @@ const PAGES = [
         "<strong>Broadway at the Beach:</strong> lots of places to eat around the lake, plus shows and shops. See our <a href=\"../broadway-at-the-beach-restaurants/\">Broadway at the Beach restaurants</a> guide.",
         "<strong>Market Common:</strong> a walkable shopping district near the south end, with King Street Grille, Tidal Creek Brewhouse, Travinia Italian Kitchen and Tupelo Honey. See our <a href=\"../market-common-restaurants/\">Market Common guide</a>.",
         "<strong>Grande Dunes and North Kings Highway:</strong> the dressier side of town, home to Thoroughbreds and Aspen Grille. See our <a href=\"../grande-dunes-restaurants/\">Grande Dunes guide</a>.",
-        "<strong>Carolina Forest:</strong> inland neighborhoods west of the waterway, with family spots like The Sneaky Beagle and Walk Ons.",
+        "<strong>Carolina Forest:</strong> inland neighborhoods west of the waterway, with family spots like The Sneaky Beagle.",
       ]},
       {h: "What food is Myrtle Beach known for?", p: [
         "<strong>Seafood, especially Calabash-style fried shrimp and fish, and big Southern breakfasts.</strong> Calabash seafood is lightly battered and fried, and you'll find it at buffets like The Original Benjamin's Calabash Buffet and Captain George's Seafood Restaurant. For oysters, try Bimini's Oyster Bar or Clearwater Oyster Bar & Grill. More in our <a href=\"../seafood-restaurants-myrtle-beach/\">seafood guide</a>.",
@@ -524,7 +524,7 @@ const PAGES = [
         "<strong>Oceanfront beach bars.</strong> Ocean Annie's, RipTydz Oceanfront Grille & Rooftop Bar, 8th Avenue Tiki Bar & Grill and Bummz Beach Cafe & Bar are all on the ocean in Myrtle Beach. Snooky's Oceanfront is the oceanfront pick in North Myrtle Beach.",
         "<strong>Murrells Inlet and the MarshWalk.</strong> Dead Dog Saloon, Creek Ratz and Wahoo's Fish House are on the MarshWalk, where you can walk from one band to the next. Hot Fish Club, Outriggers Bar & Grill, On the Half Shell, O'Keefe's Irish Pub, Fire To Table and Suck Bang Blow are nearby in Murrells Inlet.",
         "<strong>North Myrtle Beach.</strong> O D Lounge is a shag dancing bar, and OD Arcade & Lounge is another music spot. Big Chill Island House, LuLu's North Myrtle Beach, Dick's Last Resort and Molly Darcy's Irish Pub & Restaurant are all on the water.",
-        "<strong>Around Myrtle Beach.</strong> The Bowery is a country music bar. Dueling Pianos, Broadway Louie's, Finn McCool's, Jake's Dive Bar, 44 & King, Señor Frogs and Boathouse Waterway Bar & Grill are also marked for live music.",
+        "<strong>Around Myrtle Beach.</strong> The Bowery is a country music bar. Dueling Pianos, Finn McCool's, Jake's Dive Bar, 44 & King, Señor Frogs and Boathouse Waterway Bar & Grill are also marked for live music.",
         "<strong>South end.</strong> Wild Horse Saloon and Fork'n Links are in Garden City, Neal & Pam's Bar and Grill is in Surfside Beach, and Pawleys Island Tavern is in Pawleys Island.",
       ]},
       {h: "Which live music spot fits my night?", p: [
@@ -683,6 +683,12 @@ const PAGES = [
         "<strong>Most Garden City restaurants are casual seafood, bar and grill, pizza, breakfast and ice cream spots, and Gulfstream Cafe is the local favorite for a sunset dinner.</strong> Many are a short walk or bike ride from the beach rentals, so you can skip the car for a night.",
         "Conch Cafe is a casual oceanfront seafood spot. It's closed for the season and plans to reopen in 2027, so check before you go.",
         "For a bigger choice of seafood restaurants, the Murrells Inlet MarshWalk is only a few minutes south.",
+      ]},
+      {h: "What should I know before going to Garden City spots?", p: [
+        "<strong>Winter hours here are often shorter, and a few places have details worth checking first.</strong> These come from each business's own website, checked in December 2026.",
+        "Gulfstream Cafe lists dinner Monday through Saturday from 4 to 8 PM and Sunday from 10 AM to 8 PM, with a Sunday brunch buffet ($24.95 adults, $11.95 kids). Most dinner entrees run about $22 to $40, reservations are on OpenTable, a table seats up to eight, and guests can use any open space in the shared lot.",
+        "At the Pier at Garden City, winter hours are 6 AM to 10 PM for the cafe and fishing, and noon to 10 PM for the deck bar. Breakfast is served 7 to 10:30 AM. A fishing pass is $12 for adults and $6 for children 12 and under, with no fishing license needed.",
+        "Sara J's, family-owned since 1992, lists Thursday through Sunday, 11:30 AM to 9 PM, and offers curbside pickup. Causeway Bar &amp; Grill's winter hours are closed Monday and Tuesday, from 3 PM Wednesday through Friday, and from noon on weekends, with brick oven pizza and karaoke.",
       ]},
       {h: "How far is Garden City Beach from Myrtle Beach?", p: [
         "<strong>Garden City is about 20 to 25 minutes south of downtown Myrtle Beach.</strong> Traffic on the roads into the beach can back up on summer Saturdays, when a lot of rentals turn over.",
@@ -917,10 +923,10 @@ const PAGES = [
     intro: "Spending the day at Broadway at the Beach? These are the restaurants, bars, coffee and treat shops on our map in and right around Broadway, the big shopping and entertainment area on the lake in Myrtle Beach. We leave out the big national chains. Check each spot's website for its exact location inside the complex.",
     guide: [
       {h: "Where should I eat at Broadway at the Beach?", p: [
-        "<strong>For a sit-down family meal at Broadway at the Beach, try Paula Deen's Family Kitchen for Southern food or Yamato for hibachi. For a party-style night out, head to Celebrity Square.</strong>",
+        "<strong>For a sit-down family meal at Broadway at the Beach, try Paula Deen's Family Kitchen for Southern food or Captain George's for a seafood buffet. For a party-style night out, head to Celebrity Square.</strong>",
         "<strong>Southern and family style.</strong> Paula Deen's Family Kitchen serves Southern dishes family style, which works well for groups.",
-        "<strong>Hibachi.</strong> Yamato cooks at the table, which kids tend to love.",
-        "<strong>Nightlife.</strong> Celebrity Square is Broadway's bar section. Señor Frog's is a Mexican restaurant and party bar, Wet Willie's does frozen daiquiris, and Dueling Pianos and Broadway Louie's have live music.",
+        "<strong>Seafood buffet.</strong> Captain George's Seafood Restaurant is marked family-friendly on our map.",
+        "<strong>Nightlife.</strong> Celebrity Square is Broadway's bar section. Señor Frog's is a Mexican restaurant and party bar, Wet Willie's does frozen daiquiris, and Dueling Pianos has live music.",
         "<strong>Snacks and treats.</strong> Our map lists coffee, popcorn and ice cream shops in and around Broadway, including Frapp'a Joe, Social Coffee, Sweet South Popcorn Company and The Pineapple Hut.",
       ]},
       {h: "Is it worth eating at Broadway at the Beach?", p: [
@@ -939,9 +945,9 @@ const PAGES = [
       "Bigger groups do better with family-style or hibachi spots, where everyone eats at once.",
     ],
     faq: [
-      ["What restaurants are at Broadway at the Beach?", "Local spots on our map at or near Broadway include Paula Deen's Family Kitchen, Yamato hibachi, Señor Frog's, Wet Willie's, Dueling Pianos and Broadway Louie's, plus coffee, popcorn and ice cream shops."],
+      ["What restaurants are at Broadway at the Beach?", "Local spots on our map at or near Broadway include Paula Deen's Family Kitchen, Captain George's, Señor Frog's, Wet Willie's and Dueling Pianos, plus coffee, popcorn and ice cream shops."],
       ["What is Celebrity Square at Broadway at the Beach?", "It's the nightlife section of Broadway at the Beach, with bars, live music and party-style restaurants. It's busiest late in the evening."],
-      ["Where is a good family restaurant at Broadway at the Beach?", "Paula Deen's Family Kitchen serves Southern food family style, and Yamato does hibachi cooked at the table. Both are marked family-friendly on our map."],
+      ["Where is a good family restaurant at Broadway at the Beach?", "Paula Deen's Family Kitchen serves Southern food family style, and Captain George's has a seafood buffet. Both are marked family-friendly on our map."],
     ],
     match: p => near(p, 33.7162, -78.8808, 0.55),
     stay: ["Myrtle Beach"],
@@ -959,6 +965,14 @@ const PAGES = [
       ]},
       {h: "Where can I go shag dancing on Main Street?", p: [
         "<strong>The O.D. Lounge and OD Arcade & Lounge near the ocean end of Main Street are part of the shag dancing scene that North Myrtle Beach's Ocean Drive section is famous for.</strong> The shag is South Carolina's state dance, and the Ocean Drive area is where it grew up. Check each bar's own page for music nights before you go.",
+      ]},
+      {h: "What are Main Street spots known for, and when are they open?", p: [
+        "<strong>Hours differ a lot from one door to the next, so check before you walk over, especially in the off-season.</strong> These details come from each business's own website, checked December 7, 2026.",
+        "<strong>Daniello's Pizzeria & Pub</strong> (755 Main St) says it makes its food from scratch and is known for its pizzas and wings. Its posted hours are 4 to 11 PM Monday and Tuesday, and 11 AM to 11 PM Wednesday through Sunday. It asks you to call to confirm menu prices.",
+        "<strong>OD Arcade & Lounge</strong> (100 S Ocean Blvd) has arcade games, billiards, a dance floor and an outdoor cafe, and lists hours of 11 AM to midnight daily. Its December calendar shows Monday trivia, with live music or karaoke most other nights. This is the pick for a night out.",
+        "<strong>The Crazy Mason Milkshake Bar</strong> (801 Main St) lists 2 to 9 PM Monday through Thursday and 1 to 9:30 PM Friday through Sunday. Its plain base shake is $9 before toppings, it has a sundae menu for kids 12 and under plus gluten-free and dairy-free options, and it offers 10% off with a Horry County ID.",
+        "<strong>The Bagel Factory</strong> serves breakfast and lunch until 2 PM every day, with bagels, omelets, pancakes and sandwiches. Its North Myrtle Beach shop is in the Kroger shopping plaza.",
+        "<strong>Melt</strong> (204 Main St) scoops craft ice cream and posts its flavor board on its social pages.",
       ]},
       {h: "Is Main Street North Myrtle Beach walkable?", p: [
         "<strong>Yes. The ocean end of Main Street is a compact, walkable strip of restaurants, bars and shops a block from the beach.</strong> Park once and walk between dinner, ice cream and the beach. The spots near Highway 17 are a short drive up the road.",
