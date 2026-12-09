@@ -102,6 +102,7 @@ const PAGES = [
       "J-Mike's Flavor Station is seasonal. It's inside Holiday Sands South OceanFront Resort and reopened December 3 for a limited run through New Year's Eve, then closes for January. Check its Facebook page for hours.",
     ],
     faq: [
+      ["What are the Triple D restaurants in Myrtle Beach?", "The DDD list for Myrtle Beach and North Myrtle Beach from the 2026 filming is Krave Bagel, Brisket, J-Mike's Flavor Station, Toffino's Italian Bakery Deli Pizzeria, Old Town Crepes and Seasons By 10/Fold."],
       ["Was Guy Fieri in Myrtle Beach?", "Yes. Guy Fieri filmed Diners, Drive-Ins and Dives at six Myrtle Beach and North Myrtle Beach restaurants in 2026."],
       ["What North Myrtle Beach restaurants were on Diners, Drive-Ins and Dives?", "Krave Bagel and Brisket, both on Highway 17 South. Their episode aired November 13, 2026."],
       ["When is Seasons By 10/Fold on Diners, Drive-Ins and Dives?", "Friday, December 11, 2026, at 9 PM ET on Food Network, according to the restaurant's Facebook page."],
@@ -648,6 +649,14 @@ const PAGES = [
         "For something quick and light, Bowled serves poke and grain bowls.",
         "Many restaurants here have sidewalk or patio seating, which is the best way to eat at the Market Common on a spring or fall evening.",
       ]},
+      {h: "Market Common restaurant directory: where to find food", p: [
+        "<strong>This is a food directory of the Market Common spots on our map.</strong> It covers places to eat and drink, not the shops.",
+        "<strong>Dinner and date night:</strong> Travinia Italian Kitchen, Co Sushi and ATMOSPHERA Restaurant (Eastern European).",
+        "<strong>Sports bars and breweries:</strong> King Street Grille, Tidal Creek Brewhouse, Gordon Biersch Brewery, The Barrel and The Sportsman.",
+        "<strong>Breakfast and cafes:</strong> Tupelo Honey, Tidal Creek Brewhouse, Crepe Creation Cafe and Bagel Factory.",
+        "<strong>Casual food:</strong> Toffino's Italian Bakery Deli Pizzeria, Mama Mia Pizzeria, Fratelli's Pizza, Nacho Hippo, China King, El Dorado Restaurant &amp; Lounge and Camp Restaurant and Arcade.",
+        "<strong>Treats:</strong> Sugar Twist for ice cream.",
+      ]},
       {h: "How far is the Market Common from downtown Myrtle Beach?", p: [
         "<strong>The Market Common is about 10 to 15 minutes south of downtown Myrtle Beach and just a few minutes from Myrtle Beach International Airport.</strong> Surfside Beach is a short drive farther south.",
         "It's busiest on Friday and Saturday evenings and during events in the district and at Grand Park. Weeknights are relaxed, and you can often walk right in.",
@@ -930,6 +939,15 @@ const PAGES = [
         "<strong>Nightlife.</strong> Celebrity Square is Broadway's bar section. Señor Frog's is a Mexican restaurant and party bar, Wet Willie's does frozen daiquiris, and Dueling Pianos has live music.",
         "<strong>Snacks and treats.</strong> Our map lists coffee, popcorn and ice cream shops in and around Broadway, including Frapp'a Joe, Social Coffee, Sweet South Popcorn Company and The Pineapple Hut.",
       ]},
+      {h: "List of restaurants and food at Broadway at the Beach", p: [
+        "<strong>Here is the food and drink on our map at or near Broadway at the Beach, sorted by what you're hungry for.</strong>",
+        "<strong>Seafood:</strong> Captain George's (seafood buffet) and Big Fish.",
+        "<strong>Southern, steak and burgers:</strong> Paula Deen's Family Kitchen, Rioz Brazilian Steakhouse and Grumpy Monk.",
+        "<strong>Mexican and sushi:</strong> Señor Frog's, El Cerro Mexican Bar &amp; Grill and King Kong Sushi.",
+        "<strong>Bars and pubs:</strong> Wet Willie's, Dueling Pianos, Stranded on a Sand Bar and Carolina Ale House.",
+        "<strong>Coffee and treats:</strong> Social Coffee, Frapp'a Joe, Sweet South Popcorn Company and The Pineapple Hut.",
+        "<strong>More casual spots:</strong> Key West Grill and The Hang Out.",
+      ]},
       {h: "Is it worth eating at Broadway at the Beach?", p: [
         "<strong>Yes, if you're already there for the shops or attractions. Expect tourist prices and crowds at peak times.</strong> Most spots here show two dollar signs on our map.",
         "If you want local seafood instead of a theme-park feel, drive 20 to 30 minutes south to the <a href=\"../murrells-inlet-restaurants/\">Murrells Inlet MarshWalk</a>, or see our <a href=\"../seafood-restaurants-myrtle-beach/\">seafood guide</a>.",
@@ -1006,6 +1024,17 @@ const PAGES = [
         "<strong>Big Chill Island House</strong> is a big waterfront bar and grill with live music, good for a drink at sunset.",
         "<strong>Flying Fish</strong> is a seafood restaurant on the water, and it's marked family-friendly too.",
         "<strong>Dick's Last Resort</strong> is famous for its rude-on-purpose servers. It's a fun night out, but not for everyone.",
+      ]},
+      {h: "Which Barefoot Landing restaurants are on the water?", p: [
+        "<strong>LuLu's, Big Chill Island House, Flying Fish and Dick's Last Resort are on the Intracoastal Waterway side.</strong> Joe's Bar &amp; Grill, nearby, is also marked waterfront on our map.",
+      ]},
+      {h: "List of restaurants at and near Barefoot Landing", p: [
+        "<strong>Seafood:</strong> LuLu's, Big Chill Island House, Flying Fish, Joe's Bar &amp; Grill and Preston's.",
+        "<strong>Steak and Italian:</strong> 21 Main Prime Steakhouse and Umberto's.",
+        "<strong>Casual, bar food, tacos and pizza:</strong> Dick's Last Resort, Crooked Hammock Brewery, Bully's Pub &amp; Grill, River City Cafe, Taco Mundo, Nacho Hippo and Ultimate California Pizza.",
+        "<strong>Breakfast and cafes:</strong> Kitchen Table, Blueberry's Grill and Cafe de Paris.",
+        "<strong>Ice cream:</strong> The Crafty Cow and Sweet Molly's Creamery.",
+        "Some of these are a short drive from the Landing. Use the map button on this page to see where each one is.",
       ]},
       {h: "Where can I get a cheap meal or a treat near Barefoot Landing?", p: [
         "<strong>For something quick and cheap near Barefoot Landing, try Taco Mundo for tacos, Ultimate California Pizza, or River City Cafe for burgers.</strong>",
