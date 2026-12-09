@@ -219,6 +219,16 @@ module.exports = [
         "<strong>Myrtle Beach State Park</strong> charges park admission of $8 for adults, $5 for South Carolina seniors and $4 for ages 6 to 15, and free for 5 and younger. Pier fishing costs extra. The park lists pier store hours of 6:30 AM to 5 PM daily.",
         "For the other piers, call or ask at the pier house for current rates. Apache Pier's number is 843-497-6486.",
       ]},
+      {h: "Which fishing piers are in Myrtle Beach and nearby?", p: [
+        "<strong>In Myrtle Beach: Apache Pier, Pier 14, Springmaid Pier and the pier at Myrtle Beach State Park.</strong>",
+        "<strong>To the north:</strong> Cherry Grove Pier in North Myrtle Beach.",
+        "<strong>To the south:</strong> Surfside Beach Pier and Garden City Pier.",
+      ]},
+      {h: "How much does it cost to fish or walk on a Myrtle Beach pier?", p: [
+        "<strong>At Cherry Grove Pier a walking pass is $3, and fishing for a day with your own rod is $13 for one person and one rod.</strong> Rod rentals are $26 a day with a $30 security deposit, with admission and the fishing pass included. The pier lists hours of 8 AM to 5 PM daily, closed Christmas Day. These are from the pier's own website, checked December 8, 2026.",
+        "<strong>Myrtle Beach State Park</strong> charges park admission of $8 for adults, $5 for South Carolina seniors and $4 for ages 6 to 15, and free for 5 and younger. Pier fishing costs extra. The park lists pier store hours of 6:30 AM to 5 PM daily.",
+        "For the other piers, call or ask at the pier house for current rates. Apache Pier's number is 843-497-6486.",
+      ]},
       {h: "Do you need a fishing license to fish from a pier in Myrtle Beach?", p: [
         "<strong>Usually not. South Carolina lets licensed piers cover their anglers, so you pay the pier's fishing fee instead of buying your own saltwater license.</strong> Ask at the pier house to be sure.",
       ]},

@@ -244,6 +244,9 @@ const PAGES = [
       {h: "Where else can I find breakfast on the Grand Strand?", p: [
         "<strong>This page covers the Myrtle Beach area. If you're staying north or south of town, check the guide for that area:</strong> <a href=\"../north-myrtle-beach-restaurants/\">North Myrtle Beach</a>, <a href=\"../surfside-beach-restaurants/\">Surfside Beach</a>, <a href=\"../garden-city-restaurants/\">Garden City</a>, <a href=\"../murrells-inlet-restaurants/\">Murrells Inlet</a>, <a href=\"../pawleys-island-restaurants/\">Pawleys Island</a> or <a href=\"../conway-sc-restaurants/\">Conway</a>.",
       ]},
+      {h: "Where else can I find breakfast on the Grand Strand?", p: [
+        "<strong>This page covers the Myrtle Beach area. If you're staying north or south of town, check the guide for that area:</strong> <a href=\"../north-myrtle-beach-restaurants/\">North Myrtle Beach</a>, <a href=\"../surfside-beach-restaurants/\">Surfside Beach</a>, <a href=\"../garden-city-restaurants/\">Garden City</a>, <a href=\"../murrells-inlet-restaurants/\">Murrells Inlet</a>, <a href=\"../pawleys-island-restaurants/\">Pawleys Island</a> or <a href=\"../conway-sc-restaurants/\">Conway</a>.",
+      ]},
       {h: "Where can I get coffee before the beach in Myrtle Beach?", p: [
         "<strong>Local coffee shops like Grand Strand Coffee and HiFi Coffeebar are good for a latte and a pastry before the beach.</strong> They're a nice pick if you're not a big-breakfast person. Check their hours before you go, since some open later in the morning.",
       ]},
@@ -255,6 +258,7 @@ const PAGES = [
       "Hours change in the off-season. Several spots close one day a week in winter, so check before you drive over.",
     ],
     faq: [
+      ["What is the best breakfast in Myrtle Beach, SC?", "There is no official winner, so pick by what you want: Donald's Pancake House or Pan American Pancake & Omelette House for a classic pancake house, Blueberry's Grill for a popular breakfast and lunch spot, Mimosa Restaurant for brunch, and Sea Captain's House for breakfast by the ocean."],
       ["What is the best breakfast in Myrtle Beach, SC?", "There is no official winner, so pick by what you want: Donald's Pancake House or Pan American Pancake & Omelette House for a classic pancake house, Blueberry's Grill for a popular breakfast and lunch spot, Mimosa Restaurant for brunch, and Sea Captain's House for breakfast by the ocean."],
       ["Why are there so many pancake houses in Myrtle Beach?", "Breakfast has been a big part of a Myrtle Beach vacation for generations. Families wanted a filling, affordable meal before a day at the beach, and many local, family-run pancake houses opened along Kings Highway to serve them."],
       ["What time do breakfast places open in Myrtle Beach?", "Most open between 6 and 7:30 AM and close in the early afternoon, around 1:30 to 2:30 PM. Coffee shops often open a little later and stay open longer."],
@@ -380,6 +384,11 @@ const PAGES = [
       {h: "What food is Myrtle Beach known for?", p: [
         "<strong>Seafood, especially Calabash-style fried shrimp and fish, and big Southern breakfasts.</strong> Calabash seafood is lightly battered and fried, and you'll find it at buffets like The Original Benjamin's Calabash Buffet and Captain George's Seafood Restaurant. For oysters, try Bimini's Oyster Bar or Clearwater Oyster Bar & Grill. More in our <a href=\"../seafood-restaurants-myrtle-beach/\">seafood guide</a>.",
         "Pancake houses are a Myrtle Beach tradition too. Donald's Pancake House, Pan American Pancake & Omelette House and Blueberry's Grill are local favorites. See all of them in our <a href=\"../breakfast-myrtle-beach/\">breakfast guide</a>.",
+      ]},
+      {h: "How do I find places to eat in Myrtle Beach, SC by what I want?", p: [
+        "<strong>Start with the list that matches your meal.</strong>",
+        "<strong>By food:</strong> <a href=\"../seafood-restaurants-myrtle-beach/\">seafood</a>, <a href=\"../steakhouses-myrtle-beach/\">steakhouses</a>, <a href=\"../italian-restaurants-myrtle-beach/\">Italian</a>, <a href=\"../mexican-restaurants-myrtle-beach/\">Mexican</a>, <a href=\"../pizza-myrtle-beach/\">pizza</a> and <a href=\"../buffets-myrtle-beach/\">buffets</a>.",
+        "<strong>By occasion:</strong> <a href=\"../breakfast-myrtle-beach/\">breakfast</a>, <a href=\"../lunch-myrtle-beach/\">lunch</a>, <a href=\"../romantic-restaurants-myrtle-beach/\">date night</a>, <a href=\"../family-restaurants-myrtle-beach/\">family dinners</a>, <a href=\"../cheap-eats-myrtle-beach/\">cheap eats</a>, <a href=\"../waterfront-restaurants-myrtle-beach/\">dining on the water</a> and <a href=\"../live-music-myrtle-beach/\">live music</a>.",
       ]},
       {h: "How do I find places to eat in Myrtle Beach, SC by what I want?", p: [
         "<strong>Start with the list that matches your meal.</strong>",
