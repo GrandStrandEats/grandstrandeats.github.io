@@ -52,7 +52,7 @@ const TRIPLE_D = {
   658: "📺 Scheduled for Fri, Dec 4, 2026 on Food Network (episode \"Fries, Pies & Taco-Fied\")",
   239: "📺 Filmed fall 2026 · Air date not announced yet",
   659: "📺 Filmed fall 2026 · Air date not announced yet",
-  660: "📺 Filmed fall 2026 · Air date not announced yet",
+  660: "📺 Airs Fri, Dec 11, 2026 at 9 PM ET on Food Network",
 };
 
 // Buffets: id -> what the restaurant's own website says (checked 2026-11-17).
@@ -82,13 +82,13 @@ const PAGES = [
     title: "Diners, Drive-Ins and Dives Restaurants in Myrtle Beach (2026)",
     h1: "Diners, Drive-Ins and Dives restaurants in Myrtle Beach",
     desc: "The six Myrtle Beach and North Myrtle Beach restaurants Guy Fieri filmed for Diners, Drive-Ins and Dives in 2026, with addresses, a map and episode air dates.",
-    intro: "Guy Fieri brought Diners, Drive-Ins and Dives to the Grand Strand in 2026 and filmed at six local restaurants. Two aired November 13, J-Mike's Flavor Station's episode was set for December 4, and we'll add air dates for the other three as they're announced. Last checked December 7, 2026.",
+    intro: "Guy Fieri brought Diners, Drive-Ins and Dives to the Grand Strand in 2026 and filmed at six local restaurants. Two aired November 13, J-Mike's Flavor Station's episode was set for December 4, and Seasons By 10/Fold's airs Friday, December 11 at 9 PM ET. We'll add the other two dates as they're announced. Last checked December 8, 2026.",
     guide: [
       {h: "Which Myrtle Beach restaurants were on Diners, Drive-Ins and Dives?", p: [
         "<strong>Guy Fieri filmed at six Grand Strand restaurants in 2026: Krave Bagel, Brisket, J-Mike's Flavor Station, Toffino's Italian Bakery Deli Pizzeria, Old Town Crepes and Seasons By 10/Fold.</strong> Krave Bagel and Brisket are in North Myrtle Beach. The other four are in Myrtle Beach.",
       ]},
       {h: "When do the Myrtle Beach Triple D episodes air?", p: [
-        "<strong>Krave Bagel and Brisket were on the episode \"Northwest, Southeast,\" which aired Friday, November 13, 2026, on Food Network.</strong> <strong>J-Mike's Flavor Station's episode, \"Fries, Pies & Taco-Fied,\" was scheduled for Friday, December 4, 2026, on Food Network.</strong> Check your TV listings for repeat showings. The episodes with Toffino's, Old Town Crepes and Seasons By 10/Fold have no announced dates yet. We'll post each date here once it's announced.",
+        "<strong>Krave Bagel and Brisket were on the episode \"Northwest, Southeast,\" which aired Friday, November 13, 2026, on Food Network.</strong> <strong>J-Mike's Flavor Station's episode, \"Fries, Pies & Taco-Fied,\" was scheduled for Friday, December 4, 2026, on Food Network.</strong> Check your TV listings for repeat showings. <strong>Seasons By 10/Fold's episode airs Friday, December 11, 2026, at 9 PM ET on Food Network</strong>, according to the restaurant's own Facebook page. The episodes with Toffino's and Old Town Crepes have no announced dates yet. We'll post each date here once it's announced.",
       ]},
       {h: "Where are the Triple D restaurants in Myrtle Beach?", p: [
         "<strong>In North Myrtle Beach, Krave Bagel (1434 Hwy 17 S) and Brisket (1501 Hwy 17 S) are just down the road from each other</strong>, so you can do breakfast at one and lunch at the other.",
@@ -104,6 +104,7 @@ const PAGES = [
     faq: [
       ["Was Guy Fieri in Myrtle Beach?", "Yes. Guy Fieri filmed Diners, Drive-Ins and Dives at six Myrtle Beach and North Myrtle Beach restaurants in 2026."],
       ["What North Myrtle Beach restaurants were on Diners, Drive-Ins and Dives?", "Krave Bagel and Brisket, both on Highway 17 South. Their episode aired November 13, 2026."],
+      ["When is Seasons By 10/Fold on Diners, Drive-Ins and Dives?", "Friday, December 11, 2026, at 9 PM ET on Food Network, according to the restaurant's Facebook page."],
       ["When is J-Mike's Flavor Station on Diners, Drive-Ins and Dives?", "Its episode, \"Fries, Pies & Taco-Fied,\" was scheduled for Friday, December 4, 2026, on Food Network. Check your TV listings for repeat showings."],
       ["Where is J-Mike's Flavor Station in Myrtle Beach?", "At 2411 S Ocean Blvd, inside the Holiday Sands South OceanFront Resort. It's seasonal and reopened December 3 for a run through New Year's Eve."],
       ["Is Seasons By 10/Fold the same as 10/Fold Biscuits?", "Yes. 10/Fold Biscuits renovated and reopened under the name Seasons By 10/Fold."],
@@ -1300,6 +1301,7 @@ const HAND_PAGES = [
   {slug: "what-myrtle-beach-locals-recommend", h1: "What Myrtle Beach locals recommend"}, // built below (LOCALS_PAGE)
   {slug: "restaurants-open-christmas-day-myrtle-beach", h1: "Restaurants open on Christmas Eve & Christmas Day 2026 in Myrtle Beach"},
   {slug: "new-years-eve-dinner-myrtle-beach", h1: "New Year's Eve dinner & parties 2026"},
+  {slug: "weekly-specials-myrtle-beach", h1: "Restaurant specials & happy hours by day"},
 ];
 function likes(cfg, title) {
   const season = holidayEats() ? [SEASONAL, HOLIDAY_EATS] : [SEASONAL];
