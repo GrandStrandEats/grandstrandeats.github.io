@@ -57,10 +57,10 @@ const TRIPLE_D = {
 
 // Buffets: id -> what the restaurant's own website says (checked 2026-11-17).
 const BUFFETS = {
-  47: "🦀 Crab legs on the buffet · All-you-can-eat seafood buffet $51.99 · Sunday adult buffet $46.99, noon–4 PM",
-  618: "🦀 Crab legs on the buffet · Early bird $44.99 if seated before 5 PM ($10 off)",
+  47: "🦀 Crab legs on the buffet · All-you-can-eat seafood buffet $51.99 · Early adult price $48.99 (Mon–Sat) · Sunday $46.99, noon–4 PM",
+  618: "🦀 Crab legs on the buffet · Early bird $44.99 if seated before 5 PM ($10 off) · Closed Mon–Wed",
   524: "🦀 All-you-can-eat crab legs, plus shrimp and oysters",
-  37: "🦀 Crab legs on a Calabash-style seafood buffet · Serving crab legs for 36 years",
+  37: "⚠️ Closed until February 2027 · Snow crab on its Calabash-style buffet when open",
 };
 const BUFFET_IDS = [47, 618, 524, 37, 112, 392, 475, 450, 297];
 
@@ -178,14 +178,14 @@ const PAGES = [
       ]},
       {h: "Should I pick a seafood buffet, a sit-down restaurant or a raw bar?", p: [
         "<strong>Pick a buffet for big eaters and families, a sit-down restaurant for the freshest fish, and a raw bar for a casual night of oysters and cold beer.</strong>",
-        "<strong>Seafood buffets</strong> are a Myrtle Beach tradition, with crab legs, fried and steamed seafood, and a long dessert table. Captain George's, The Giant Crab and Crabby Mike's Calabash Seafood are local, family-run options. They're a good deal for big eaters and groups with kids, but they cost more per person than a single platter, so they're not the best pick for a light appetite.",
+        "<strong>Seafood buffets</strong> are a Myrtle Beach tradition, with crab legs, fried and steamed seafood, and a long dessert table. Captain George's, The Giant Crab and Crabby Mike's Calabash Seafood (closed until February 2027) are local, family-run options. They're a good deal for big eaters and groups with kids, but they cost more per person than a single platter, so they're not the best pick for a light appetite.",
         "<strong>Sit-down seafood restaurants</strong> are where you'll find the fresh catch, shrimp and grits and she-crab soup done well. The Murrells Inlet waterfront is the best-known stretch for this, and Wicked Tuna, Drunken Jack's and The Claw House are all there. In Myrtle Beach, Sea Captain's House and Hook and Barrel are popular for a nicer dinner.",
         "<strong>Raw bars and crab houses</strong> are the most casual of the three: oysters on the half shell, steamed shrimp by the pound, crab legs and cold beer. Rockefellers Raw Bar in North Myrtle Beach and Inlet Crab House & Raw Bar in Murrells Inlet are on our map.",
       ]},
       {h: "What hours are Myrtle Beach seafood buffets open?", p: [
         "<strong>Most open in the afternoon, and some cut back to fewer days outside summer.</strong> These hours are from each restaurant's own website in November 2026.",
         "<strong>Captain George's</strong> in Myrtle Beach lists 3:30 to 8:30 PM Monday through Thursday, 3:30 to 9 PM Friday, 2 to 9 PM Saturday and noon to 8:30 PM Sunday. <strong>The Giant Crab</strong> opens at 3:30 PM from September 2 through May 31, and at 2 PM from June 1 through September 1.",
-        "<strong>Captain Benjamin's</strong> lists Thursday 3 to 9 PM, Friday 3 to 9:30 PM, Saturday 11 AM to 9:30 PM and Sunday 11 AM to 9 PM, and is closed Monday through Wednesday. <strong>Crabby Mike's</strong> lists only Friday and Saturday, from 4 PM.",
+        "<strong>Captain Benjamin's</strong> lists Thursday 3 to 9 PM, Friday 3 to 9:30 PM, Saturday 11 AM to 9:30 PM and Sunday 11 AM to 9 PM, and is closed Monday through Wednesday. <strong>Crabby Mike's</strong> is closed until February 2027.",
       ]},
       {h: "Which seafood restaurants take reservations or have water views?", p: [
         "<strong>Hook and Barrel takes reservations through Resy, and Sea Captain's House takes them online and has oceanfront dining.</strong> Captain George's in Myrtle Beach accepts reservations for groups of 20 or more. The Giant Crab advertises waterway views.",
@@ -412,7 +412,7 @@ const PAGES = [
       {h: "Where should I eat in Surfside Beach?", p: [
         "<strong>Go to Surf Diner or Golden Egg Pancake House for breakfast, Crabby Mike's for seafood, and Hamburger Joe's or Pizza Hyena for a casual meal.</strong>",
         "<strong>Breakfast</strong> is a big deal here. Surf Diner, Golden Egg Pancake House, Johnny D's Waffles and Wooden Spoon are all local morning spots, and Wooden Spoon serves Southern cooking too.",
-        "<strong>Seafood:</strong> Crabby Mike's Calabash Seafood is a big buffet with Calabash-style fried seafood, Pirate's Table is another seafood buffet, and Bubba's Fish Shack is a casual place for fried fish.",
+        "<strong>Seafood:</strong> Crabby Mike's Calabash Seafood (closed until February 2027) is a big buffet with Calabash-style fried seafood, Pirate's Table is another seafood buffet, and Bubba's Fish Shack is a casual place for fried fish.",
         "<strong>Casual eats:</strong> Hamburger Joe's for burgers, Pizza Hyena for pizza, Mango Thai when you want something different, and Neal & Pam's Bar and Grill for a drink and bar food. Hamburger Joe's, Pizza Hyena and Neal & Pam's are marked dog-friendly on our map. End the night with a cone at Painter's Homemade Ice Cream.",
       ]},
       {h: "How far is Surfside Beach from Myrtle Beach?", p: [
@@ -1041,7 +1041,7 @@ const PAGES = [
       {h: "What are the best kid-friendly restaurants in Myrtle Beach?", p: [
         "<strong>For breakfast with kids, go to a pancake house. For dinner, a seafood buffet, pizza place or barbecue joint keeps everyone happy, and a dinner show makes it a night out.</strong>",
         "<strong>Pancake houses.</strong> Donald's Pancake House and Pan American Pancake & Omelette House in Myrtle Beach, Golden Egg Pancake House, Omega Pancake House and Johnny D's Waffles in Surfside Beach, and Hot Stacks Pancake House in North Myrtle Beach.",
-        "<strong>Seafood buffets.</strong> Captain George's Seafood Restaurant and The Original Benjamin's Calabash Buffet and The Giant Crab in Myrtle Beach, and Crabby Mike's Calabash Seafood in Surfside Beach. Buffets let picky eaters fill up on whatever they like.",
+        "<strong>Seafood buffets.</strong> Captain George's Seafood Restaurant and The Original Benjamin's Calabash Buffet and The Giant Crab in Myrtle Beach, and Crabby Mike's Calabash Seafood in Surfside Beach (closed until February 2027). Buffets let picky eaters fill up on whatever they like.",
         "<strong>Barbecue.</strong> Little Pigs BBQ, Fullbelly BBQ and Simply Southern Smokehouse in Myrtle Beach, and Big D's BBQ Trough in Conway.",
       ]},
       {h: "Are there dinner shows for kids in Myrtle Beach?", p: [
@@ -1064,7 +1064,7 @@ const PAGES = [
     faq: [
       ["What are good family restaurants in Myrtle Beach?", "Popular local picks include pancake houses like Donald's Pancake House, seafood buffets like Captain George's, barbecue at Little Pigs BBQ or Simply Southern Smokehouse, and dinner shows like Pirate's Voyage and Medieval Times."],
       ["Where can I take kids to breakfast in Myrtle Beach?", "Donald's Pancake House and Pan American Pancake & Omelette House in Myrtle Beach, Golden Egg Pancake House and Johnny D's Waffles in Surfside Beach, or Hot Stacks Pancake House in North Myrtle Beach."],
-      ["Are there seafood buffets in Myrtle Beach?", "Yes. Captain George's Seafood Restaurant, The Original Benjamin's Calabash Buffet, The Giant Crab in Myrtle Beach and Crabby Mike's in Surfside Beach are all on our map."],
+      ["Are there seafood buffets in Myrtle Beach?", "Yes. Captain George's Seafood Restaurant, The Original Benjamin's Calabash Buffet, The Giant Crab in Myrtle Beach and Crabby Mike's in Surfside Beach (closed until February 2027) are all on our map."],
     ],
     match: p => p.tags.includes("family") && checked(p),
     stay: ["Myrtle Beach", "North Myrtle Beach", "Surfside Beach"],
@@ -1074,16 +1074,25 @@ const PAGES = [
     title: "Cheapest Seafood Buffet in Myrtle Beach? Prices + Crab Legs",
     h1: "Buffets in Myrtle Beach, including seafood buffets with crab legs",
     desc: "Local Myrtle Beach seafood buffets with all-you-can-eat crab legs, plus Asian, hibachi and Southern buffets. Prices from each restaurant's own website, map and hours.",
-    intro: "Calabash-style seafood buffets are a Myrtle Beach tradition, and all-you-can-eat crab legs are the main draw. These are the local buffets on our map, with crab leg and price details taken from each restaurant's own website. Prices change by season, so check before you go. Last checked November 30, 2026.",
+    intro: "Calabash-style seafood buffets are a Myrtle Beach tradition, and all-you-can-eat crab legs are the main draw. These are the local buffets on our map, with crab leg and price details taken from each restaurant's own website. Prices change by season, so check before you go. Last checked December 8, 2026.",
     guide: [
       {h: "Where can I get all-you-can-eat crab legs in Myrtle Beach?", p: [
-        "<strong>Captain George's, Captain Benjamin's, The Original Benjamin's and Crabby Mike's all list crab legs on their seafood buffets.</strong> Captain George's and Captain Benjamin's are in Myrtle Beach, The Original Benjamin's is on Restaurant Row, and Crabby Mike's is in Surfside Beach.",
+        "<strong>Captain George's, Captain Benjamin's, The Original Benjamin's and Crabby Mike's all list crab legs on their seafood buffets.</strong> Captain George's and Captain Benjamin's are in Myrtle Beach, The Original Benjamin's is on Restaurant Row, and Crabby Mike's is in Surfside Beach. <strong>Crabby Mike's is closed until February 2027</strong>, according to its website.",
         "The Giant Crab is on Restaurant Row at 9597 North Kings Highway in Myrtle Beach, next door to The Original Benjamin's. Its buffet lists all-you-can-eat snow crab, a raw bar, a carving station with prime rib, and made-to-order hibachi and pasta stations, with views of the Intracoastal Waterway.",
       ]},
+      {h: "What is the cheapest seafood buffet with crab legs in Myrtle Beach?", p: [
+        "<strong>The lowest adult price we found posted is Captain Benjamin's early bird, $44.99 if you're seated before 5 PM.</strong> Next are Captain George's Sunday buffet at $46.99 from noon to 4 PM, and its early price of $48.99 (Monday through Friday 3:30 to 4:30 PM, Saturday 2 to 3 PM).",
+        "The Original Benjamin's, The Giant Crab and Crabby Mike's didn't post an adult buffet price on the pages we checked, so call before you compare.",
+      ]},
       {h: "How much is a seafood buffet in Myrtle Beach?", p: [
-        "<strong>Expect about $45 to $55 per adult for a seafood buffet with crab legs.</strong> Captain George's lists its all-you-can-eat seafood buffet at $51.99, with a Sunday adult buffet for $46.99 from noon to 4 PM. Captain Benjamin's early bird price is $44.99 if you're seated before 5 PM, $10 off the regular price.",
+        "<strong>Expect about $45 to $55 per adult for a seafood buffet with crab legs.</strong> Captain George's lists its all-you-can-eat seafood buffet at $51.99, with an early price of $48.99 Monday through Saturday and a Sunday adult buffet for $46.99 from noon to 4 PM. Captain Benjamin's early bird price is $44.99 if you're seated before 5 PM, $10 off the regular price.",
         "<strong>Kids and January.</strong> Captain George's lists $26.99 for ages 5 to 12 and $5.99 for 4 and under, plus a Winter Feast buffet at $46.99 for all of January 2027.",
         "Prices change, so check each restaurant's website or Facebook page before you go.",
+      ]},
+      {h: "When are the seafood buffets open in December?", p: [
+        "<strong>Captain George's lists every day: Monday through Thursday 3:30 to 8:30 PM, Friday 3:30 to 9 PM, Saturday 2 to 9 PM and Sunday noon to 8:30 PM.</strong>",
+        "<strong>Captain Benjamin's</strong> lists Thursday 3 to 9 PM, Friday 3 to 9:30 PM, Saturday 11 AM to 9:30 PM and Sunday 11 AM to 9 PM, and is closed Monday through Wednesday.",
+        "<strong>The Giant Crab</strong> says it opens at 3:30 PM from September 2 through May 31. <strong>Crabby Mike's</strong> is closed until February 2027. Holiday hours can differ, so call first.",
       ]},
       {h: "What is a Calabash seafood buffet?", p: [
         "<strong>Calabash style means seafood that's lightly breaded and fried, named after the fishing town of Calabash, North Carolina, just north of the Grand Strand.</strong> A Calabash buffet adds crab legs, steamed shrimp, oysters, fried fish, hush puppies and Southern sides, usually with a dessert bar.",
@@ -1093,7 +1102,7 @@ const PAGES = [
         "<strong>The Original Benjamin's</strong> lists more than 170 items, a cook-to-order pasta bar, an in-house bakery and a to-go buffet. It seats up to 1,000 in 11 dining rooms with nautical collections, is wheelchair accessible, says it uses no peanut oil, and has on-site parking, including for buses.",
         "<strong>Captain George's</strong> lists more than 70 items, with snow crab legs and steamed shrimp every day, she-crab soup, carved sirloin, brisket and a homemade dessert bar. It also has an à la carte menu, a kids' menu and on-site parking.",
         "<strong>Captain Benjamin's</strong> on South Kings Highway lists snow crab, blue crab and crawfish, plus pizza and chicken strips, a chocolate fountain and a build-your-own ice cream bar.",
-        "<strong>Crabby Mike's</strong> in Surfside Beach listed Friday and Saturday from 4 PM only when we checked, with more than 100 items, prime rib and snow crab. It has a no-sharing, no-doggie-bag policy.",
+        "<strong>Crabby Mike's</strong> in Surfside Beach is closed until February 2027. Its menu lists snow crab, prime rib and a long Calabash-style spread. It has a no-sharing, no-doggie-bag policy.",
       ]},
       {h: "Do Myrtle Beach seafood buffets take reservations?", p: [
         "<strong>It depends on the buffet.</strong> The Original Benjamin's takes reservations only for groups of 20 or more and says summer is usually first-come, first-served. Captain Benjamin's has an online reservation request form. For Captain George's, contact the location you plan to visit.",
@@ -1111,8 +1120,10 @@ const PAGES = [
       "Holiday buffets (Thanksgiving, Mother's Day, Easter) often cost more and need reservations.",
     ],
     faq: [
-      ["Which Myrtle Beach buffets have crab legs?", "Captain George's, Captain Benjamin's, The Original Benjamin's and Crabby Mike's all list crab legs on their seafood buffets."],
-      ["How much is the Captain George's buffet?", "Captain George's lists its all-you-can-eat seafood buffet at $51.99, with a Sunday adult buffet for $46.99 from noon to 4 PM (as of November 2026)."],
+      ["Which Myrtle Beach buffets have crab legs?", "Captain George's, Captain Benjamin's, The Original Benjamin's, The Giant Crab and Crabby Mike's all list crab legs on their seafood buffets. Crabby Mike's is closed until February 2027."],
+      ["What is the cheapest seafood buffet in Myrtle Beach?", "The lowest adult price we found posted for a buffet with crab legs is Captain Benjamin's $44.99 early bird, if you're seated before 5 PM (checked December 2026)."],
+      ["How much is The Original Benjamin's buffet?", "The Original Benjamin's did not list a buffet price on its website when we checked in December 2026, so call the restaurant for today's price."],
+      ["How much is the Captain George's buffet?", "Captain George's lists its all-you-can-eat seafood buffet at $51.99, with a Sunday adult buffet for $46.99 from noon to 4 PM (as of December 2026)."],
       ["Is there an early bird seafood buffet in Myrtle Beach?", "Yes. Captain Benjamin's charges $44.99 if you're seated before 5 PM, $10 less than its regular buffet price."],
       ["What does Calabash style mean?", "Lightly breaded, fried seafood, named after Calabash, North Carolina, just north of the Grand Strand."],
     ],
