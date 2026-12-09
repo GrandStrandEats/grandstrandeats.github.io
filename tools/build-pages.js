@@ -143,6 +143,11 @@ const PAGES = [
         "Spring and fall are the best seasons for eating outside: warm days, cooler evenings, fewer bugs and shorter waits. In winter some decks close, and a few spots cut back their hours or close one or two days a week, so check before you drive over.",
         "Summer afternoon thunderstorms are common. Most places will move you inside, but outdoor-only bars may close their decks until the storm passes.",
       ]},
+      {h: "Which restaurants are on the water in Myrtle Beach itself?", p: [
+        "<strong>On the ocean: Sea Captain's House, Pier 14, Wicked Tuna at 2nd Avenue Pier, Ocean Annie's, RipTydz, 8th Avenue Tiki Bar, Bummz Beach Cafe, Damon's and Beachfront Kitchen &amp; Bar. On the Intracoastal Waterway: Boathouse Waterway Bar &amp; Grill.</strong>",
+        "For a sit-down meal, look at Sea Captain's House, Pier 14 or Wicked Tuna on the pier. For drinks and a beach-bar crowd, look at Ocean Annie's, 8th Avenue Tiki Bar or Bummz. RipTydz adds a rooftop bar.",
+        "Pier 14 and Boathouse carry the dog-friendly tag on our map. The Murrells Inlet, North Myrtle Beach, Little River and Garden City places on this page are a drive from Myrtle Beach, so check the area on each listing.",
+      ]},
     ],
     tips: [
       "Ask for a deck or window table when you put your name in. Those go first, and many places won't hold them.",
@@ -198,6 +203,11 @@ const PAGES = [
         "<strong>Local white shrimp are best in late summer and fall, oysters run from fall through spring, and offshore fish like mahi-mahi and tuna show up most in late spring and summer.</strong> South Carolina's wild shrimp are caught from late spring through early winter, and local white shrimp are at their best in late summer and fall. Wild oyster season on the South Carolina coast usually runs from fall through spring, and oyster roasts are a cool-weather tradition. Offshore fish like mahi-mahi, tuna and wahoo are most common on menus in late spring and summer.",
         "Not everything on a beach menu is local, especially in the busy summer months. If that matters to you, ask what's local today. Good seafood spots are happy to tell you.",
       ]},
+      {h: "Where can I get good fish in Myrtle Beach?", p: [
+        "<strong>For a sit-down fish dinner look at Hook and Barrel or Sea Captain's House, and for a casual plate try Mr. Fish Seafood Market &amp; Grill, which is a market and a grill.</strong> There is no official winner, so pick by the kind of meal you want.",
+        "Hours in our listings, checked in November 2026: <strong>Hook and Barrel</strong> 4 to 9 PM Monday through Thursday and until 9:30 PM Friday and Saturday, closed Sunday. <strong>Sea Captain's House</strong> 7 AM to 9 PM daily. <strong>Mr. Fish</strong> grill from 11 AM, closing at 7 PM, or 8 PM Friday and Saturday, in fall and winter.",
+        "For oysters, Bimini's Oyster Bar and Seafood Cafe is also on our map. Clearwater Oyster Bar &amp; Grill is closed for the fall and winter season.",
+      ]},
     ],
     tips: [
       "\"MP\" on a menu means market price, which changes with the catch. Ask before you order if you're on a budget.",
@@ -207,6 +217,7 @@ const PAGES = [
       "Buffets usually charge less for kids, often by age or height. Check the price board before you sit down.",
     ],
     faq: [
+      ["Where can I get fresh fish in Myrtle Beach?","Mr. Fish Seafood Market & Grill is both a seafood market and a place to eat. Hook and Barrel and Sea Captain's House are sit-down choices. Ask any of them what is fresh that day."],
       ["What is Calabash-style seafood?", "It's seafood, usually shrimp, flounder, oysters or scallops, in a thin, light breading, quickly fried and served in big platters with hushpuppies and slaw. It's named after Calabash, North Carolina, just north of Little River."],
       ["Where is the best seafood near Myrtle Beach?", "Murrells Inlet, about 25 minutes south, is the area best known for seafood, with many restaurants along the inlet and the MarshWalk. Myrtle Beach and North Myrtle Beach also have plenty of local seafood spots, from buffets to raw bars."],
       ["Are Myrtle Beach seafood buffets worth it?", "They can be for big eaters and families, since you get crab legs, fried and steamed seafood and desserts in one price. For a lighter meal or the freshest local fish, a sit-down seafood restaurant is usually the better choice."],
@@ -297,6 +308,10 @@ const PAGES = [
         "Summer evenings are the busiest. From late May through Labor Day, an hour wait at sunset is common at the waterfront spots. Spring and fall are lovely here: the marsh is green or gold, there are fewer bugs, and you can often walk right in on a weeknight.",
         "Want to make a day of it? Huntington Beach State Park and Brookgreen Gardens are both just south of the inlet on Highway 17, and they pair well with an early dinner on the water.",
       ]},
+      {h: "Which restaurants are on the Murrells Inlet MarshWalk, and when are they open?", p: [
+        "<strong>The MarshWalk's website lists Drunken Jack's, Wahoo's Fish House, Creek Ratz, Dead Dog Saloon, The Claw House, Wicked Tuna and Bovine's.</strong> Here are the hours in our listings for the ones not covered above, checked in November 2026.",
+        "<strong>Dead Dog Saloon:</strong> 8 AM to 10 PM, until 11 PM Friday and Saturday. <strong>Wahoo's Fish House:</strong> 11:30 AM to 9 PM, until 10 PM Friday and Saturday. <strong>The Claw House:</strong> 11 AM to 8:30 PM, until 9 PM Friday and Saturday. <strong>Wicked Tuna:</strong> 11 AM to 10 PM daily. <strong>Bovine's:</strong> 4 to 10 PM daily. Check before you go, since winter hours can be shorter.",
+      ]},
     ],
     tips: [
       "Walk the whole MarshWalk before you choose. It's short, and you can peek at each deck and see who has live music that night.",
@@ -306,6 +321,7 @@ const PAGES = [
       "Ask your server what seafood came in fresh that day. Local catches change with the season.",
     ],
     faq: [
+      ["What are the best places to eat in Murrells Inlet?","There is no official ranking, so choose by the night you want: the MarshWalk for water views and walking between spots, Hot Fish Club for a date night, Crab Daddy's or Inlet Crab House for a casual seafood meal, and Judy Boone's for Southern buffet cooking."],
       ["Is Murrells Inlet worth the drive from Myrtle Beach?", "Yes, if you like seafood and water views. It's about 25 to 30 minutes south, and it's mostly local, family-run restaurants instead of chains. The MarshWalk lets you try more than one spot in a single night."],
       ["Where is the Murrells Inlet MarshWalk?", "It runs along the marsh side of Business 17 in Murrells Inlet. Restaurants like Drunken Jack's, Wahoo's Fish House, Creek Ratz, Dead Dog Saloon, The Claw House and Wicked Tuna are right on the boardwalk."],
       ["Is the MarshWalk good for kids?", "Yes, especially earlier in the evening. The boardwalk is free to walk, and family-friendly spots like Creek Ratz and Drunken Jack's welcome kids. Later at night the bars get louder with live music."],
@@ -335,6 +351,14 @@ const PAGES = [
         "<strong>It's about 20 to 30 minutes north of downtown Myrtle Beach on Highway 17, depending on traffic.</strong> Main Street, Barefoot Landing and Cherry Grove are spread out, so you'll want a car to get between them.",
         "Summer is busy, but it usually feels calmer than the Myrtle Beach strip. In spring and fall, shag dancing gatherings bring big crowds to Main Street, so expect longer waits on those weekends.",
         "Many restaurants keep shorter hours from November through February, and a few close a day or two a week. Check before you drive over.",
+      ]},
+      {h: "Which restaurants are on Main Street in North Myrtle Beach?", p: [
+        "<strong>Daniello's Pizzeria &amp; Pub at 755 Main Street and Castaway Keys on Main at 661 Main Street are two on our map with confirmed Main Street addresses.</strong>",
+        "Daniello's is listed from 4 to 11 PM Monday and Tuesday and 11 AM to 11 PM Wednesday through Sunday. We don't have confirmed hours for Castaway Keys, so call first. Several other places sit near Main Street, so check the address on each listing below before you walk.",
+      ]},
+      {h: "What hours are popular North Myrtle Beach restaurants open?", p: [
+        "<strong>Hot Stacks Pancake House is listed 7 AM to 1:30 PM daily, and Brisket is listed 11:30 AM to 10 PM Tuesday through Sunday.</strong> These come from our listings, checked in November and December 2026.",
+        "<strong>Crave Italian Oven &amp; Bar:</strong> 11:30 AM to 9 PM Monday through Wednesday, until 10 PM Thursday through Saturday, and 3 to 9 PM Sunday. <strong>Villa Tuscanna:</strong> 4 to 9 PM Tuesday through Thursday and Sunday, until 10 PM Friday and Saturday, closed Monday. <strong>Rioz Brazilian Steakhouse:</strong> 4 to 9 PM Monday through Saturday and noon to 9 PM Sunday. Hours can change with the season and holidays.",
       ]},
     ],
     tips: [
