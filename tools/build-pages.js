@@ -1668,6 +1668,7 @@ const LOCALS_ONCE = [
   ["Benny's Trattoria", 106, "North Myrtle Beach"],
   ["Dagwood's Deli & Sports Bar", [167, 666]],
   ["The Knot at Windy Hill", 405],
+  ["J-Mike's Flavor Station", 658],
   ["Chestnut Hill", 683],
   ["Ciao Italian Restaurant", 684],
   ["Little Italy", 685],
