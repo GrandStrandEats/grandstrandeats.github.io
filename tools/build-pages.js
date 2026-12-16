@@ -1679,9 +1679,9 @@ const LOCALS_ONCE = [
   ["O.A.K. Prime Kitchen and Bar", 676],
   ["Joe's Bar & Grill", 120],
   ["Mr. Fish Seafood Market & Grill", 430],
-  ["Odoris", null],
-  ["Burky's", null],
-  ["Maggie D's", null],
+  ["Odori Japanese Steakhouse", 682],
+  ["Burky's Grill", 681],
+  ["Maggi D's", 677],
 ];
 function localCard([name, ids, where, said]) {
   const found = [].concat(ids || []).map(id => { const p = PLACES.find(x => x.id === id); if (!p) throw new Error("locals page: no place " + id); return p; });

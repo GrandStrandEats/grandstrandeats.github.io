@@ -595,4 +595,6 @@ window.PLACES = [
   {id:678, n:"The Chicken Joint", lat:33.68104, lon:-78.99974, area:"Socastee", c:"Chicken · Wings", e:"🍗", p:0, tags:[], h:null, tel:"+18436502600"},
   {id:679, n:"Finish Line Grill", lat:33.87732, lon:-78.61153, area:"Little River", c:"Bar · Burgers", e:"🍔", p:0, tags:[], h:null, tel:"+18432809744"},
   {id:680, n:"Crab Catchers On The Waterfront", lat:33.86978, lon:-78.61068, area:"Little River", c:"Seafood", e:"🦀", p:0, tags:["water","music"], h:"Mo-Su 11:00-21:00", hn:"4474 Water Front Ave", web:"https://crabcatchers.com/", tel:"+18432802025", v:"2026-12-14"},
+  {id:681, n:"Burky's Grill", lat:33.7164, lon:-78.85579, area:"Myrtle Beach", c:"Diner · Burgers", e:"🍔", p:0, tags:["family"], h:null, hn:"N Kings Hwy · Call (843) 626-2888 to confirm hours", tel:"+18436262888"},
+  {id:682, n:"Odori Japanese Steakhouse", lat:33.82501, lon:-78.67606, area:"North Myrtle Beach", c:"Japanese steakhouse", e:"🍣", p:0, tags:[], h:null, hn:"627 Main St · Call to confirm hours"},
 ];
