@@ -1661,6 +1661,8 @@ const LOCALS_ONCE = [
   ["Toscana Italian Kitchen", 51],
   ["Sun City Cafe", null, "", "Fish tacos."],
   ["The Chicken Joint", 678],
+  ["Bruisers Burgers", 175, "Surfside Beach"],
+  ["The Grumpy Mustache", 650, "Murrells Inlet"],
   ["Thoroughbreds", 234],
   ["Cantina Imperfecto", null],
   ["Flamingo Grill", 46],
