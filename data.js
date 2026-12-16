@@ -597,4 +597,7 @@ window.PLACES = [
   {id:680, n:"Crab Catchers On The Waterfront", lat:33.86978, lon:-78.61068, area:"Little River", c:"Seafood", e:"🦀", p:0, tags:["water","music"], h:"Mo-Su 11:00-21:00", hn:"4474 Water Front Ave", web:"https://crabcatchers.com/", tel:"+18432802025", v:"2026-12-14"},
   {id:681, n:"Burky's Grill", lat:33.7164, lon:-78.85579, area:"Myrtle Beach", c:"Diner · Burgers", e:"🍔", p:0, tags:["family"], h:null, hn:"N Kings Hwy · Call (843) 626-2888 to confirm hours", tel:"+18436262888"},
   {id:682, n:"Odori Japanese Steakhouse", lat:33.82501, lon:-78.67606, area:"North Myrtle Beach", c:"Japanese steakhouse", e:"🍣", p:0, tags:[], h:null, hn:"627 Main St · Call to confirm hours"},
+  {id:683, n:"Chestnut Hill", lat:33.77256, lon:-78.80044, area:"Myrtle Beach", c:"Restaurant", e:"🍽", p:3, tags:[], h:null, hn:"9922 N Kings Hwy · Call to confirm hours", web:"https://chestnuthilldining.com/", tel:"+18434493984"},
+  {id:684, n:"Ciao Italian Restaurant", lat:33.72641, lon:-78.84352, area:"Myrtle Beach", c:"Italian", e:"🍝", p:3, tags:[], h:null, hn:"5223 N Kings Hwy · Call to confirm hours", tel:"+18434495700"},
+  {id:685, n:"Little Italy", lat:33.71019, lon:-78.86331, area:"Myrtle Beach", c:"Italian · Pizza", e:"🍝", p:2, tags:[], h:null, hn:"3001 N Kings Hwy · Call to confirm hours", tel:"+18432131403"},
 ];
