@@ -1671,6 +1671,17 @@ const LOCALS_ONCE = [
   ["Frank's", 133],
   ["Cafe Old Vienna", 667, "", "Excellent Bavarian food."],
   ["AARIV Indian Cuisine", 674, "", "Samosa chaat, bhel puri, masalas and curries. They can make it very spicy."],
+  ["Capriccio", 476, "38th Ave N", "Authentic Italian that a commenter called hidden."],
+  ["21 Main Prime Steakhouse", 119, "", "A high-end steakhouse experience."],
+  ["Sea Glass", null, "", "A high-end steakhouse experience."],
+  ["Blueberry's Grill", [12, 499], "", "Breakfast and brunch on weekends. Call ahead and put your name on the list, because the wait can be long."],
+  ["New York Prime", 675],
+  ["O.A.K. Prime Kitchen and Bar", 676],
+  ["Joe's Bar & Grill", 120],
+  ["Mr. Fish Seafood Market & Grill", 430],
+  ["Odoris", null],
+  ["Burky's", null],
+  ["Maggie D's", null],
 ];
 function localCard([name, ids, where, said]) {
   const found = [].concat(ids || []).map(id => { const p = PLACES.find(x => x.id === id); if (!p) throw new Error("locals page: no place " + id); return p; });
