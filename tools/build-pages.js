@@ -1164,6 +1164,64 @@ const PAGES = [
     stay: ["Myrtle Beach"],
   },
   {
+    slug: "little-river-sc-restaurants",
+    title: "Little River SC Restaurants: Best Waterfront Seafood & Local Spots",
+    h1: "Little River SC restaurants",
+    desc: "Best local restaurants in Little River, SC: waterfront seafood on the Intracoastal, steak, breakfast, pizza and more. No chains. Free map of what's open now.",
+    intro: "Looking for restaurants in Little River, SC? Little River sits at the north end of the Grand Strand, right by the North Carolina line, and its waterfront is known for seafood. These are the local, non-chain places on our map, with the waterfront spots first. Spots we've checked by hand are listed first.",
+    guide: [
+      {h: "What are the best restaurants in Little River SC on the water?", p: [
+        "<strong>For waterfront seafood in Little River, try Captain Archie's, Clark's Seafood and Chophouse, Seabrisa's Waterfront Seafood Restaurant, Seabrisa's at the Marina or Crab Catchers On The Waterfront.</strong> All five are marked on the water on our map.",
+        "<strong>Captain Archie's</strong> serves seafood and steak with live music, and it welcomes dogs.",
+        "<strong>Clark's Seafood and Chophouse</strong> is a dressier seafood and steak spot, open daily from 11 AM.",
+        "<strong>Seabrisa's Waterfront Seafood Restaurant</strong> and <strong>Seabrisa's at the Marina</strong> are two waterfront seafood spots with California-style touches on the menu.",
+        "<strong>Crab Catchers On The Waterfront</strong> is a casual seafood place on Water Front Avenue with live music, open daily 11 AM to 9 PM.",
+      ]},
+      {h: "Which Little River SC restaurants are open now?", p: [
+        "<strong>Use the \"open now\" filter on the map on this page, or tap any listing to see its hours.</strong> Hours in the off-season can be shorter than summer.",
+        "From our checked listings: Captain Archie's is open daily from 11 AM, Clark's from 11 AM, Crab Catchers 11 AM to 9 PM, Seabrisa's at the Marina 8 AM to 9 PM, and The Parson's Table is open Monday to Saturday for dinner from 4 PM.",
+      ]},
+      {h: "What are the best seafood restaurants in Little River SC?", p: [
+        "<strong>Captain Archie's, Clark's Seafood and Chophouse, both Seabrisa's, and Crab Catchers are the seafood picks on our map.</strong> The two Seabrisa's are at the marina and on the waterfront, and Clark's is the one to choose for a nicer night out.",
+      ]},
+      {h: "Where is the best steak in Little River SC?", p: [
+        "<strong>The Parson's Table is the steakhouse on our map, and Clark's Seafood and Chophouse and Captain Archie's also serve steak.</strong> The Parson's Table is dinner only, Monday through Saturday.",
+        "For more steak across the coast, see our <a href=\"../steakhouses-myrtle-beach/\">steakhouses guide</a>.",
+      ]},
+      {h: "Where can I get breakfast in Little River SC?", p: [
+        "<strong>Matthew's Pancake House is the breakfast spot on our map, open daily from 7 AM to 2 PM and marked family-friendly.</strong> For more, see our <a href=\"../breakfast-myrtle-beach/\">Myrtle Beach breakfast guide</a>.",
+      ]},
+      {h: "List of restaurants in Little River SC", p: [
+        "<strong>Waterfront seafood:</strong> Captain Archie's, Clark's Seafood and Chophouse, Seabrisa's Waterfront Seafood Restaurant, Seabrisa's at the Marina and Crab Catchers On The Waterfront.",
+        "<strong>Steak and dinner out:</strong> The Parson's Table and Chianti South.",
+        "<strong>Breakfast and family:</strong> Matthew's Pancake House and Papa's Pizza.",
+        "<strong>Mexican and Asian:</strong> Casa Villa Mexican Restaurant, China Dragon and Fresh Hibachi Kitchen.",
+        "<strong>Bars and casual:</strong> Cooper's Tavern, Star Tavern, Jay's at Little River and Finish Line Grill.",
+        "Use the map button on this page to see where each one is.",
+      ]},
+      {h: "Are there family-friendly restaurants in Little River SC?", p: [
+        "<strong>Yes. Matthew's Pancake House and Papa's Pizza are marked family-friendly on our map.</strong> The waterfront seafood places are also relaxed, but a few have bar-heavy evenings.",
+      ]},
+      {h: "Is Little River SC close to North Myrtle Beach?", p: [
+        "<strong>Yes. Little River is just north of North Myrtle Beach, near the North Carolina line.</strong> It's about 20 minutes from Barefoot Landing. For more spots nearby, see our <a href=\"../north-myrtle-beach-restaurants/\">North Myrtle Beach guide</a> and <a href=\"../barefoot-landing-restaurants/\">Barefoot Landing guide</a>.",
+      ]},
+    ],
+    tips: [
+      "Waterfront tables go first at sunset. Ask when you put your name in.",
+      "Summer weekends get busy. Eat before 6 PM or after 8 PM for shorter waits.",
+      "Check hours before you drive up. Some places run shorter hours in winter.",
+      "Parson's Table is dinner only. Call ahead for a weekend table.",
+    ],
+    faq: [
+      ["What are the best restaurants in Little River SC?", "Local favorites on our map include Captain Archie's, Clark's Seafood and Chophouse, Seabrisa's Waterfront Seafood Restaurant and Crab Catchers On The Waterfront for seafood, and The Parson's Table for steak."],
+      ["Which Little River SC restaurants are on the water?", "Captain Archie's, Clark's Seafood and Chophouse, Seabrisa's Waterfront Seafood Restaurant, Seabrisa's at the Marina and Crab Catchers On The Waterfront are marked on the water on our map."],
+      ["Where can I get breakfast in Little River SC?", "Matthew's Pancake House, open daily 7 AM to 2 PM."],
+      ["Where is Little River SC?", "At the north end of the Grand Strand, just north of North Myrtle Beach and close to the North Carolina line."],
+    ],
+    match: p => p.area === "Little River" && !/temporarily closed|permanently/i.test(p.hn || ""),
+    stay: ["North Myrtle Beach"],
+  },
+  {
     slug: "family-restaurants-myrtle-beach",
     title: "Kid-Friendly Restaurants in Myrtle Beach: Local Family Restaurants",
     h1: "Kid-friendly family restaurants on the Grand Strand",
@@ -1420,7 +1478,8 @@ const RELATED = {
   "broadway-at-the-beach-restaurants": ["family-restaurants-myrtle-beach","things-to-do-myrtle-beach-with-kids","myrtle-beach-restaurants"],
   "main-street-north-myrtle-beach-restaurants": ["north-myrtle-beach-restaurants","barefoot-landing-restaurants","breakfast-myrtle-beach"],
   "myrtle-beach-boardwalk-restaurants": ["broadway-at-the-beach-restaurants","waterfront-restaurants-myrtle-beach","things-to-do-myrtle-beach"],
-  "barefoot-landing-restaurants": ["north-myrtle-beach-restaurants","main-street-north-myrtle-beach-restaurants","live-music-myrtle-beach"],
+  "little-river-sc-restaurants": ["north-myrtle-beach-restaurants","barefoot-landing-restaurants","seafood-restaurants-myrtle-beach"],
+  "barefoot-landing-restaurants": ["north-myrtle-beach-restaurants","main-street-north-myrtle-beach-restaurants","little-river-sc-restaurants"],
   "family-restaurants-myrtle-beach": ["things-to-do-myrtle-beach-with-kids","pizza-myrtle-beach","buffets-myrtle-beach"],
   "buffets-myrtle-beach": ["seafood-restaurants-myrtle-beach","family-restaurants-myrtle-beach","cheap-eats-myrtle-beach"],
   "steakhouses-myrtle-beach": ["romantic-restaurants-myrtle-beach","italian-restaurants-myrtle-beach","grande-dunes-restaurants"],
