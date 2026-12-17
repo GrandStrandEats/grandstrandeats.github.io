@@ -1374,6 +1374,7 @@ const HAND_PAGES = [
   {slug: "what-myrtle-beach-locals-recommend", h1: "What Myrtle Beach locals recommend"}, // built below (LOCALS_PAGE)
   {slug: "restaurants-open-christmas-day-myrtle-beach", h1: "Restaurants open on Christmas Eve & Christmas Day 2026 in Myrtle Beach"},
   {slug: "new-years-eve-dinner-myrtle-beach", h1: "New Year's Eve dinner & parties 2026"},
+  {slug: "restaurants-open-new-years-day-myrtle-beach", h1: "Restaurants open on New Year's Day 2027 in Myrtle Beach"},
   {slug: "weekly-specials-myrtle-beach", h1: "Restaurant specials & happy hours by day"},
 ];
 function likes(cfg, title) {
