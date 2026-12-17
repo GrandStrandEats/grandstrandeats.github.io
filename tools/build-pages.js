@@ -794,7 +794,7 @@ const PAGES = [
   },
   {
     slug: "conway-sc-restaurants",
-    title: "Conway SC Restaurants Near Me: See What's Open Now",
+    title: "Conway SC Restaurants: 39 Local Spots, Hours & Open Now",
     h1: "Restaurants near me in Conway, SC",
     desc: "Looking for a restaurant near you in Conway, SC? 39 local spots for breakfast, lunch and dinner, downtown, on the Riverwalk and near CCU, with hours, directions and a map of what is open now. No chains.",
     intro: "Looking for food in Conway? Here is every local restaurant in Conway on our map, with a website link and directions for each one. Tap 'See them on the map' to see what's open right now. Conway is the Horry County seat, about 20 minutes inland from Myrtle Beach on the Waccamaw River, and it's home to Coastal Carolina University.",
