@@ -1095,20 +1095,37 @@ const PAGES = [
   },
   {
     slug: "myrtle-beach-boardwalk-restaurants",
-    title: "Restaurants Near the Myrtle Beach Boardwalk & SkyWheel: Local Places to Eat",
-    h1: "Restaurants near the Myrtle Beach Boardwalk",
-    desc: "Local restaurants, oceanfront bars, pizza, pancakes and ice cream on and near the Myrtle Beach Boardwalk, SkyWheel and the 2nd and 14th Avenue Piers. No chains, free map of what's open now.",
-    intro: "Staying downtown or walking the Boardwalk? These are the local, non-chain restaurants, bars, coffee and treat shops on our map along the Myrtle Beach Boardwalk, near the SkyWheel and between the 2nd Avenue and 14th Avenue Piers. Spots we've checked by hand are listed first.",
+    title: "Myrtle Beach Boardwalk Restaurants: Best Places to Eat on the Water",
+    h1: "Myrtle Beach Boardwalk restaurants",
+    desc: "Best local restaurants on and near the Myrtle Beach Boardwalk: oceanfront seafood, pier restaurants, breakfast, pizza and ice cream between the 2nd and 14th Avenue Piers. No chains. Free map of what's open now.",
+    intro: "Looking for Myrtle Beach Boardwalk restaurants? These are the local, non-chain places to eat on and near the Boardwalk in downtown Myrtle Beach, from the 2nd Avenue Pier to the 14th Avenue Pier and the SkyWheel (the big Ferris wheel). Oceanfront and pier restaurants first, then breakfast, pizza, bars and ice cream. Spots we've checked by hand are listed first.",
     guide: [
-      {h: "What are the best restaurants on the Myrtle Beach Boardwalk?", p: [
-        "<strong>For a meal with an ocean view, try Pier 14 Restaurant, RipTydz Oceanfront Grille &amp; Rooftop Bar, Moe Moon's or Wicked Tuna at 2nd Avenue Pier.</strong> All four are marked oceanfront or on the water on our map.",
+      {h: "What are the best Myrtle Beach Boardwalk restaurants on the water?", p: [
+        "<strong>For the best oceanfront meal on the Boardwalk, try Pier 14 Restaurant, RipTydz Oceanfront Grille &amp; Rooftop Bar, Moe Moon's or Wicked Tuna at 2nd Avenue Pier.</strong> All four are marked oceanfront or on the water on our map.",
         "<strong>Pier 14 Restaurant</strong> is a seafood restaurant at the 14th Avenue Pier, and it welcomes dogs on the patio.",
         "<strong>RipTydz</strong> serves burgers on a rooftop over the ocean, with live music.",
         "<strong>Moe Moon's</strong> is an oceanfront bar and grill, and it's dog-friendly too.",
-        "<strong>Wicked Tuna at 2nd Avenue Pier</strong> is a seafood and sushi spot at the south end of the Boardwalk.",
+        "<strong>Wicked Tuna at 2nd Avenue Pier</strong> is a seafood and sushi spot on the pier at the south end of the Boardwalk.",
+        "<strong>8th Avenue Tiki Bar &amp; Grill</strong> and <strong>Oceanfront Bar &amp; Grill</strong> are two more oceanfront bars along the Boardwalk.",
       ]},
-      {h: "Which restaurants near the Boardwalk are right on the ocean?", p: [
-        "<strong>Pier 14 Restaurant, RipTydz, Moe Moon's, 8th Avenue Tiki Bar &amp; Grill and Oceanfront Bar &amp; Grill are marked oceanfront on our map.</strong> The 8th Avenue Tiki Bar has live music.",
+      {h: "Which Myrtle Beach Boardwalk restaurants are open now?", p: [
+        "<strong>Hours change by season, and several Boardwalk spots close or cut back in winter.</strong> Use the \"open now\" filter on the map on this page, or tap a listing to see its hours and when we last checked it.",
+        "Seasonal places on our map include The Bowery (open about March to October), Olympic Flame Pancake House (closed December and January) and Mammy's Kitchen (closes for part of winter). RipTydz, Pier 14 and Moe Moon's are the oceanfront ones we've checked most recently.",
+      ]},
+      {h: "What are the best seafood restaurants near the Myrtle Beach Boardwalk?", p: [
+        "<strong>Pier 14 Restaurant, Wicked Tuna at 2nd Avenue Pier and Sharkey's are the seafood picks on our map near the Boardwalk.</strong>",
+        "Wicked Tuna is seafood and sushi on the pier. Pier 14 is right on the 14th Avenue Pier. Sharkey's is a seafood and bar spot in the same area.",
+      ]},
+      {h: "Are there family-friendly restaurants on the Myrtle Beach Boardwalk?", p: [
+        "<strong>Yes. Hot Stacks Pancake House, Marco Polo Pizzeria, Mamma Mia Pizzeria, Pizza de Roma and Mad Myrtle's Ice Creamery are all marked family-friendly on our map.</strong>",
+        "Mammy's Kitchen and Olympic Flame Pancake House are family breakfast spots. Some Boardwalk places are bars, so check before bringing kids at night. For more, see our <a href=\"../family-restaurants-myrtle-beach/\">family restaurants guide</a>.",
+      ]},
+      {h: "Where can I eat on a pier in Myrtle Beach?", p: [
+        "<strong>Pier 14 Restaurant is on the 14th Avenue Pier and Wicked Tuna is on the 2nd Avenue Pier.</strong> Both are right at the ocean. For more pier spots up and down the coast, see our <a href=\"../myrtle-beach-fishing-piers/\">Myrtle Beach piers guide</a> and <a href=\"../waterfront-restaurants-myrtle-beach/\">waterfront restaurants guide</a>.",
+      ]},
+      {h: "Where is the best breakfast near the Myrtle Beach Boardwalk?", p: [
+        "<strong>Hot Stacks Pancake House, Mammy's Kitchen, Olympic Flame Pancake House and Winna's Kitchen are the breakfast and brunch picks near the Boardwalk.</strong>",
+        "For coffee, our map lists HiFi Coffeebar, Boardwalk Coffee House and Fresh Brewed. See our <a href=\"../breakfast-myrtle-beach/\">Myrtle Beach breakfast guide</a> for more.",
       ]},
       {h: "List of restaurants near the Myrtle Beach Boardwalk", p: [
         "<strong>Seafood and oceanfront:</strong> Pier 14 Restaurant, Wicked Tuna at 2nd Avenue Pier, Sharkey's, Moe Moon's, RipTydz, 8th Avenue Tiki Bar &amp; Grill and Oceanfront Bar &amp; Grill.",
@@ -1117,27 +1134,31 @@ const PAGES = [
         "<strong>Mexican and international:</strong> Tu Taco, Farlo's Burrito Bar, Bandito's Cantina, Shawarma King, Thai Cuisine &amp; Sushi Bar, Boteco VIP and Cafe Old Vienna.",
         "<strong>Bars and pubs:</strong> The Ole Irish Pub, The Bowery, Duffy's, Hurri Canes and Karma.",
         "<strong>Coffee and ice cream:</strong> HiFi Coffeebar, Boardwalk Coffee House, Fresh Brewed, Mad Myrtle's Ice Creamery, Paradise Creamery and Snack Bar.",
-        "Some places close for part of the winter, so check the hours on each listing. Use the map button on this page to see where each one is.",
+        "Use the map button on this page to see where each one is.",
       ]},
       {h: "Where can I get a cheap meal near the Boardwalk?", p: [
         "<strong>For something quick and cheap, try Myrtle Beach Fries, Tu Taco, Farlo's Burrito Bar or a slice at one of the pizza places.</strong>",
-        "For breakfast, Hot Stacks Pancake House and Olympic Flame Pancake House are both close.",
+        "For more budget picks, see our <a href=\"../cheap-eats-myrtle-beach/\">cheap eats guide</a>.",
       ]},
-      {h: "Where should we eat after riding the SkyWheel?", p: [
-        "<strong>RipTydz is the closest rooftop for a drink or a burger with an ocean view, and Pier 14 is a short walk up the Boardwalk for seafood.</strong> The SkyWheel is at the Boardwalk near 11th Avenue North.",
+      {h: "Where should we eat near the SkyWheel?", p: [
+        "<strong>RipTydz is the closest rooftop for a drink or a burger with an ocean view, and Pier 14 is a short walk up the Boardwalk for seafood.</strong> The SkyWheel (the Ferris wheel) is on the Boardwalk near 11th Avenue North.",
         "For ice cream afterward, our map lists Mad Myrtle's Ice Creamery and Paradise Creamery.",
+      ]},
+      {h: "Is this the North Myrtle Beach boardwalk?", p: [
+        "<strong>No. This page is about the Boardwalk in downtown Myrtle Beach.</strong> For restaurants in North Myrtle Beach, including Main Street, see our <a href=\"../north-myrtle-beach-restaurants/\">North Myrtle Beach guide</a>.",
       ]},
     ],
     tips: [
       "Summer evenings are busy. Eat before 6 PM or after 8 PM to skip the longest waits.",
       "Oceanfront tables go first at sunset. Ask when you put your name in.",
       "Parking downtown fills early in summer. Walk if you're staying close.",
-      "Some Boardwalk spots close for part of the winter, so check hours before you go.",
+      "Check hours before you go. Some Boardwalk spots close for part of the winter.",
     ],
     faq: [
-      ["What restaurants are on the Myrtle Beach Boardwalk?", "Local places on our map near the Boardwalk include Pier 14 Restaurant, RipTydz, Moe Moon's, 8th Avenue Tiki Bar & Grill and Wicked Tuna at 2nd Avenue Pier, plus pizza, pancake, taco and ice cream spots within a short walk."],
-      ["Where can you eat on the ocean in Myrtle Beach?", "Pier 14 Restaurant, RipTydz, Moe Moon's, 8th Avenue Tiki Bar & Grill and Oceanfront Bar & Grill are all marked oceanfront on our map."],
+      ["What are the best restaurants on the Myrtle Beach Boardwalk?", "Local places on our map near the Boardwalk include Pier 14 Restaurant, RipTydz, Moe Moon's, 8th Avenue Tiki Bar & Grill and Wicked Tuna at 2nd Avenue Pier, plus pizza, pancake, taco and ice cream spots within a short walk."],
+      ["Which Myrtle Beach Boardwalk restaurants are on the water?", "Pier 14 Restaurant, RipTydz, Moe Moon's, 8th Avenue Tiki Bar & Grill, Oceanfront Bar & Grill and Wicked Tuna at 2nd Avenue Pier are all marked oceanfront or on the water on our map."],
       ["Are there restaurants near the Myrtle Beach SkyWheel?", "Yes. RipTydz, Moe Moon's and the 8th Avenue Tiki Bar are along the Boardwalk, and Pier 14 is a short walk north."],
+      ["Are Myrtle Beach Boardwalk restaurants open in winter?", "Some are and some close. Check the hours on each listing or use the open-now filter on the map."],
     ],
     match: p => (near(p, 33.6917, -78.8795, 1.0) || p.id === 673) && !/temporarily closed|permanently/i.test(p.hn || ""),
     stay: ["Myrtle Beach"],
