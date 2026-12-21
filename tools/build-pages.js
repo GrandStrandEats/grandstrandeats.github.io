@@ -58,7 +58,8 @@ const TRIPLE_D = {
 // Buffets: id -> what the restaurant's own website says (checked 2026-11-17).
 const BUFFETS = {
   47: "🦀 Crab legs on the buffet · All-you-can-eat seafood buffet $51.99 · Early adult price $48.99 (Mon–Sat) · Sunday $46.99, noon–4 PM",
-  618: "🦀 Crab legs on the buffet · Early bird $44.99 if seated before 5 PM ($10 off) · Closed Mon–Wed",
+  618: "🦀 Crab legs on the buffet · Early bird $44.99 if seated before 5 PM ($10 off) · Open daily: Mon–Thu 3–9 PM, Fri 3–9:30 PM, Sat 11 AM–9:30 PM, Sun 11 AM–9 PM · Closed Dec 24–25, reopens Dec 26 at 11 AM",
+  112: "🦀 No buffet price posted on its website · Coupons: $5 off the adult buffet if seated 3:30–4:30 PM, $3 off if seated 4:30–5:30 PM (Sept 8–May 31, expires 3/31/27) · Opens 3:30 PM in winter, 2 PM in summer",
   524: "🦀 All-you-can-eat crab legs, plus shrimp and oysters",
   37: "⚠️ Closed until February 2027 · Snow crab on its Calabash-style buffet when open",
 };
@@ -1365,11 +1366,16 @@ const PAGES = [
     title: "Cheapest Seafood Buffet in Myrtle Beach? Prices + Crab Legs",
     h1: "Buffets in Myrtle Beach, including seafood buffets with crab legs",
     desc: "Local Myrtle Beach seafood buffets with all-you-can-eat crab legs, plus Asian, hibachi and Southern buffets. Prices from each restaurant's own website, map and hours.",
-    intro: "Calabash-style seafood buffets are a Myrtle Beach tradition, and all-you-can-eat crab legs are the main draw. These are the local buffets on our map, with crab leg and price details taken from each restaurant's own website. Prices change by season, so check before you go. Last checked December 8, 2026.",
+    intro: "Calabash-style seafood buffets are a Myrtle Beach tradition, and all-you-can-eat crab legs are the main draw. These are the local buffets on our map, with crab leg and price details taken from each restaurant's own website. Prices change by season, so check before you go. Last checked December 21, 2026.",
     guide: [
       {h: "Where can I get all-you-can-eat crab legs in Myrtle Beach?", p: [
         "<strong>Captain George's, Captain Benjamin's, The Original Benjamin's and Crabby Mike's all list crab legs on their seafood buffets.</strong> Captain George's and Captain Benjamin's are in Myrtle Beach, The Original Benjamin's is on Restaurant Row, and Crabby Mike's is in Surfside Beach. <strong>Crabby Mike's is closed until February 2027</strong>, according to its website.",
         "The Giant Crab is on Restaurant Row at 9597 North Kings Highway in Myrtle Beach, next door to The Original Benjamin's. Its buffet lists all-you-can-eat snow crab, a raw bar, a carving station with prime rib, and made-to-order hibachi and pasta stations, with views of the Intracoastal Waterway.",
+      ]},
+      {h: "What are the buffet hours and discounts at Captain Benjamin's and The Giant Crab?", p: [
+        "<strong>Captain Benjamin's lists dinner buffet hours of 3 to 9 PM Monday through Thursday, 3 to 9:30 PM Friday, 11 AM to 9:30 PM Saturday and 11 AM to 9 PM Sunday.</strong> It posted that it is closed December 24 and 25 and reopens December 26 at 11 AM. The $44.99 early bird price applies when you're seated before 5 PM, with no coupon needed.",
+        "<strong>The Giant Crab doesn't post a buffet price on its website, but it does post coupons.</strong> From September 8 through May 31, the coupons take $5 off the adult buffet if you're seated from 3:30 to 4:30 PM and $3 off if seated from 4:30 to 5:30 PM. They expire March 31, 2027. In winter the restaurant opens at 3:30 PM, and in summer (June 1 to September 1) it opens at 2 PM. Call for the full price.",
+        "<strong>The Original Benjamin's describes a 170-item buffet but doesn't post a price or hours on the pages we checked.</strong> It seats up to 1,000 guests in 11 dining rooms and takes reservations for groups of 20 or more, so call 843-449-0821 for today's price.",
       ]},
       {h: "What is the cheapest seafood buffet with crab legs in Myrtle Beach?", p: [
         "<strong>The lowest adult price we found posted is Captain Benjamin's early bird, $44.99 if you're seated before 5 PM.</strong> Next are Captain George's Sunday buffet at $46.99 from noon to 4 PM, and its early price of $48.99 (Monday through Friday 3:30 to 4:30 PM, Saturday 2 to 3 PM).",
@@ -1416,6 +1422,7 @@ const PAGES = [
       ["How much is The Original Benjamin's buffet?", "The Original Benjamin's did not list a buffet price on its website when we checked in December 2026, so call the restaurant for today's price."],
       ["How much is the Captain George's buffet?", "Captain George's lists its all-you-can-eat seafood buffet at $51.99, with a Sunday adult buffet for $46.99 from noon to 4 PM (as of December 2026)."],
       ["Is there an early bird seafood buffet in Myrtle Beach?", "Yes. Captain Benjamin's charges $44.99 if you're seated before 5 PM, $10 less than its regular buffet price."],
+      ["How much is The Giant Crab buffet?", "The Giant Crab does not post its adult buffet price online. Its coupons take $5 off if you're seated 3:30 to 4:30 PM, or $3 off from 4:30 to 5:30 PM, through March 31, 2027. Call for the current price."],
       ["What does Calabash style mean?", "Lightly breaded, fried seafood, named after Calabash, North Carolina, just north of the Grand Strand."],
     ],
     notes: BUFFETS,
