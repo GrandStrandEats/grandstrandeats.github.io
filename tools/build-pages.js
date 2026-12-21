@@ -60,7 +60,7 @@ const BUFFETS = {
   47: "🦀 Crab legs on the buffet · All-you-can-eat seafood buffet $51.99 · Early adult price $48.99 (Mon–Sat) · Sunday $46.99, noon–4 PM",
   618: "🦀 Crab legs on the buffet · Early bird $44.99 if seated before 5 PM ($10 off) · Open daily: Mon–Thu 3–9 PM, Fri 3–9:30 PM, Sat 11 AM–9:30 PM, Sun 11 AM–9 PM · Closed Dec 24–25, reopens Dec 26 at 11 AM",
   112: "🦀 No buffet price posted on its website · Coupons: $5 off the adult buffet if seated 3:30–4:30 PM, $3 off if seated 4:30–5:30 PM (Sept 8–May 31, expires 3/31/27) · Opens 3:30 PM in winter, 2 PM in summer",
-  524: "🦀 All-you-can-eat crab legs, plus shrimp and oysters",
+  524: "🦀 All-you-can-eat (AYCE) crab legs, plus shrimp and oysters",
   37: "⚠️ Closed until February 2027 · Snow crab on its Calabash-style buffet when open",
 };
 const BUFFET_IDS = [47, 618, 524, 37, 112, 392, 475, 450, 297];
@@ -1365,10 +1365,10 @@ const PAGES = [
     slug: "buffets-myrtle-beach",
     title: "Cheapest Seafood Buffet in Myrtle Beach? Prices + Crab Legs",
     h1: "Buffets in Myrtle Beach, including seafood buffets with crab legs",
-    desc: "Local Myrtle Beach seafood buffets with all-you-can-eat crab legs, plus Asian, hibachi and Southern buffets. Prices from each restaurant's own website, map and hours.",
-    intro: "Calabash-style seafood buffets are a Myrtle Beach tradition, and all-you-can-eat crab legs are the main draw. These are the local buffets on our map, with crab leg and price details taken from each restaurant's own website. Prices change by season, so check before you go. Last checked December 21, 2026.",
+    desc: "Local Myrtle Beach seafood buffets with all-you-can-eat (AYCE) crab legs, plus Asian, hibachi and Southern buffets. Prices from each restaurant's own website, map and hours.",
+    intro: "Calabash-style seafood buffets are a Myrtle Beach tradition, and all-you-can-eat (AYCE) crab legs are the main draw. These are the local buffets on our map, with crab leg and price details taken from each restaurant's own website. Prices change by season, so check before you go. Last checked December 21, 2026.",
     guide: [
-      {h: "Where can I get all-you-can-eat crab legs in Myrtle Beach?", p: [
+      {h: "Where can I get all-you-can-eat (AYCE) crab legs in Myrtle Beach?", p: [
         "<strong>Captain George's, Captain Benjamin's, The Original Benjamin's and Crabby Mike's all list crab legs on their seafood buffets.</strong> Captain George's and Captain Benjamin's are in Myrtle Beach, The Original Benjamin's is on Restaurant Row, and Crabby Mike's is in Surfside Beach. <strong>Crabby Mike's is closed until February 2027</strong>, according to its website.",
         "The Giant Crab is on Restaurant Row at 9597 North Kings Highway in Myrtle Beach, next door to The Original Benjamin's. Its buffet lists all-you-can-eat snow crab, a raw bar, a carving station with prime rib, and made-to-order hibachi and pasta stations, with views of the Intracoastal Waterway.",
       ]},
@@ -1417,7 +1417,7 @@ const PAGES = [
       "Holiday buffets (Thanksgiving, Mother's Day, Easter) often cost more and need reservations.",
     ],
     faq: [
-      ["Which Myrtle Beach buffets have crab legs?", "Captain George's, Captain Benjamin's, The Original Benjamin's, The Giant Crab and Crabby Mike's all list crab legs on their seafood buffets. Crabby Mike's is closed until February 2027."],
+      ["Which Myrtle Beach buffets have AYCE crab legs?", "Captain George's, Captain Benjamin's, The Original Benjamin's, The Giant Crab and Crabby Mike's all list crab legs on their seafood buffets. Crabby Mike's is closed until February 2027."],
       ["What is the cheapest seafood buffet in Myrtle Beach?", "The lowest adult price we found posted for a buffet with crab legs is Captain Benjamin's $44.99 early bird, if you're seated before 5 PM (checked December 2026)."],
       ["How much is The Original Benjamin's buffet?", "The Original Benjamin's did not list a buffet price on its website when we checked in December 2026, so call the restaurant for today's price."],
       ["How much is the Captain George's buffet?", "Captain George's lists its all-you-can-eat seafood buffet at $51.99, with a Sunday adult buffet for $46.99 from noon to 4 PM (as of December 2026)."],
