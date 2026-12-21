@@ -507,6 +507,107 @@ const PAGES = [
     stay: ["Myrtle Beach", "Murrells Inlet", "Pawleys Island"],
   },
   {
+    slug: "restaurants-open-late-myrtle-beach",
+    title: "Restaurants Open Late in Myrtle Beach: Late-Night Food Near Me",
+    h1: "Restaurants open late on the Grand Strand",
+    desc: "Late-night food in Myrtle Beach, North Myrtle Beach, Murrells Inlet, Surfside and Garden City: local restaurants, pubs and grills open until 11 PM or later, with hours.",
+    intro: "Finding food after 9 PM at the beach can be harder than it should be. These are the local restaurants and pubs on our map with posted hours running to 11 PM or later on at least one night. Closing times change by day and by season, so check the hours shown on each listing and call if it's close to closing.",
+    guide: [
+      {h: "What restaurants are open late in Myrtle Beach?", p: [
+        "<strong>Your best late options are the pubs and grills that stay open until midnight or 2 AM, plus a few pizza shops and seafood spots open until 11 PM.</strong> The hours below come from each listing's posted hours.",
+        "<strong>Myrtle Beach.</strong> Doyle's Pub and Grub, The Old Bull and Bush Pub and Eatery and Harry the Hats are open past midnight. Calli Baker's Firehouse & Grill is open until 11 PM every night, and River Oaks Pizzeria and Genova's Pizza & Pasta stay open until 11 PM on Friday and Saturday.",
+        "<strong>North Myrtle Beach.</strong> Molly Darcy's Irish Pub & Restaurant, International Cafe and Clubhouse Food and Spirits are listed until 2 AM. Daniello's Pizzeria & Pub is open until 11 PM, and SoHo 544 is the late sushi pick.",
+        "<strong>Murrells Inlet, Surfside and Garden City.</strong> Inlet Sports Bar & Grill is listed until 2 AM, and Creek Ratz and Dead Dog Saloon on the MarshWalk stay open until 11 PM on Fridays and Saturdays. In Surfside Beach, Neal & Pam's Bar and Grill and Sundown Sports Pub are open until midnight.",
+      ]},
+      {h: "Is the kitchen open as late as the bar?", p: [
+        "<strong>Not always. A bar can pour until 2 AM while the kitchen closes earlier.</strong> If you want a full meal after 10 PM, call and ask what's still on the menu.",
+        "Hours are also shorter in the off-season, and many places close earlier on Sunday through Thursday than on weekends.",
+      ]},
+      {h: "Where can I get dessert late at night?", p: [
+        "<strong>Mad Myrtle's Ice Creamery in Myrtle Beach is listed until 11 PM every night, and Scoop's Ice Cream is listed until 1 AM.</strong> In North Myrtle Beach, Original Painter's Homemade Ice Cream is listed until 11 PM, and Sugar Life Ice Cream and Candy stays open until 10 PM most nights (11 PM on Saturday). See our <a href=\"../ice-cream-myrtle-beach/\">ice cream guide</a> for more.",
+      ]},
+    ],
+    tips: [
+      "Look at the hours on the listing for the day you're going. Friday and Saturday closing times are often later than the rest of the week.",
+      "Call if you arrive within an hour of closing. Some kitchens stop taking orders before the posted closing time.",
+      "Want a full meal late? Pizza shops, pubs and grills on this list are the most reliable bets.",
+    ],
+    faq: [
+      ["What is open late in Myrtle Beach?", "Pubs and grills such as Doyle's Pub and Grub, The Old Bull and Bush and Harry the Hats are listed past midnight, and Calli Baker's Firehouse & Grill is open until 11 PM nightly."],
+      ["What restaurants are open late in North Myrtle Beach?", "Molly Darcy's Irish Pub & Restaurant, International Cafe and Clubhouse Food and Spirits are listed until 2 AM. Daniello's Pizzeria & Pub is open until 11 PM."],
+      ["Is there late-night food in Murrells Inlet?", "Inlet Sports Bar & Grill is listed until 2 AM. On the MarshWalk, Creek Ratz and Dead Dog Saloon stay open until 11 PM on Friday and Saturday."],
+    ],
+    match: p => !!p.h && /-(23|0[0-4]):/.test(p.h) && !/^(Bar|Beach bar|Tiki bar|Daiquiri bar|Shag dancing bar|Biker bar)$/.test(p.c),
+    stay: ["Myrtle Beach", "North Myrtle Beach", "Surfside Beach"],
+  },
+  {
+    slug: "bbq-myrtle-beach",
+    title: "Best BBQ & Brisket in Myrtle Beach and the Grand Strand",
+    h1: "Local BBQ and brisket on the Grand Strand",
+    desc: "Local BBQ and brisket in Myrtle Beach, North Myrtle Beach, Surfside Beach, Conway and Murrells Inlet: smokehouses, pit BBQ and an all-you-can-eat BBQ buffet, with hours.",
+    intro: "Craving brisket, pulled pork or a plate of ribs? These are the local BBQ spots on our map, from a smokehouse that sells out to an all-you-can-eat BBQ buffet in Conway. Hours are posted on each listing, and some places close early when the food runs out, so call ahead.",
+    guide: [
+      {h: "Where can I get brisket in Myrtle Beach?", p: [
+        "<strong>Brisket in North Myrtle Beach is the brisket specialist on our map.</strong> It's at 1501 Highway 17 South, was featured on Diners, Drive-Ins and Dives, and closes early when the brisket sells out, so go early and call ahead.",
+        "For brisket and other smoked meats in Myrtle Beach, try Simply Southern Smokehouse. It keeps shorter hours (open Tuesday through Saturday, closed Sunday and Monday), so check before you go.",
+      ]},
+      {h: "What's the best BBQ in Myrtle Beach and the Grand Strand?", p: [
+        "<strong>For pit-style Southern BBQ, check Big D's BBQ Trough in Conway, Little Pigs BBQ in Myrtle Beach and Bar-B-Que House in Surfside Beach or North Myrtle Beach.</strong>",
+        "<strong>All-you-can-eat BBQ.</strong> Big D's BBQ Trough in Conway runs a buffet. A local told us it's under $15 at lunch and under $20 at dinner, with BBQ chicken and pork, a drink and homemade desserts.",
+        "<strong>Lunch special.</strong> A local told us Little Pigs BBQ in Surfside has a pork or chicken sandwich with two sides and a drink for $14.",
+        "<strong>Ribs and wings.</strong> Damon's Restaurant in Myrtle Beach is the ribs pick, and CW's Wings and Ribs is in Conway.",
+      ]},
+      {h: "Where can I find BBQ near Conway, Aynor or Socastee?", p: [
+        "<strong>Big D's BBQ Trough and CW's Wings and Ribs are in Conway, Radd Dew's Bar-B-Que Pit is in Aynor, and True BBQ is in Socastee.</strong> Radd Dew's is open Friday and Saturday evenings and Sunday lunch. True BBQ is open Thursday to Saturday only.",
+      ]},
+    ],
+    tips: [
+      "Go early for brisket. The best smokehouses sell out and close when the meat is gone.",
+      "Check the days: several BBQ spots on this list are closed on Sunday or Monday, and a few are only open a few days a week.",
+      "Lunch is usually the cheapest time. Lunch specials and buffets cost less than dinner plates.",
+      "Call ahead for large groups. Smokehouses make a set amount each day.",
+    ],
+    faq: [
+      ["Where can I get brisket in Myrtle Beach?", "Brisket in North Myrtle Beach (1501 Highway 17 South) was featured on Diners, Drive-Ins and Dives and sells out some days. Simply Southern Smokehouse in Myrtle Beach is another smoked meat option."],
+      ["Is there an all-you-can-eat BBQ buffet near Myrtle Beach?", "Yes. Big D's BBQ Trough in Conway has an all-you-can-eat BBQ buffet. A local told us it's under $15 at lunch and under $20 at dinner."],
+      ["Where is good BBQ in Conway, SC?", "Big D's BBQ Trough and CW's Wings and Ribs are both in Conway. Radd Dew's Bar-B-Que Pit is in nearby Aynor."],
+    ],
+    match: p => [60, 83, 89, 117, 125, 354, 399, 448, 537, 601, 622, 668].includes(p.id),
+    stay: ["Myrtle Beach", "North Myrtle Beach", "Surfside Beach"],
+  },
+  {
+    slug: "ice-cream-myrtle-beach",
+    title: "Best Ice Cream in Myrtle Beach & the Grand Strand | Painter's & More",
+    h1: "Local ice cream shops on the Grand Strand",
+    desc: "Local ice cream in Myrtle Beach, North Myrtle Beach, Surfside Beach, Garden City and Conway, including Painter's Homemade Ice Cream, with hours and which shops are open year-round.",
+    intro: "Ice cream is a beach tradition, and the Grand Strand has plenty of local shops, from the Painter's Homemade Ice Cream locations to creameries and milkshake bars. Many shops cut their hours or close for the winter, so check the hours on each listing before you go.",
+    guide: [
+      {h: "Where is Painter's Homemade Ice Cream in Myrtle Beach?", p: [
+        "<strong>There are three Painter's locations on our map: Surfside Beach, Garden City and North Myrtle Beach.</strong> Original Painter's Homemade Ice Cream in North Myrtle Beach is listed daily from noon to 11 PM. The Surfside Beach shop is listed from noon to 9 PM Sunday through Thursday and 9:30 PM on Friday and Saturday. Hours can change in the off-season, so call before you drive over.",
+      ]},
+      {h: "What are the best ice cream shops in Myrtle Beach?", p: [
+        "<strong>Mad Myrtle's Ice Creamery, The Crazy Mason, Ocean Bay Creamery and The Pineapple Hut are local favorites to check in Myrtle Beach.</strong> Mad Myrtle's is listed until 11 PM nightly, Scoop's Ice Cream until 1 AM, and The Pineapple Hut serves soft serve.",
+        "<strong>North Myrtle Beach.</strong> The Crafty Cow, Sweet Molly's Creamery, Mermaid's Dream Ice Cream, Sugar Life Ice Cream and Candy, Melt and The Crazy Mason Milkshake Bar are all local.",
+        "<strong>Surfside, Garden City and Conway.</strong> Meyer's Ice Cream Parlor and Sweet & Hit Ice Cream are in Surfside Beach. Stella's Ice Cream, Froyoz and Sweet Adventures are in Garden City, and Stella's Homemade Ice Cream is in Conway.",
+      ]},
+      {h: "Which ice cream shops are open in winter?", p: [
+        "<strong>Many beach ice cream shops close or cut hours from late fall until March.</strong> Dairy Hut in North Myrtle Beach is a seasonal stand that closes for the winter. Sweet Adventures in Garden City is only listed Friday through Sunday. For year-round hours, shops such as Mad Myrtle's, Melt and Sugar Life list hours every day.",
+      ]},
+    ],
+    tips: [
+      "Check the hours for the day you're going. Off-season hours are shorter than summer hours, and some shops close on weekdays.",
+      "Evenings in summer mean lines. Go right at opening or after dinner to avoid the longest waits.",
+      "Want more than a cone? Several spots here also serve milkshakes, candy or desserts.",
+    ],
+    faq: [
+      ["Where is Painter's Ice Cream in Myrtle Beach?", "Painter's has locations in Surfside Beach, Garden City and North Myrtle Beach. Original Painter's Homemade Ice Cream in North Myrtle Beach is listed daily from noon to 11 PM."],
+      ["Is there ice cream open late in Myrtle Beach?", "Mad Myrtle's Ice Creamery is listed until 11 PM every night, and Scoop's Ice Cream is listed until 1 AM."],
+      ["Are Myrtle Beach ice cream shops open in winter?", "Some are. Many shops cut hours or close until spring. Check each listing's hours and call ahead."],
+    ],
+    match: p => /ice cream|creamery|frozen/i.test(p.c + " " + p.n) || [569, 586, 611].includes(p.id),
+    stay: ["Myrtle Beach", "North Myrtle Beach", "Surfside Beach"],
+  },
+  {
     slug: "pizza-myrtle-beach",
     title: "Best Local Pizza in Myrtle Beach & the Grand Strand",
     h1: "Local pizza places on the Grand Strand",
@@ -1465,6 +1566,9 @@ const RELATED = {
   "myrtle-beach-restaurants": ["broadway-at-the-beach-restaurants","cheap-eats-myrtle-beach","things-to-do-myrtle-beach"],
   "surfside-beach-restaurants": ["garden-city-restaurants","seafood-restaurants-myrtle-beach","breakfast-myrtle-beach"],
   "romantic-restaurants-myrtle-beach": ["steakhouses-myrtle-beach","italian-restaurants-myrtle-beach","waterfront-restaurants-myrtle-beach"],
+  "restaurants-open-late-myrtle-beach": ["weekly-specials-myrtle-beach","live-music-myrtle-beach","cheap-eats-myrtle-beach"],
+  "bbq-myrtle-beach": ["lunch-myrtle-beach","cheap-eats-myrtle-beach","family-restaurants-myrtle-beach"],
+  "ice-cream-myrtle-beach": ["family-restaurants-myrtle-beach","things-to-do-myrtle-beach-with-kids","restaurants-open-late-myrtle-beach"],
   "pizza-myrtle-beach": ["italian-restaurants-myrtle-beach","cheap-eats-myrtle-beach","family-restaurants-myrtle-beach"],
   "live-music-myrtle-beach": ["north-myrtle-beach-restaurants","waterfront-restaurants-myrtle-beach","free-things-to-do-myrtle-beach"],
   "mexican-restaurants-myrtle-beach": ["cheap-eats-myrtle-beach","lunch-myrtle-beach","pizza-myrtle-beach"],
