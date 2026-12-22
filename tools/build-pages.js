@@ -613,7 +613,7 @@ const PAGES = [
     title: "Best Local Pizza in Myrtle Beach & the Grand Strand",
     h1: "Local pizza places on the Grand Strand",
     desc: "Local pizza in Myrtle Beach, North Myrtle Beach, Surfside Beach, Garden City, Murrells Inlet, Pawleys Island and Conway. Independent pizzerias, sorted by town.",
-    intro: "Pizza is the easy answer after a long beach day, and the Grand Strand has a local pizzeria in almost every town. These are the pizza places on our map, from quick slice shops to sit-down Italian spots with a pizza oven. Spots we've checked by hand are listed first, and the map shows what's open right now.",
+    intro: "Pizza is the easy answer after a long beach day, and the Grand Strand has a local pizzeria in almost every town. These are the pizza places in Myrtle Beach and the towns around it, from quick slice shops to sit-down Italian spots with a pizza oven. Spots we've checked by hand are listed first, and the map shows what's open right now.",
     guide: [
       {h: "Where can I get local pizza near me on the Grand Strand?", p: [
         "<strong>Every town on the Grand Strand has at least one local pizza place, so start with the one closest to where you're staying.</strong> Summer traffic on Kings Highway and Highway 17 can turn a short pizza run into a long one.",
@@ -1625,6 +1625,13 @@ function jump(cfg) {
   return `<nav class="jump" aria-label="Jump to"><b>Jump to:</b>${j.map(([id, l]) => `<a href="#${id}">${esc(l)}</a>`).join("")}</nav>`;
 }
 // Hand-written pages (not generated here): keep them in the sitemap and the guide links.
+// Hand-written guides linked at the end of "More Grand Strand guides" on every guide page.
+const EXTRA_GUIDES = [
+  {slug: "myrtle-beach-golf-courses", h1: "Golf courses in Myrtle Beach"},
+  {slug: "mini-golf-myrtle-beach", h1: "Mini golf in Myrtle Beach"},
+  {slug: "vacation-rentals-myrtle-beach", h1: "Vacation rentals in Myrtle Beach"},
+  {slug: "condos-for-sale-myrtle-beach", h1: "Condos for sale in Myrtle Beach"}
+];
 const HAND_PAGES = [
   {slug: "what-myrtle-beach-locals-recommend", h1: "What Myrtle Beach locals recommend"}, // built below (LOCALS_PAGE)
   {slug: "restaurants-open-christmas-day-myrtle-beach", h1: "Restaurants open on Christmas Eve & Christmas Day 2026 in Myrtle Beach"},
@@ -1664,7 +1671,7 @@ function keep(cfg) {
 
 function page(cfg, spots) {
   const url = SITE + cfg.slug + "/";
-  const others = HAND_PAGES.concat(PAGES.filter(o => o !== cfg)).map(o => `<a href="../${o.slug}/">${esc(o.h1)}</a>`).join("");
+  const others = HAND_PAGES.concat(PAGES.filter(o => o !== cfg), EXTRA_GUIDES).map(o => `<a href="../${o.slug}/">${esc(o.h1)}</a>`).join("");
   const ld = {
     "@context": "https://schema.org", "@type": "ItemList", name: cfg.h1, numberOfItems: spots.length,
     itemListElement: spots.map((p, i) => ({"@type": "ListItem", position: i + 1, item: {"@type": cfg.kind === "do" ? "TouristAttraction" : "Restaurant", name: p.n, ...(p.d ? {description: p.d} : {}), address: {"@type": "PostalAddress", addressLocality: p.area === "MarshWalk" ? "Murrells Inlet" : p.area, addressRegion: "SC"}, ...(p.web ? {url: p.web} : {})}})),
@@ -1761,7 +1768,7 @@ const FB = "https://www.facebook.com/profile.php?id=61596237747958";
 const UPDATED = "November 5, 2026";
 const INFO = [
   {
-    slug: "about", title: "About Grand Strand Eats", h1: "About Grand Strand Eats",
+    slug: "about", title: "About Grand Strand Eats", fullTitle: "About Grand Strand Eats: Local Myrtle Beach Food Guide", h1: "About Grand Strand Eats",
     desc: "Grand Strand Eats is a free map of local, non-chain restaurants from Little River to Pawleys Island. Here is how the listings are chosen and checked.",
     body: `<p>Grand Strand Eats is a free map of local restaurants along South Carolina's Grand Strand, from Little River and North Myrtle Beach down through Myrtle Beach, Surfside, Garden City, Murrells Inlet and Pawleys Island. It is an independent site run by Christy, and it is not connected to any restaurant, tourism board or chamber of commerce.</p>
 <h2>Why local spots only</h2>
@@ -1831,7 +1838,7 @@ const INFO = [
 <h3>Can I cancel?</h3><p>Yes, any time. Your restaurant stays on the map for free.</p>`,
   },
   {
-    slug: "contact", title: "Contact Grand Strand Eats", h1: "Contact us",
+    slug: "contact", title: "Contact Grand Strand Eats", fullTitle: "Contact Grand Strand Eats", h1: "Contact us",
     desc: "Suggest a local Grand Strand restaurant, report wrong hours or prices, or ask about a Featured listing.",
     body: `<p>The quickest way to reach Grand Strand Eats is to email <a href="mailto:hello@grandstrandeats.com">hello@grandstrandeats.com</a>. You can also message our <a href="${FB}">Facebook page</a>. We read every message.</p>
 <h2>Good reasons to get in touch</h2>
@@ -1861,7 +1868,7 @@ function infoPage(cfg, style) {
 ${GTAG}
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>${esc(cfg.title)} | Grand Strand Eats</title>
+<title>${esc(cfg.fullTitle || cfg.title + " | Grand Strand Eats")}</title>
 <meta name="description" content="${esc(cfg.desc)}">
 <link rel="canonical" href="${url}">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Grand Strand Eats"><meta property="og:title" content="${esc(cfg.title)}"><meta property="og:description" content="${esc(cfg.desc)}"><meta property="og:url" content="${url}"><meta property="og:image" content="${SITE}share-v2.png">
