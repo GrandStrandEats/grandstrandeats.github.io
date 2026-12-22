@@ -228,7 +228,7 @@ const PAGES = [
   },
   {
     slug: "breakfast-myrtle-beach",
-    title: "Best Breakfast in Myrtle Beach, SC: Local Spots on the Grand Strand",
+    title: "Best Breakfast in Myrtle Beach, SC: Local Breakfast & Brunch",
     h1: "Best breakfast in Myrtle Beach, SC",
     desc: "Where to get the best breakfast in Myrtle Beach and on the Grand Strand: local pancake houses, diners and brunch cafes (no chains), with hours, directions and a map of what is open now.",
     intro: "Pancake houses are a Myrtle Beach tradition, but the local diners and cafés are where the regulars go. Here are the independent breakfast spots in and around Myrtle Beach on our map. Morning hours change by season, so check before you go.",
@@ -1004,6 +1004,13 @@ const PAGES = [
         "<strong>At the Market Common, Bowled does poke and bowls, and Tidal Creek Brewhouse has a café menu with its beer.</strong>",
         "<strong>In Conway</strong>, Big D's BBQ Trough has a barbecue lunch buffet, Cheesesteak U does sandwiches, Kosta Bowls does bowls, Crafty Rooster does burgers, Chantis does pizza and sandwiches, and CW's Wings and Ribs and Toyama Hibachi and Wings both do wings. See our <a href=\"../conway-sc-restaurants/\">Conway guide</a> for more.",
       ]},
+      {h: "What time do local lunch spots open and close?", p: [
+        "<strong>Some stop serving early in the afternoon, so check before you drive over.</strong> These hours come from each restaurant's own website, checked December 2026.",
+        "<strong>The Kitchen Table</strong> in North Myrtle Beach, across from Alligator Adventure and Barefoot Resort, lists winter hours of 7:30 AM to 2 PM, with lunch served from 11 AM and breakfast served all day.",
+        "<strong>Big Mike's Soul Food</strong>, at 504 16th Avenue North in Myrtle Beach, lists 11 AM to 8 PM Monday through Thursday and 11 AM to 9 PM Friday and Saturday, so it also works for a late lunch.",
+        "<strong>Matthew's Pancake House</strong> in Little River, at 1585 Highway 17, serves breakfast and lunch from 7 AM to 2 PM, seven days a week.",
+        "<strong>Blueberry's Grill</strong> makes breakfast, brunch and lunch from scratch. It says it started in Myrtle Beach in 2017, has since added North Myrtle Beach and Wilmington, N.C., and that its Myrtle Beach location made Yelp's Top 100 Brunch Spots in the U.S. in 2023 and 2024.",
+      ]},
       {h: "When is the best time to get lunch at the beach?", p: [
         "<strong>Eat before noon or after 1:30 PM in summer to skip the lunch rush.</strong> On rainy days every lunch spot near the beach fills up at once, so go early or call ahead for takeout.",
         "Lunch is also the cheapest way to try a popular dinner spot. Many sit-down restaurants have lighter lunch menus and shorter waits in the middle of the day.",
@@ -1062,7 +1069,7 @@ const PAGES = [
   },
   {
     slug: "broadway-at-the-beach-restaurants",
-    title: "Restaurants at Broadway at the Beach: Local Food List",
+    title: "Broadway at the Beach Restaurants: Food List & Map (Local)",
     h1: "Restaurants at Broadway at the Beach",
     desc: "Local restaurants, bars and treats in and around Broadway at the Beach in Myrtle Beach, including Celebrity Square, with prices and a free map of what's open now.",
     intro: "Spending the day at Broadway at the Beach? These are the restaurants, bars, coffee and treat shops on our map in and right around Broadway, the big shopping and entertainment area on the lake in Myrtle Beach. We leave out the big national chains. Check each spot's website for its exact location inside the complex.",
@@ -1292,6 +1299,13 @@ const PAGES = [
       ]},
       {h: "Where can I get breakfast in Little River SC?", p: [
         "<strong>Matthew's Pancake House is the breakfast spot on our map, open daily from 7 AM to 2 PM and marked family-friendly.</strong> For more, see our <a href=\"../breakfast-myrtle-beach/\">Myrtle Beach breakfast guide</a>.",
+      ]},
+      {h: "What should I know before going out to eat in Little River?", p: [
+        "<strong>Check the reservation rule first, because it differs from one spot to the next.</strong> These notes come from each restaurant's own website, checked December 2026.",
+        "<strong>Crab Catchers</strong> takes no reservations. It seats first come, first served, and your whole party has to be there to get a table. It says it has served seafood since 1996, and its menu includes a seafood platter, hand-cut fries and deep fried corn.",
+        "<strong>Seabrisa's</strong> takes online reservations at both the waterfront and marina restaurants and recommends booking ahead. Both also offer catering.",
+        "<strong>The Parson's Table</strong>, at 4305 McCorsley Avenue, is open Monday through Saturday from 4 to 9 PM, with an early bird from 4 to 5 PM. Its site says it will be open Christmas Eve and New Year's Eve and closed Christmas Day and New Year's Day. Call (843) 978-2387 to confirm.",
+        "<strong>Clark's Seafood and Chophouse</strong>, at Coquina Harbour, posts separate lunch, dinner, kids' and happy hour menus, so a lunch visit is an easy way to try it.",
       ]},
       {h: "List of restaurants in Little River SC", p: [
         "<strong>Waterfront seafood:</strong> Captain Archie's, Clark's Seafood and Chophouse, Seabrisa's Waterfront Seafood Restaurant, Seabrisa's at the Marina and Crab Catchers On The Waterfront.",
