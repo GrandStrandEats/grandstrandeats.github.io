@@ -601,4 +601,5 @@ window.PLACES = [
   {id:684, n:"Ciao Italian Restaurant", lat:33.72641, lon:-78.84352, area:"Myrtle Beach", c:"Italian", e:"🍝", p:3, tags:[], h:null, hn:"5223 N Kings Hwy · Call to confirm hours", tel:"+18434495700"},
   {id:685, n:"Little Italy", lat:33.71019, lon:-78.86331, area:"Myrtle Beach", c:"Italian · Pizza", e:"🍝", p:2, tags:[], h:null, hn:"3001 N Kings Hwy · Call to confirm hours", tel:"+18432131403"},
   {id:686, n:"Dirty Don's Oyster Bar & Grill", lat:33.70224, lon:-78.87193, area:"Myrtle Beach", c:"Seafood · Oyster bar", e:"🦪", p:0, tags:[], h:null, hn:"408 21st Ave N · Also on the Boardwalk and at Market Common · Call to confirm hours", web:"https://dirtydonsmyrtlebeach.com/", tel:"+18434484881", v:"2026-12-19", lp:{n:"A local"}},
+  {id:687, n:"Casa Mia's", lat:33.62069, lon:-79.00323, area:"Surfside Beach", c:"Seafood · Italian", e:"🦀", p:2, tags:["family"], h:"Mo-Su 11:00-21:00", hn:"2298 Glenns Bay Rd", web:"https://casamiassurfside.com/", tel:"+18436386139", v:"2026-12-21", lp:{n:"Alaina", w:"Hunters Ridge", o:"Italian dishes, salads and steak", q:"Plenty of parking. The room is small, but the bar and bartender are awesome."}},
 ];
