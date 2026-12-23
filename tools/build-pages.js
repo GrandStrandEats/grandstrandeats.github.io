@@ -192,7 +192,7 @@ const PAGES = [
       {h: "What hours are Myrtle Beach seafood buffets open?", p: [
         "<strong>Most open in the afternoon, and some cut back to fewer days outside summer.</strong> These hours are from each restaurant's own website in November 2026.",
         "<strong>Captain George's</strong> in Myrtle Beach lists 3:30 to 8:30 PM Monday through Thursday, 3:30 to 9 PM Friday, 2 to 9 PM Saturday and noon to 8:30 PM Sunday. <strong>The Giant Crab</strong> opens at 3:30 PM from September 2 through May 31, and at 2 PM from June 1 through September 1.",
-        "<strong>Captain Benjamin's</strong> lists Thursday 3 to 9 PM, Friday 3 to 9:30 PM, Saturday 11 AM to 9:30 PM and Sunday 11 AM to 9 PM, and is closed Monday through Wednesday. <strong>Crabby Mike's</strong> is closed until February 2027.",
+        "<strong>Captain Benjamin's</strong> lists Monday through Thursday 3 to 9 PM, Friday 3 to 9:30 PM, Saturday 11 AM to 9:30 PM and Sunday 11 AM to 9 PM. It's closed December 24 and 25. <strong>Crabby Mike's</strong> is closed until February 2027.",
       ]},
       {h: "Which seafood restaurants take reservations or have water views?", p: [
         "<strong>Hook and Barrel takes reservations through Resy, and Sea Captain's House takes them online and has oceanfront dining.</strong> Captain George's in Myrtle Beach accepts reservations for groups of 20 or more. The Giant Crab advertises waterway views.",
@@ -1402,7 +1402,7 @@ const PAGES = [
       ]},
       {h: "When are the seafood buffets open in December?", p: [
         "<strong>Captain George's lists every day: Monday through Thursday 3:30 to 8:30 PM, Friday 3:30 to 9 PM, Saturday 2 to 9 PM and Sunday noon to 8:30 PM.</strong>",
-        "<strong>Captain Benjamin's</strong> lists Thursday 3 to 9 PM, Friday 3 to 9:30 PM, Saturday 11 AM to 9:30 PM and Sunday 11 AM to 9 PM, and is closed Monday through Wednesday.",
+        "<strong>Captain Benjamin's</strong> lists Monday through Thursday 3 to 9 PM, Friday 3 to 9:30 PM, Saturday 11 AM to 9:30 PM and Sunday 11 AM to 9 PM. It's closed December 24 and 25.",
         "<strong>The Giant Crab</strong> says it opens at 3:30 PM from September 2 through May 31. <strong>Crabby Mike's</strong> is closed until February 2027. Holiday hours can differ, so call first.",
       ]},
       {h: "What is a Calabash seafood buffet?", p: [
@@ -1431,6 +1431,7 @@ const PAGES = [
       "Holiday buffets (Thanksgiving, Mother's Day, Easter) often cost more and need reservations.",
     ],
     faq: [
+      ["Where are the seafood buffets near me in Myrtle Beach?", "On the south end, Captain Benjamin's is on South Kings Highway. Captain George's is across from Broadway at the Beach. On the north end, The Original Benjamin's and The Giant Crab are next door to each other on Restaurant Row. Crabby Mike's is in Surfside Beach but is closed until February 2027."],
       ["Which Myrtle Beach buffets have AYCE crab legs?", "Captain George's, Captain Benjamin's, The Original Benjamin's, The Giant Crab and Crabby Mike's all list crab legs on their seafood buffets. Crabby Mike's is closed until February 2027."],
       ["What is the cheapest seafood buffet in Myrtle Beach?", "The lowest adult price we found posted for a buffet with crab legs is Captain Benjamin's $44.99 early bird, if you're seated before 5 PM (checked December 2026)."],
       ["How much is The Original Benjamin's buffet?", "The Original Benjamin's did not list a buffet price on its website when we checked in December 2026, so call the restaurant for today's price."],
