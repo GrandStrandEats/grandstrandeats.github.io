@@ -1025,6 +1025,7 @@ const PAGES = [
     ],
     faq: [
       ["Where can I get lunch near me in Myrtle Beach?", "Tap \"See them on the map\" on this page and use Near me. The free Grand Strand Eats map sorts local lunch spots by distance and shows which ones are open right now."],
+      ["Where is the best lunch near me in Myrtle Beach?", "It depends on what you're craving. For barbecue, try Little Pigs BBQ or Fullbelly BBQ. For tacos, go to Tu Taco. For soul food, try Big Mike's Soul Food. For a burger with an ocean view, head to the rooftop at RipTydz, and for breakfast and lunch in one place, pick Blueberry's Grill."],
       ["What's a good cheap lunch in Myrtle Beach?", "Barbecue at Little Pigs BBQ, Fullbelly BBQ or Simply Southern Smokehouse, tacos at Tu Taco, or soul food at Big Mike's Soul Food. All show one dollar sign on our map."],
       ["Where can I get lunch on the water in Myrtle Beach?", "RipTydz Oceanfront Grille & Rooftop Bar serves burgers on a rooftop over the ocean, and the Pier Snack Bar in Garden City sits right on the pier. See our waterfront guide for more."],
       ["Where can I get lunch in North Myrtle Beach?", "Kitchen Table for breakfast and lunch, Taco Mundo for tacos, or Souffle's for brunch."],
