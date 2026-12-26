@@ -448,7 +448,7 @@ const PAGES = [
         "<strong>Go to Surf Diner or Golden Egg Pancake House for breakfast, Crabby Mike's for seafood, and Hamburger Joe's or Pizza Hyena for a casual meal.</strong>",
         "<strong>Breakfast</strong> is a big deal here. Surf Diner, Golden Egg Pancake House, Johnny D's Waffles and Wooden Spoon are all local morning spots, and Wooden Spoon serves Southern cooking too.",
         "<strong>Seafood:</strong> Crabby Mike's Calabash Seafood (closed until February 2027) is a big buffet with Calabash-style fried seafood, Pirate's Table is another seafood buffet, and Bubba's Fish Shack is a casual place for fried fish.",
-        "<strong>Casual eats:</strong> Hamburger Joe's for burgers, Pizza Hyena for pizza, Mango Thai when you want something different, and Neal & Pam's Bar and Grill for a drink and bar food. Hamburger Joe's, Pizza Hyena and Neal & Pam's are marked dog-friendly on our map. End the night with a cone at Painter's Homemade Ice Cream.",
+        "<strong>Casual eats:</strong> Hamburger Joe's for burgers, Pizza Hyena for pizza, and Neal & Pam's Bar and Grill for a drink and bar food. Hamburger Joe's, Pizza Hyena and Neal & Pam's are marked dog-friendly on our map. End the night with a cone at Painter's Homemade Ice Cream.",
       ]},
       {h: "How far is Surfside Beach from Myrtle Beach?", p: [
         "<strong>Surfside is about 15 to 20 minutes south of downtown Myrtle Beach, and only a few minutes from Garden City and the MarshWalk.</strong> Staying here puts you close to both ends of the action.",
@@ -1575,9 +1575,9 @@ function spot(p, note) {
 // "You might also like" box under each guide list: the seasonal page first, then hand-picked related guides.
 // Swap SEASONAL when the season changes (Christmas lights until early Jan 2027).
 const SEASONAL = "christmas-lights-myrtle-beach";
-// Second holiday page, linked everywhere through Christmas Day (added 2026-11-30); drops off by itself on the first build after 12/25.
-const HOLIDAY_EATS = "restaurants-open-christmas-day-myrtle-beach";
-const holidayEats = () => new Date().toISOString().slice(0, 10) <= "2026-12-25";
+// Second holiday page, linked everywhere (Christmas Day page through 12/25, New Year's Eve since then); drops off by itself on the first build after 12/31.
+const HOLIDAY_EATS = "new-years-eve-dinner-myrtle-beach";
+const holidayEats = () => new Date().toISOString().slice(0, 10) <= "2026-12-31";
 const RELATED = {
   "diners-drive-ins-and-dives-myrtle-beach": ["seafood-restaurants-myrtle-beach","cheap-eats-myrtle-beach","buffets-myrtle-beach"],
   "restaurants-open-thanksgiving-myrtle-beach": ["restaurants-open-christmas-day-myrtle-beach","buffets-myrtle-beach","family-restaurants-myrtle-beach","steakhouses-myrtle-beach"],
@@ -1655,7 +1655,7 @@ const TODAY = new Date().toISOString().slice(0, 10);
 function banner(slug, up) {
   const over = slug === "restaurants-open-thanksgiving-myrtle-beach" && TODAY > "2026-11-26";
   const list = slug === SEASONAL ? [] : [[SEASONAL, SEASON_TEXT]];
-  if (holidayEats()) list[over ? "unshift" : "push"]([HOLIDAY_EATS, "🍽️ Restaurants open Christmas Eve & Christmas Day"]);
+  if (holidayEats()) list[over ? "unshift" : "push"]([HOLIDAY_EATS, "🥂 New Year's Eve dinner & parties"]);
   return list.map(([to, text], i) => `<a class="season-b" href="${up}${to}/">${over && !i ? "Thanksgiving is over for this year. Next up: " : ""}${text}<span>→</span></a>`).join("");
 }
 const BAR_CSS = `.season-b{display:flex;justify-content:space-between;gap:10px;align-items:center;margin:14px 0 0;background:#fff4e8;color:#7a3b00;border:1.5px solid #ffcf9e;border-radius:14px;padding:10px 14px;font-weight:800;font-size:14px;text-decoration:none}.season-b span{font-size:16px}
