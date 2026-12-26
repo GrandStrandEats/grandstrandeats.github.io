@@ -302,7 +302,7 @@ const PAGES = [
         "<strong>With kids or for outdoor seating,</strong> Creek Ratz lists a kids' menu, plus indoor and outdoor dining and bars overlooking the marsh.",
       ]},
       {h: "What is happening on the MarshWalk at Christmas?", p: [
-        "<strong>The MarshWalk's Wonderland of Lights runs November 27 through December 31, 2026, with free admission and lights from 5 PM nightly.</strong> The MarshWalk website also announces Santa's Village on Fridays, Saturdays and Sundays through December 20, from 5 to 9 PM.",
+        "<strong>The MarshWalk's Wonderland of Lights runs November 27 through December 31, 2026, with free admission and lights from 5 PM nightly.</strong> The MarshWalk website also listed a weekend Santa's Village, which ended December 20.",
       ]},
       {h: "How far is Murrells Inlet from Myrtle Beach, and when should I go?", p: [
         "<strong>It's about a 25 to 30 minute drive south on Highway 17, and spring and fall weeknights are the easiest time to get a table.</strong> Expect it to take longer on summer weekends. From Garden City and Surfside Beach it's only a few minutes.",
@@ -617,7 +617,7 @@ const PAGES = [
     guide: [
       {h: "Where can I get local pizza near me on the Grand Strand?", p: [
         "<strong>Every town on the Grand Strand has at least one local pizza place, so start with the one closest to where you're staying.</strong> Summer traffic on Kings Highway and Highway 17 can turn a short pizza run into a long one.",
-        "<strong>Myrtle Beach.</strong> Scottos Pizzeria, Marco Polo Pizzeria, Piana's Pizza, River Oaks Pizzeria, Pizza de Roma, Amici Pizza and Genova's Pizza & Pasta are all local pizza shops. Hot Tomato and Ducati's Pizza Trattoria are sit-down Italian spots that also do pizza.",
+        "<strong>Myrtle Beach.</strong> Scottos Pizzeria, Marco Polo Pizzeria, Nellies Pizza, River Oaks Pizzeria, Pizza de Roma, Amici Pizza and Genova's Pizza & Pasta are all local pizza shops. Hot Tomato and Ducati's Pizza Trattoria are sit-down Italian spots that also do pizza.",
         "<strong>North Myrtle Beach.</strong> Daniello's Pizzeria & Pub, North Beach Pizza Co., Georgio's Famous Pizza, The Main Slice, Basil's Pizza and Crave Italian Oven & Bar. Papa's Pizza is just up the road in Little River.",
         "<strong>Surfside Beach and Garden City.</strong> Pizza Hyena and Casa Calamari are in Surfside Beach. Francesco's Pizza Kitchen, Aromas, Milardo's Pizzeria and Franco's Pizza are in Garden City.",
         "<strong>Murrells Inlet and Pawleys Island.</strong> Danny's Pizza and a second Francesco's Pizza Kitchen are in Murrells Inlet. DeRoMa's Pizzeria, Rosie's Pizzeria and South End Bistro are in Pawleys Island.",
@@ -642,7 +642,7 @@ const PAGES = [
       "Staying a full week? Try a different local shop each time instead of the national chains. That's half the fun.",
     ],
     faq: [
-      ["Where can I get good local pizza in Myrtle Beach?", "Local pizza shops in Myrtle Beach include Scottos Pizzeria, Marco Polo Pizzeria, Piana's Pizza, River Oaks Pizzeria, Pizza de Roma and Amici Pizza. For a sit-down meal with pizza on the menu, try Hot Tomato or Ducati's Pizza Trattoria."],
+      ["Where can I get good local pizza in Myrtle Beach?", "Local pizza shops in Myrtle Beach include Scottos Pizzeria, Marco Polo Pizzeria, Nellies Pizza, River Oaks Pizzeria, Pizza de Roma and Amici Pizza. For a sit-down meal with pizza on the menu, try Hot Tomato or Ducati's Pizza Trattoria."],
       ["Is there local pizza in North Myrtle Beach?", "Yes. Daniello's Pizzeria & Pub, North Beach Pizza Co., Georgio's Famous Pizza, The Main Slice, Basil's Pizza and Crave Italian Oven & Bar are all in North Myrtle Beach."],
       ["Where can I get pizza in Surfside Beach or Garden City?", "In Surfside Beach, try Pizza Hyena or Casa Calamari. In Garden City, try Francesco's Pizza Kitchen, Aromas, Milardo's Pizzeria or Franco's Pizza."],
     ],
@@ -1305,7 +1305,7 @@ const PAGES = [
         "<strong>Check the reservation rule first, because it differs from one spot to the next.</strong> These notes come from each restaurant's own website, checked December 2026.",
         "<strong>Crab Catchers</strong> takes no reservations. It seats first come, first served, and your whole party has to be there to get a table. It says it has served seafood since 1996, and its menu includes a seafood platter, hand-cut fries and deep fried corn.",
         "<strong>Seabrisa's</strong> takes online reservations at both the waterfront and marina restaurants and recommends booking ahead. Both also offer catering.",
-        "<strong>The Parson's Table</strong>, at 4305 McCorsley Avenue, is open Monday through Saturday from 4 to 9 PM, with an early bird from 4 to 5 PM. Its site says it will be open Christmas Eve and New Year's Eve and closed Christmas Day and New Year's Day. Call (843) 978-2387 to confirm.",
+        "<strong>The Parson's Table</strong>, at 4305 McCorsley Avenue, is open Monday through Saturday from 4 to 9 PM, with an early bird from 4 to 5 PM. Its site says it will be open New Year's Eve and closed New Year's Day. Call (843) 978-2387 to confirm.",
         "<strong>Clark's Seafood and Chophouse</strong>, at Coquina Harbour, posts separate lunch, dinner, kids' and happy hour menus, so a lunch visit is an easy way to try it.",
       ]},
       {h: "List of restaurants in Little River SC", p: [
