@@ -815,9 +815,10 @@ const PAGES = [
   },
   {
     slug: "garden-city-restaurants",
-    title: "Garden City Beach Restaurants: Local Spots, No Chains",
+    leadGuide: 1, // this guide section (direct answer) goes above the list
+    title: "Garden City, SC Restaurants: Local Places to Eat Near the Pier",
     h1: "Garden City Beach restaurants",
-    desc: "Local (non-chain) restaurants in Garden City Beach, SC, between Surfside Beach and Murrells Inlet, with prices, vibes and directions.",
+    desc: "Where to eat in Garden City Beach, SC: local seafood, pizza, breakfast and ice cream near the pier and the inlet, with prices and directions. No chains.",
     intro: "Garden City Beach sits between Surfside Beach and Murrells Inlet, with the Garden City Pier at its center and the inlet on its back side. It's casual and laid back, with plenty of spots to grab a meal in flip-flops. Here is every local restaurant in Garden City on our map.",
     guide: [
       {h: "What is Garden City Beach like?", p: [
@@ -1205,6 +1206,7 @@ const PAGES = [
   },
   {
     slug: "myrtle-beach-boardwalk-restaurants",
+    leadGuide: 0, // this guide section (direct answer) goes above the list
     title: "Myrtle Beach Boardwalk Restaurants: Best Places to Eat on the Water",
     h1: "Myrtle Beach Boardwalk restaurants",
     desc: "Best local restaurants on and near the Myrtle Beach Boardwalk: oceanfront seafood, pier restaurants, breakfast, pizza and ice cream between the 2nd and 14th Avenue Piers. No chains. Free map of what's open now.",
@@ -1275,6 +1277,7 @@ const PAGES = [
   },
   {
     slug: "little-river-sc-restaurants",
+    leadGuide: 0, // this guide section (direct answer) goes above the list
     title: "Little River SC Restaurants: Best Waterfront Seafood & Local Spots",
     h1: "Little River SC restaurants",
     desc: "Best local restaurants in Little River, SC: waterfront seafood on the Intracoastal, steak, breakfast, pizza and more. No chains. Free map of what's open now.",
@@ -1672,6 +1675,7 @@ function keep(cfg) {
   return `<section class="like keep" id="keep"><h2>Keep exploring</h2><p><a class="cta" href="../?near">📍 Restaurants near me</a><a class="cta" href="../">🗺 All 600+ spots on the map</a></p></section>${likes(cfg, "More guides you'll like")}`;
 }
 
+const guideSection = (s, i) => `<section class="guide" id="g${i}"><h2>${esc(s.h)}</h2>${s.p.map(t => `<p>${t}</p>`).join("")}</section>`;
 function page(cfg, spots) {
   const url = SITE + cfg.slug + "/";
   const others = HAND_PAGES.concat(PAGES.filter(o => o !== cfg), EXTRA_GUIDES).map(o => `<a href="../${o.slug}/">${esc(o.h1)}</a>`).join("");
@@ -1745,12 +1749,12 @@ ${banner(cfg.slug, "../")}
 <a class="cta" href="../${cfg.kind === "do" ? "?do" : ""}">🗺 See them on the map</a>
 ${jump(cfg)}
 ${cfg.local ? `<section class="box local"><h2>From a local</h2>${cfg.local.map(t => `<p>${t}</p>`).join("")}<p class="by">— A Grand Strand local</p></section>` : ""}
-<div class="count">${cfg.kind === "do" ? `${spots.length} things to do` : `${spots.length} local spots · no chains`}</div>
+${cfg.leadGuide !== undefined ? guideSection(cfg.guide[cfg.leadGuide], cfg.leadGuide) + "\n" : ""}<div class="count">${cfg.kind === "do" ? `${spots.length} things to do` : `${spots.length} local spots · no chains`}</div>
 <ol id="list">
 ${spots.map(p => spot(p, cfg.notes && cfg.notes[p.id])).join("\n")}
 </ol>
 ${likes(cfg)}
-${cfg.guide ? cfg.guide.map((s, i) => `<section class="guide" id="g${i}"><h2>${esc(s.h)}</h2>${s.p.map(t => `<p>${t}</p>`).join("")}</section>`).join("\n") : ""}
+${cfg.guide ? cfg.guide.map((s, i) => i === cfg.leadGuide ? "" : guideSection(s, i)).filter(Boolean).join("\n") : ""}
 ${cfg.tips ? `<div class="box tips" id="tips"><h2>Local tips</h2><ul>${cfg.tips.map(t => `<li>${esc(t)}</li>`).join("")}</ul></div>` : ""}
 ${cfg.faq ? `<section class="guide faq" id="faq"><h2>Common questions</h2>${cfg.faq.map(([q, a]) => `<h3>${esc(q)}</h3><p>${esc(a)}</p>`).join("")}</section>` : ""}
 <div class="note">Hours, prices and vibes change, and some listings are still being checked. Call ahead or check the ${cfg.kind === "do" ? "attraction" : "restaurant"}'s website before you go. Know a local spot we're missing? Tell us on our <a href="https://www.facebook.com/profile.php?id=61596237747958">Facebook page</a>.</div>
@@ -1874,6 +1878,7 @@ ${GTAG}
 <title>${esc(cfg.fullTitle || cfg.title + " | Grand Strand Eats")}</title>
 <meta name="description" content="${esc(cfg.desc)}">
 <link rel="canonical" href="${url}">
+<script type="application/ld+json">${JSON.stringify({"@context": "https://schema.org", "@type": ({about: "AboutPage", contact: "ContactPage"})[cfg.slug] || "WebPage", name: cfg.h1, description: cfg.desc, url, isPartOf: {"@type": "WebSite", name: "Grand Strand Eats", url: SITE}})}</script>
 <meta property="og:type" content="website"><meta property="og:site_name" content="Grand Strand Eats"><meta property="og:title" content="${esc(cfg.title)}"><meta property="og:description" content="${esc(cfg.desc)}"><meta property="og:url" content="${url}"><meta property="og:image" content="${SITE}share-v2.png">
 <meta name="theme-color" content="#0e7c86">
 <link rel="icon" href="../icon-192.png" type="image/png">
@@ -1987,7 +1992,7 @@ const LOCALS_PAGE = {
 <p><a class="cta" href="../share-your-pick/">🙋 Share your Local Pick</a> <a class="cta" href="../">🗺 See the map</a></p>`,
 };
 
-const urls = [SITE, ...HAND_PAGES.map(o => SITE + o.slug + "/")];
+const urls = [SITE, ...HAND_PAGES.concat(EXTRA_GUIDES, [{slug: "for-rental-hosts"}]).map(o => SITE + o.slug + "/")];
 for (const cfg of PAGES) {
   let spots = cfg.kind === "do" ? THINGS.filter(cfg.match) : sortSpots(PLACES.filter(cfg.match));
   if (cfg.slug === "murrells-inlet-restaurants") spots = spots.filter(p => p.area === "MarshWalk").concat(spots.filter(p => p.area !== "MarshWalk"));
