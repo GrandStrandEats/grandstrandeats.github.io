@@ -1588,7 +1588,7 @@ const RELATED = {
   "north-myrtle-beach-restaurants": ["main-street-north-myrtle-beach-restaurants","barefoot-landing-restaurants","live-music-myrtle-beach"],
   "myrtle-beach-restaurants": ["broadway-at-the-beach-restaurants","cheap-eats-myrtle-beach","things-to-do-myrtle-beach"],
   "surfside-beach-restaurants": ["garden-city-restaurants","seafood-restaurants-myrtle-beach","breakfast-myrtle-beach"],
-  "romantic-restaurants-myrtle-beach": ["steakhouses-myrtle-beach","italian-restaurants-myrtle-beach","waterfront-restaurants-myrtle-beach"],
+  "romantic-restaurants-myrtle-beach": ["valentines-day-restaurants-myrtle-beach","steakhouses-myrtle-beach","italian-restaurants-myrtle-beach","waterfront-restaurants-myrtle-beach"],
   "restaurants-open-late-myrtle-beach": ["weekly-specials-myrtle-beach","live-music-myrtle-beach","cheap-eats-myrtle-beach"],
   "bbq-myrtle-beach": ["lunch-myrtle-beach","cheap-eats-myrtle-beach","family-restaurants-myrtle-beach"],
   "ice-cream-myrtle-beach": ["family-restaurants-myrtle-beach","things-to-do-myrtle-beach-with-kids","restaurants-open-late-myrtle-beach"],
@@ -1639,6 +1639,7 @@ const HAND_PAGES = [
   {slug: "restaurants-open-christmas-day-myrtle-beach", h1: "Restaurants open on Christmas Eve & Christmas Day 2026 in Myrtle Beach"},
   {slug: "new-years-eve-dinner-myrtle-beach", h1: "New Year's Eve dinner & parties 2026"},
   {slug: "restaurants-open-new-years-day-myrtle-beach", h1: "Restaurants open on New Year's Day 2027 in Myrtle Beach"},
+  {slug: "valentines-day-restaurants-myrtle-beach", h1: "Valentine's Day restaurants in Myrtle Beach 2027"},
   {slug: "weekly-specials-myrtle-beach", h1: "Restaurant specials & happy hours by day"},
 ];
 function likes(cfg, title) {
