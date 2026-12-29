@@ -445,10 +445,10 @@ const PAGES = [
         "The Surfside Beach Pier is the center of the beachfront, and most of the restaurants are a short drive away along Highway 17 and the roads that lead down to the ocean.",
       ]},
       {h: "Where should I eat in Surfside Beach?", p: [
-        "<strong>Go to Surf Diner or Golden Egg Pancake House for breakfast, Crabby Mike's for seafood, and Hamburger Joe's or Pizza Hyena for a casual meal.</strong>",
+        "<strong>Go to Surf Diner or Golden Egg Pancake House for breakfast, Crabby Mike's for seafood, and River City Cafe or Pizza Hyena for a casual meal.</strong>",
         "<strong>Breakfast</strong> is a big deal here. Surf Diner, Golden Egg Pancake House, Johnny D's Waffles and Wooden Spoon are all local morning spots, and Wooden Spoon serves Southern cooking too.",
         "<strong>Seafood:</strong> Crabby Mike's Calabash Seafood (closed until February 2027) is a big buffet with Calabash-style fried seafood, Pirate's Table is another seafood buffet, and Bubba's Fish Shack is a casual place for fried fish.",
-        "<strong>Casual eats:</strong> Hamburger Joe's for burgers, Pizza Hyena for pizza, and Neal & Pam's Bar and Grill for a drink and bar food. Hamburger Joe's, Pizza Hyena and Neal & Pam's are marked dog-friendly on our map. End the night with a cone at Painter's Homemade Ice Cream.",
+        "<strong>Casual eats:</strong> River City Cafe for burgers, Pizza Hyena for pizza, and Neal & Pam's Bar and Grill for a drink and bar food. Pizza Hyena and Neal & Pam's are marked dog-friendly on our map. Hamburger Joe's in Surfside closed for good in November 2026, but the original in North Myrtle Beach is still open. End the night with a cone at Painter's Homemade Ice Cream.",
       ]},
       {h: "How far is Surfside Beach from Myrtle Beach?", p: [
         "<strong>Surfside is about 15 to 20 minutes south of downtown Myrtle Beach, and only a few minutes from Garden City and the MarshWalk.</strong> Staying here puts you close to both ends of the action.",
@@ -770,7 +770,7 @@ const PAGES = [
   },
   {
     slug: "market-common-restaurants",
-    title: "Market Common Restaurants in Myrtle Beach: Local Spots",
+    title: "Market Common Restaurants, Myrtle Beach: Local Directory & Map",
     h1: "Market Common restaurants",
     desc: "Local restaurants at The Market Common in Myrtle Beach, the walkable shopping and dining district near the airport and Grand Park. No chains.",
     intro: "The Market Common is a walkable shopping and dining district in south Myrtle Beach, built on the former Myrtle Beach Air Force Base. It's a good pick when you want dinner, a stroll and some shopping in one stop, away from the busy oceanfront. Here are the local restaurants there on our map.",
@@ -789,7 +789,7 @@ const PAGES = [
         "<strong>Dinner and date night:</strong> Travinia Italian Kitchen, Co Sushi and ATMOSPHERA Restaurant (Eastern European).",
         "<strong>Sports bars and breweries:</strong> King Street Grille, Tidal Creek Brewhouse, Gordon Biersch Brewery, The Barrel and The Sportsman.",
         "<strong>Breakfast and cafes:</strong> Tupelo Honey, Tidal Creek Brewhouse, Crepe Creation Cafe and Bagel Factory.",
-        "<strong>Casual food:</strong> Toffino's Italian Bakery Deli Pizzeria, Mama Mia Pizzeria, Fratelli's Pizza, Nacho Hippo, China King, El Dorado Restaurant &amp; Lounge and Camp Restaurant and Arcade.",
+        "<strong>Casual food:</strong> Toffino's Italian Bakery Deli Pizzeria, Mama Mia Pizzeria, Fratelli's Pizza, Nacho Hippo, China King and El Dorado Restaurant &amp; Lounge.",
         "<strong>Treats:</strong> Sugar Twist for ice cream.",
       ]},
       {h: "How far is the Market Common from downtown Myrtle Beach?", p: [
@@ -997,9 +997,8 @@ const PAGES = [
         "Barefoot Landing and Main Street both have more casual lunch spots within walking distance of each other. See our <a href=\"../barefoot-landing-restaurants/\">Barefoot Landing guide</a> and <a href=\"../north-myrtle-beach-restaurants/\">North Myrtle Beach guide</a>.",
       ]},
       {h: "Where can I get lunch in Surfside Beach, Garden City or Murrells Inlet?", p: [
-        "<strong>Surfside Beach has Hamburger Joe's, River City Cafe, Surf Diner and Fat Jack's Wings & Things. Garden City has the Pier Snack Bar, right on the pier. Murrells Inlet has Sam's Corner for hot dogs, River City Cafe and The Grumpy Mustache.</strong>",
+        "<strong>Surfside Beach has River City Cafe, Surf Diner and Fat Jack's Wings & Things. Garden City has the Pier Snack Bar, right on the pier. Murrells Inlet has Sam's Corner for hot dogs, River City Cafe and The Grumpy Mustache.</strong>",
         "The Carolina Food Truck Park in Murrells Inlet has a rotating lineup of food trucks, so it's a good stop when everyone wants something different.",
-        "Down in Pawleys Island, Village Deli & Creamery does sandwiches and ice cream.",
       ]},
       {h: "Where can I get lunch in the Market Common or Conway?", p: [
         "<strong>At the Market Common, Bowled does poke and bowls, and Tidal Creek Brewhouse has a café menu with its beer.</strong>",
@@ -1157,7 +1156,7 @@ const PAGES = [
   },
   {
     slug: "barefoot-landing-restaurants",
-    title: "Barefoot Landing Restaurants: Where to Eat in North Myrtle Beach",
+    title: "Barefoot Landing Restaurants, North Myrtle Beach: On the Water & Map",
     h1: "Restaurants at and near Barefoot Landing",
     desc: "Local restaurants at and near Barefoot Landing in North Myrtle Beach, on the Intracoastal Waterway: seafood, waterfront bars, pizza, tacos and ice cream. Free map of what's open now.",
     intro: "Heading to Barefoot Landing? These are the restaurants, bars and treat shops on our map at Barefoot Landing and within a short walk or drive of it, in North Myrtle Beach on the Intracoastal Waterway. We leave out the big national chains. Spots we've checked by hand are listed first.",
@@ -1222,7 +1221,7 @@ const PAGES = [
       ]},
       {h: "Which Myrtle Beach Boardwalk restaurants are open now?", p: [
         "<strong>Hours change by season, and several Boardwalk spots close or cut back in winter.</strong> Use the \"open now\" filter on the map on this page, or tap a listing to see its hours and when we last checked it.",
-        "Seasonal places on our map include The Bowery (open about March to October), Olympic Flame Pancake House (closed December and January) and Mammy's Kitchen (closes for part of winter). RipTydz, Pier 14 and Moe Moon's are the oceanfront ones we've checked most recently.",
+        "Seasonal places on our map include Olympic Flame Pancake House (closed December and January) and Mammy's Kitchen (closes for part of winter). RipTydz, Pier 14 and Moe Moon's are the oceanfront ones we've checked most recently.",
       ]},
       {h: "What are the best seafood restaurants near the Myrtle Beach Boardwalk?", p: [
         "<strong>Pier 14 Restaurant, Wicked Tuna at 2nd Avenue Pier and Sharkey's are the seafood picks on our map near the Boardwalk.</strong>",
@@ -1316,7 +1315,7 @@ const PAGES = [
         "<strong>Steak and dinner out:</strong> The Parson's Table and Chianti South.",
         "<strong>Breakfast and family:</strong> Matthew's Pancake House and Papa's Pizza.",
         "<strong>Mexican and Asian:</strong> Casa Villa Mexican Restaurant, China Dragon and Fresh Hibachi Kitchen.",
-        "<strong>Bars and casual:</strong> Cooper's Tavern, Star Tavern, Jay's at Little River and Finish Line Grill.",
+        "<strong>Bars and casual:</strong> Cooper's Tavern, Jay's at Little River and Finish Line Grill.",
         "Use the map button on this page to see where each one is.",
       ]},
       {h: "Are there family-friendly restaurants in Little River SC?", p: [
@@ -1500,7 +1499,7 @@ const PAGES = [
       ]},
       {h: "Where can I eat cheap in North Myrtle Beach and Surfside Beach?", p: [
         "<strong>In North Myrtle Beach, try Taco Mundo, Sunday Best Jamaican Cuisine, Hoskin's Restaurant or Kitchen Table.</strong> Hot Stacks Pancake House is the budget breakfast pick.",
-        "<strong>In Surfside Beach, try Hamburger Joe's, River City Cafe, Fat Jack's Wings & Things or Pizza Hyena.</strong> For breakfast, Surf Diner, Wooden Spoon, Golden Egg Pancake House and Johnny D's Waffles are all one dollar sign.",
+        "<strong>In Surfside Beach, try River City Cafe, Fat Jack's Wings & Things or Pizza Hyena.</strong> For breakfast, Surf Diner, Wooden Spoon, Golden Egg Pancake House and Johnny D's Waffles are all one dollar sign.",
         "<strong>Murrells Inlet and Garden City.</strong> Sam's Corner does hot dogs, River City Cafe does burgers, and the Pier Snack Bar in Garden City sits right on the pier.",
       ]},
       {h: "Is Conway cheaper than Myrtle Beach for eating out?", p: [
