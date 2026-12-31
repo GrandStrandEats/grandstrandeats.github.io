@@ -1642,6 +1642,7 @@ const HAND_PAGES = [
   {slug: "new-years-eve-dinner-myrtle-beach", h1: "New Year's Eve dinner & parties 2026"},
   {slug: "restaurants-open-new-years-day-myrtle-beach", h1: "Restaurants open on New Year's Day 2027 in Myrtle Beach"},
   {slug: "restaurant-week-myrtle-beach", h1: "Myrtle Beach Restaurant Week 2027"},
+  {slug: "myrtle-beach-events", h1: "Myrtle Beach events 2027"},
   {slug: "valentines-day-restaurants-myrtle-beach", h1: "Valentine's Day restaurants in Myrtle Beach 2027"},
   {slug: "weekly-specials-myrtle-beach", h1: "Restaurant specials & happy hours by day"},
 ];

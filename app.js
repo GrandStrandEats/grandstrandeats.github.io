@@ -237,6 +237,7 @@ const GUIDES_EAT = [
   ...(new Date() < new Date("2026-11-27") ? [["🦃", "Open on Thanksgiving", "restaurants-open-thanksgiving-myrtle-beach"]] : []),
   ...(new Date() < new Date("2027-01-18") ? [["🍴", "Restaurant Week", "restaurant-week-myrtle-beach"]] : []),
   ...(new Date() < new Date("2027-02-15") ? [["❤️", "Valentine's dinner", "valentines-day-restaurants-myrtle-beach"]] : []),
+  ["📅", "Events 2027", "myrtle-beach-events"],
   ["🙋", "Locals recommend", "what-myrtle-beach-locals-recommend"],
   ["🌊", "On the water", "waterfront-restaurants-myrtle-beach"],
   ["🦐", "Seafood", "seafood-restaurants-myrtle-beach"],
@@ -250,6 +251,7 @@ const GUIDES_EAT = [
 ];
 const GUIDES_DO = [
   ["🎄", "Christmas lights & events", "christmas-lights-myrtle-beach"],
+  ["📅", "Events 2027", "myrtle-beach-events"],
   ["🆓", "Free things to do", "free-things-to-do-myrtle-beach"],
   ["🧒", "With kids", "things-to-do-myrtle-beach-with-kids"],
   ["☔", "Rainy day", "rainy-day-things-to-do-myrtle-beach"],
