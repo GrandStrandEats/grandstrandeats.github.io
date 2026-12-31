@@ -52,7 +52,7 @@ const TRIPLE_D = {
   658: "📺 Scheduled for Fri, Dec 4, 2026 on Food Network (episode \"Fries, Pies & Taco-Fied\")",
   239: "📺 Filmed fall 2026 · Air date not announced yet",
   659: "📺 Filmed fall 2026 · Air date not announced yet",
-  660: "📺 Airs Fri, Dec 11, 2026 at 9 PM ET on Food Network",
+  660: "📺 Scheduled for Fri, Dec 11, 2026 at 9 PM ET on Food Network",
 };
 
 // Buffets: id -> what the restaurant's own website says (checked 2026-11-17).
@@ -80,16 +80,16 @@ const STEAK_IDS = [234, 119, 523, 24, 504, 74, 5, 379, 46, 627, 391, 619, 120, 1
 const PAGES = [
   {
     slug: "diners-drive-ins-and-dives-myrtle-beach",
-    title: "Diners, Drive-Ins and Dives Restaurants in Myrtle Beach (2026)",
+    title: "Diners, Drive-Ins and Dives Myrtle Beach: Episodes & Air Dates",
     h1: "Diners, Drive-Ins and Dives restaurants in Myrtle Beach",
     desc: "The six Myrtle Beach and North Myrtle Beach restaurants Guy Fieri filmed for Diners, Drive-Ins and Dives in 2026, with addresses, a map and episode air dates.",
-    intro: "Guy Fieri brought Diners, Drive-Ins and Dives to the Grand Strand in 2026 and filmed at six local restaurants. Two aired November 13, J-Mike's Flavor Station's episode was set for December 4, and Seasons By 10/Fold's airs Friday, December 11 at 9 PM ET. We'll add the other two dates as they're announced. Last checked December 8, 2026.",
+    intro: "Guy Fieri brought Diners, Drive-Ins and Dives to the Grand Strand in 2026 and filmed at six local restaurants. Two aired November 13, J-Mike's Flavor Station's episode was set for December 4, and Seasons By 10/Fold's was set for December 11. We haven't found dates for Toffino's or Old Town Crepes yet. Last checked December 30, 2026.",
     guide: [
       {h: "Which Myrtle Beach restaurants were on Diners, Drive-Ins and Dives?", p: [
         "<strong>Guy Fieri filmed at six Grand Strand restaurants in 2026: Krave Bagel, Brisket, J-Mike's Flavor Station, Toffino's Italian Bakery Deli Pizzeria, Old Town Crepes and Seasons By 10/Fold.</strong> Krave Bagel and Brisket are in North Myrtle Beach. The other four are in Myrtle Beach.",
       ]},
       {h: "When do the Myrtle Beach Triple D episodes air?", p: [
-        "<strong>Krave Bagel and Brisket were on the episode \"Northwest, Southeast,\" which aired Friday, November 13, 2026, on Food Network.</strong> <strong>J-Mike's Flavor Station's episode, \"Fries, Pies & Taco-Fied,\" was scheduled for Friday, December 4, 2026, on Food Network.</strong> Check your TV listings for repeat showings. <strong>Seasons By 10/Fold's episode airs Friday, December 11, 2026, at 9 PM ET on Food Network</strong>, according to the restaurant's own Facebook page. The episodes with Toffino's and Old Town Crepes have no announced dates yet. We'll post each date here once it's announced.",
+        "<strong>Krave Bagel and Brisket were on the episode \"Northwest, Southeast,\" which aired Friday, November 13, 2026, on Food Network.</strong> <strong>J-Mike's Flavor Station's episode, \"Fries, Pies & Taco-Fied,\" was scheduled for Friday, December 4, 2026, on Food Network.</strong> Check your TV listings for repeat showings. <strong>Seasons By 10/Fold's episode was scheduled for Friday, December 11, 2026, at 9 PM ET on Food Network</strong>, according to the restaurant's own Facebook page. The episodes with Toffino's and Old Town Crepes have no announced dates yet. We'll post each date here once it's announced.",
       ]},
       {h: "Where are the Triple D restaurants in Myrtle Beach?", p: [
         "<strong>In North Myrtle Beach, Krave Bagel (1434 Hwy 17 S) and Brisket (1501 Hwy 17 S) are just down the road from each other</strong>, so you can do breakfast at one and lunch at the other.",
@@ -106,7 +106,7 @@ const PAGES = [
       ["What are the Triple D restaurants in Myrtle Beach?", "The DDD list for Myrtle Beach and North Myrtle Beach from the 2026 filming is Krave Bagel, Brisket, J-Mike's Flavor Station, Toffino's Italian Bakery Deli Pizzeria, Old Town Crepes and Seasons By 10/Fold."],
       ["Was Guy Fieri in Myrtle Beach?", "Yes. Guy Fieri filmed Diners, Drive-Ins and Dives at six Myrtle Beach and North Myrtle Beach restaurants in 2026."],
       ["What North Myrtle Beach restaurants were on Diners, Drive-Ins and Dives?", "Krave Bagel and Brisket, both on Highway 17 South. Their episode aired November 13, 2026."],
-      ["When is Seasons By 10/Fold on Diners, Drive-Ins and Dives?", "Friday, December 11, 2026, at 9 PM ET on Food Network, according to the restaurant's Facebook page."],
+      ["When is Seasons By 10/Fold on Diners, Drive-Ins and Dives?", "It was scheduled for Friday, December 11, 2026, at 9 PM ET on Food Network, according to the restaurant's Facebook page. Check your TV listings for repeat showings."],
       ["When is J-Mike's Flavor Station on Diners, Drive-Ins and Dives?", "Its episode, \"Fries, Pies & Taco-Fied,\" was scheduled for Friday, December 4, 2026, on Food Network. Check your TV listings for repeat showings."],
       ["Where is J-Mike's Flavor Station in Myrtle Beach?", "At 2411 S Ocean Blvd, inside the Holiday Sands South OceanFront Resort. It's seasonal and reopened December 3 for a run through New Year's Eve."],
       ["Is Seasons By 10/Fold the same as 10/Fold Biscuits?", "Yes. 10/Fold Biscuits renovated and reopened under the name Seasons By 10/Fold."],
@@ -897,7 +897,7 @@ const PAGES = [
   },
   {
     slug: "conway-sc-restaurants",
-    title: "Conway SC Restaurants: 39 Local Spots, Hours & Open Now",
+    title: "Food Open Near Me in Conway SC: 39 Local Restaurants",
     h1: "Restaurants near me in Conway, SC",
     desc: "Looking for a restaurant near you in Conway, SC? 39 local spots for breakfast, lunch and dinner, downtown, on the Riverwalk and near CCU, with hours, directions and a map of what is open now. No chains.",
     intro: "Looking for food in Conway? Here is every local restaurant in Conway on our map, with a website link and directions for each one. Tap 'See them on the map' to see what's open right now. Conway is the Horry County seat, about 20 minutes inland from Myrtle Beach on the Waccamaw River, and it's home to Coastal Carolina University.",
@@ -1488,7 +1488,7 @@ const PAGES = [
   },
   {
     slug: "cheap-eats-myrtle-beach",
-    title: "Cheap Eats in Myrtle Beach: Local Restaurants on a Budget",
+    title: "Cheap Restaurants Near Me: Local Eats in Myrtle Beach",
     h1: "Cheap eats in Myrtle Beach and the Grand Strand",
     desc: "Cheap local restaurants in Myrtle Beach, North Myrtle Beach, Surfside and Conway: pancake houses, BBQ, tacos, burgers, Jamaican, soul food and pizza. All one dollar sign, no chains.",
     intro: "Eating out every night of a beach trip adds up fast. These are the local spots on our map that show one dollar sign, our lowest price level, and that we've checked by hand: pancake houses, barbecue, tacos, burgers, Jamaican, soul food, pizza, coffee and ice cream. No chains.",
