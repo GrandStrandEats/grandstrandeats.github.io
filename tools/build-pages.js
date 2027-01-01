@@ -517,7 +517,7 @@ const PAGES = [
       {h: "What restaurants are open late in Myrtle Beach?", p: [
         "<strong>Your best late options are the pubs and grills that stay open until midnight or 2 AM, plus a few pizza shops and seafood spots open until 11 PM.</strong> The hours below come from each listing's posted hours.",
         "<strong>Myrtle Beach.</strong> Doyle's Pub and Grub, The Old Bull and Bush Pub and Eatery and Harry the Hats are open past midnight. Calli Baker's Firehouse & Grill is open until 11 PM every night, and River Oaks Pizzeria and Genova's Pizza & Pasta stay open until 11 PM on Friday and Saturday.",
-        "<strong>North Myrtle Beach.</strong> Molly Darcy's Irish Pub & Restaurant, International Cafe and Clubhouse Food and Spirits are listed until 2 AM. Daniello's Pizzeria & Pub is open until 11 PM, and SoHo 544 is the late sushi pick.",
+        "<strong>North Myrtle Beach.</strong> Molly Darcy's Irish Pub & Restaurant, International Cafe and Clubhouse Food and Spirits are listed until 2 AM. Daniello's Pizzeria & Pub is open until 11 PM.",
         "<strong>Murrells Inlet, Surfside and Garden City.</strong> Inlet Sports Bar & Grill is listed until 2 AM, and Creek Ratz and Dead Dog Saloon on the MarshWalk stay open until 11 PM on Fridays and Saturdays. In Surfside Beach, Neal & Pam's Bar and Grill and Sundown Sports Pub are open until midnight.",
       ]},
       {h: "Is the kitchen open as late as the bar?", p: [
