@@ -68,7 +68,7 @@ body{padding-bottom:76px}
 .pr{background:var(--surface);border:1.5px solid var(--line);border-radius:16px;padding:16px;text-align:center}.pr.hi{border:2px solid var(--brand)}
 .pr small{display:block;font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:var(--brand)}.pr strong{display:block;font-size:30px;letter-spacing:-.03em;margin:4px 0}.pr span{font-size:13.5px;color:var(--muted)}
 .fine{font-size:13.5px;color:var(--muted)}
-.form{background:var(--surface);border:1.5px solid var(--line);border-radius:16px;padding:16px;margin:12px 0 8px}
+.form{background:#fff;border:1.5px solid var(--line);border-radius:16px;padding:16px;margin:12px 0 8px}
 .form label,.form legend{display:block;font-weight:700;font-size:14.5px;margin:0 0 4px;padding:0}
 .form .f{margin:0 0 14px}.form fieldset{border:0;padding:0;margin:0 0 14px;min-width:0}
 .form input:not([type=checkbox]),.form select,.form textarea{width:100%;font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px}
@@ -92,29 +92,13 @@ body{padding-bottom:76px}
 <p class="season"><strong>We're brand new.</strong> We're still adding cleaners, so some towns may take longer. If we can't find a match, we'll tell you.</p>
 <h2 id="request">Request a cleaner</h2>
 <p class="season"><strong>We're a referral company only.</strong> Each homeowner or business is responsible for doing their own due diligence before hiring. Check references, reviews, insurance and any licenses, and agree on the price and work in writing.</p>
-<form class="form" data-subject="Cleaning request">
-<div class="two"><div class="f"><label for="n">Your name</label><input id="n" name="Your name" type="text" autocomplete=name required></div><div class="f"><label for="p">Phone</label><input id="p" name="Phone" type="tel" autocomplete=tel required></div></div>
-<div class="f"><label for="e">Email</label><input id="e" name="Email" type="email" autocomplete=email required></div>
-<div class="two"><div class="f"><label for="t">Town</label><select id="t" name="Town" required><option value="">Choose one</option><option>Myrtle Beach</option><option>North Myrtle Beach</option><option>Little River</option><option>Conway</option><option>Carolina Forest</option><option>Surfside Beach</option><option>Garden City</option><option>Murrells Inlet</option><option>Pawleys Island</option><option>Somewhere else nearby</option></select></div><div class="f"><label for="k">Type of cleaning</label><select id="k" name="Type of cleaning" required><option value="">Choose one</option><option>One-time cleaning</option><option>Deep cleaning</option><option>Weekly</option><option>Every two weeks</option><option>Monthly</option><option>Move-in or move-out</option></select></div></div>
-<div class="two"><div class="f"><label for="s">Home size</label><select id="s" name="Home size" required><option value="">Choose one</option><option>Studio or 1 bedroom</option><option>2 bedrooms</option><option>3 bedrooms</option><option>4 bedrooms</option><option>5 or more bedrooms</option></select></div><div class="f"><label for="w">When do you need it?</label><select id="w" name="When do you need it?" required><option value="">Choose one</option><option>As soon as possible</option><option>Within 2 weeks</option><option>Within a month</option><option>Just getting prices</option></select></div></div>
-<div class="f"><label for="o">Anything else? Pets, number of bathrooms, best time to call (optional)</label><textarea id="o" name="Anything else? Pets, number of bathrooms, best time to call" rows="3"></textarea></div>
-<label class="ck"><input type="checkbox" name="Agreed to be contacted" value="Yes" required><span>Share my request with up to 3 local cleaners. They may call, text or email me about it.</span></label>
-<label class="ck"><input type="checkbox" name="Understands this is a referral company only and will do their own due diligence" value="Yes" required><span>I understand Grand Strand Cleans is only a referral company. I'm responsible for doing my own due diligence before hiring, and Grand Strand Cleans isn't responsible for the cleaner's work, or for any damage, loss or injury.</span></label>
-<button>Send my request</button><div class="sent" role="status" hidden>Your email app should open with everything filled in. <strong>Press Send there to finish.</strong> If it didn't open, copy this and email it to hello@grandstrandeats.com:<textarea rows="6" readonly aria-label="Your request"></textarea></div>
-</form>
+<div class="form"><iframe data-tally-src="https://tally.so/embed/rDV9ll?alignLeft=1&hideTitle=1&dynamicHeight=1" loading="lazy" width="100%" height="1500" frameborder="0" marginheight="0" marginwidth="0" title="Request a cleaner"></iframe></div>
+<p class="fine">Form not loading? <a href="https://tally.so/r/rDV9ll">Open it here</a>.</p>
 <p class="fine">Please leave out door codes, alarm codes and your street address. Give those only to the cleaner you hire.</p>
 <h2 id="cleaners">Are you a cleaner?</h2>
 <p>Get requests from homeowners in the towns you choose. <strong>Your first 3 leads are free.</strong> After that, we'll tell you the price and you decide. Nothing is charged automatically.</p>
-<form class="form" data-subject="Cleaner signup">
-<div class="two"><div class="f"><label for="cn">Your name</label><input id="cn" name="Your name" type="text" autocomplete=name required></div><div class="f"><label for="cb">Business name (optional)</label><input id="cb" name="Business name" type="text" autocomplete=organization></div></div>
-<div class="two"><div class="f"><label for="cp">Phone</label><input id="cp" name="Phone" type="tel" autocomplete=tel required></div><div class="f"><label for="ce">Email</label><input id="ce" name="Email" type="email" autocomplete=email required></div></div>
-<fieldset><legend>Towns you serve</legend><label class="ck"><input type="checkbox" name="Towns" value="Myrtle Beach"><span>Myrtle Beach</span></label><label class="ck"><input type="checkbox" name="Towns" value="North Myrtle Beach"><span>North Myrtle Beach</span></label><label class="ck"><input type="checkbox" name="Towns" value="Little River"><span>Little River</span></label><label class="ck"><input type="checkbox" name="Towns" value="Conway"><span>Conway</span></label><label class="ck"><input type="checkbox" name="Towns" value="Carolina Forest"><span>Carolina Forest</span></label><label class="ck"><input type="checkbox" name="Towns" value="Surfside Beach"><span>Surfside Beach</span></label><label class="ck"><input type="checkbox" name="Towns" value="Garden City"><span>Garden City</span></label><label class="ck"><input type="checkbox" name="Towns" value="Murrells Inlet"><span>Murrells Inlet</span></label><label class="ck"><input type="checkbox" name="Towns" value="Pawleys Island"><span>Pawleys Island</span></label></fieldset>
-<div class="f"><label for="ci">Do you have liability insurance?</label><select id="ci" name="Do you have liability insurance?" required><option value="">Choose one</option><option>Yes</option><option>No</option><option>Not yet, but I plan to</option></select></div>
-<div class="f"><label for="co">Services, website or Facebook page (optional)</label><textarea id="co" name="Services, website or Facebook page" rows="3"></textarea></div>
-<label class="ck"><input type="checkbox" name="Agreed to be contacted" value="Yes" required><span>Grand Strand Cleans may contact me about leads and my signup.</span></label>
-<label class="ck"><input type="checkbox" name="Agrees they are an independent business responsible for their own work" value="Yes" required><span>I'm an independent business, not an employee of Grand Strand Cleans. I'm responsible for my own work and for any damage, loss or injury I cause.</span></label>
-<button>Sign me up</button><div class="sent" role="status" hidden>Your email app should open with everything filled in. <strong>Press Send there to finish.</strong> If it didn't open, copy this and email it to hello@grandstrandeats.com:<textarea rows="6" readonly aria-label="Your request"></textarea></div>
-</form>
+<div class="form"><iframe data-tally-src="https://tally.so/embed/kb5jY1?alignLeft=1&hideTitle=1&dynamicHeight=1" loading="lazy" width="100%" height="1700" frameborder="0" marginheight="0" marginwidth="0" title="Cleaner sign-up"></iframe></div>
+<p class="fine">Form not loading? <a href="https://tally.so/r/kb5jY1">Open it here</a>.</p>
 <h2>Common questions</h2>
 <h3>Is this free?</h3><p>Yes, for homeowners. You only pay the cleaner you hire. Cleaners may pay us to receive leads.</p>
 <h3>Do you do the cleaning?</h3><p>No. We're a referral service. Cleaners are independent businesses that set their own prices and do their own work.</p>
@@ -125,28 +109,6 @@ body{padding-bottom:76px}
 <footer>Grand Strand Cleans is a local referral service from <a href="../" style="color:var(--brand);font-weight:700">Grand Strand Eats</a>. Cleaners are independent businesses. We aren't responsible for their work, or for any damage, loss or injury.<div style="margin-top:8px;font-weight:700"><a href="../privacy/" style="color:var(--brand)">Privacy</a> · <a href="../contact/" style="color:var(--brand)">Contact</a></div></footer>
 </div>
 <nav class="bar" aria-label="Get started"><a class="go" href="#request">Find a cleaner</a><a href="#cleaners">I'm a cleaner</a></nav>
-<script>
-document.querySelectorAll("form[data-subject]").forEach(function(f){
-  f.addEventListener("submit",function(e){
-    e.preventDefault();
-    var towns=f.querySelectorAll('input[name="Towns"]');
-    if(towns.length){
-      var any=f.querySelector('input[name="Towns"]:checked');
-      towns[0].setCustomValidity(any?"":"Choose at least one town.");
-      if(!any){towns[0].reportValidity();return;}
-    }
-    var d=new FormData(f),seen={},lines=[];
-    d.forEach(function(v,k){
-      if(seen[k])return;seen[k]=1;
-      var val=d.getAll(k).filter(Boolean).join(", ");
-      if(val)lines.push(k+": "+val);
-    });
-    var text=lines.join("\n"),box=f.querySelector(".sent");
-    box.hidden=false;box.querySelector("textarea").value=text;
-    location.href="mailto:hello@grandstrandeats.com?subject="+encodeURIComponent(f.dataset.subject)+"&body="+encodeURIComponent(text.replace(/\n/g,"\r\n"));
-  });
-  f.addEventListener("change",function(){var t=f.querySelector('input[name="Towns"]');if(t)t.setCustomValidity("");});
-});
-</script>
+<script>var d=document,w="https://tally.so/widgets/embed.js",v=function(){"undefined"!=typeof Tally?Tally.loadEmbeds():d.querySelectorAll("iframe[data-tally-src]:not([src])").forEach((function(e){e.src=e.dataset.tallySrc}))};if("undefined"!=typeof Tally)v();else if(d.querySelector('script[src="'+w+'"]')==null){var s=d.createElement("script");s.src=w,s.onload=v,s.onerror=v,d.body.appendChild(s);}</script>
 </body>
 </html>
