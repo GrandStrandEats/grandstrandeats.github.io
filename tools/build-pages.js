@@ -1575,8 +1575,8 @@ function spot(p, note) {
 }
 
 // "You might also like" box under each guide list: the seasonal page first, then hand-picked related guides.
-// Swap SEASONAL when the season changes (Christmas lights until early Jan 2027).
-const SEASONAL = "christmas-lights-myrtle-beach";
+// Swap SEASONAL when the season changes (Restaurant Week until Jan 17, 2027, then Valentine's Day).
+const SEASONAL = "restaurant-week-myrtle-beach";
 // Second holiday page, linked everywhere (Christmas Day page through 12/25, New Year's Eve since then); drops off by itself on the first build after 12/31.
 const HOLIDAY_EATS = "new-years-eve-dinner-myrtle-beach";
 const holidayEats = () => new Date().toISOString().slice(0, 10) <= "2026-12-31";
@@ -1655,7 +1655,7 @@ function likes(cfg, title) {
 
 // Engagement (2026-11-23): seasonal banner at the top, sticky "Near me / Map" bar, "Keep exploring" at the bottom.
 // Swap SEASON_TEXT with SEASONAL (NYE page after Christmas).
-const SEASON_TEXT = "🎄 Christmas lights & holiday events on the Grand Strand";
+const SEASON_TEXT = "🍽️ Myrtle Beach Restaurant Week, January 7–17: menus and prices";
 const TODAY = new Date().toISOString().slice(0, 10);
 function banner(slug, up) {
   const over = slug === "restaurants-open-thanksgiving-myrtle-beach" && TODAY > "2026-11-26";
