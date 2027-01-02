@@ -1792,8 +1792,10 @@ const INFO = [
   {
     slug: "privacy", title: "Privacy Policy", h1: "Privacy policy",
     desc: "How Grand Strand Eats handles your information: no accounts, no tracking of saved spots, and what the map, hosting and affiliate partners can see.",
-    body: `<p><em>Last updated ${UPDATED}</em></p>
-<p>Grand Strand Eats (grandstrandeats.com) does not ask you to sign up, does not have forms, and does not collect your name or email address.</p>
+    body: `<p><em>Last updated January 1, 2027</em></p>
+<p>Grand Strand Eats (grandstrandeats.com) does not ask you to sign up to use the site. We only get your name or contact details if you choose to send them to us, such as through a form or email.</p>
+<h2>Grand Strand Cleans requests</h2>
+<p>If you request a cleaner or sign up as one, we receive the details you enter, such as your name, phone number, email and town. We use them to match homeowners with cleaners. Homeowner requests are shared with up to 3 cleaners, who may pay us for leads. To have your details deleted, email hello@grandstrandeats.com.</p>
 <h2>Saved spots and "Near me"</h2>
 <p>Spots you save are kept in your own browser's local storage. They stay on your device and are never sent to us. If you tap "Near me," your browser asks for permission to share your location. Your location is used only inside your browser to sort the list by distance. It is not sent to us or stored.</p>
 <h2>Offline use</h2>
@@ -1803,6 +1805,7 @@ const INFO = [
 <ul>
 <li>GitHub Pages, which hosts the site and may keep server logs for security.</li>
 <li>Google Fonts, for the site's font.</li>
+<li>Tally, which runs our forms and stores what you submit in them.</li>
 <li>OpenFreeMap, for the map tiles, and cdnjs and unpkg, for the map code.</li>
 </ul>
 <h2>Affiliate links</h2>
@@ -1993,7 +1996,7 @@ const LOCALS_PAGE = {
 <p><a class="cta" href="../share-your-pick/">🙋 Share your Local Pick</a> <a class="cta" href="../">🗺 See the map</a></p>`,
 };
 
-const urls = [SITE, ...HAND_PAGES.concat(EXTRA_GUIDES, [{slug: "for-rental-hosts"}]).map(o => SITE + o.slug + "/")];
+const urls = [SITE, ...HAND_PAGES.concat(EXTRA_GUIDES, [{slug: "for-rental-hosts"}, {slug: "cleans"}]).map(o => SITE + o.slug + "/")];
 for (const cfg of PAGES) {
   let spots = cfg.kind === "do" ? THINGS.filter(cfg.match) : sortSpots(PLACES.filter(cfg.match));
   if (cfg.slug === "murrells-inlet-restaurants") spots = spots.filter(p => p.area === "MarshWalk").concat(spots.filter(p => p.area !== "MarshWalk"));
